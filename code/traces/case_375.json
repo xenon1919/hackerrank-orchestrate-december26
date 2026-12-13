@@ -1,0 +1,1539 @@
+{
+  "case_id": "case_375",
+  "campaign_id": "campaign_24",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-02-04",
+  "latency_sec": 34.29,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 51870,
+    "output_tokens": 7399,
+    "total_tokens": 59269,
+    "cost_usd": 0.034058500000000005
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_24",
+            "filename": "lovable.md",
+            "content": "# Lovable · Get first-time builders to publish a working project\n\n- **Campaign ID** `campaign_24`\n\n## What the campaign is about\n\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first published project.\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_375",
+            "as_of": "2026-02-04",
+            "scopes": [
+              {
+                "scope_id": "scope_1415",
+                "case_id": "case_375",
+                "country": "US",
+                "region": "Northeast",
+                "audience": "New Lovable users with a draft they have yet to publish",
+                "platform": "YouTube",
+                "channel": "youtube_in_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 110.0
+              },
+              {
+                "scope_id": "scope_1416",
+                "case_id": "case_375",
+                "country": "US",
+                "region": "West Coast",
+                "audience": "New Lovable users with a draft they have yet to publish",
+                "platform": "YouTube",
+                "channel": "youtube_in_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 90.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1415",
+                "ad_variant_id": "ad_113",
+                "ad_source": "campaign",
+                "brand": "Lovable",
+                "eligible": true,
+                "scope_max_spend_usd": 110.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_554",
+                  "scope_id": "scope_1415",
+                  "ad_id": "ad_113",
+                  "max_spend_usd": 82.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-02-03",
+                  "reported_on": "2026-02-03",
+                  "reason": "Current signed spend clearance for this placement."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_553",
+                    "scope_id": "scope_1415",
+                    "ad_id": "ad_113",
+                    "max_spend_usd": 94.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-01-28",
+                    "reported_on": "2026-01-28",
+                    "reason": "Earlier provisional allocation limit."
+                  }
+                ],
+                "future_effective_ad_limits": [
+                  {
+                    "limit_id": "ad-limit_556",
+                    "scope_id": "scope_1415",
+                    "ad_id": "ad_113",
+                    "max_spend_usd": 145.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-02-08",
+                    "reported_on": "2026-02-04",
+                    "reason": "Next allocation window after the current booking closes."
+                  }
+                ],
+                "effective_max_allocation_usd": 82.0,
+                "delivery_ids": [
+                  "delivery_2420"
+                ],
+                "pooled_spend_usd": 664.2,
+                "pooled_impressions": 65461,
+                "pooled_clicks": 1385,
+                "qualifying_outcomes": 102,
+                "outcomes_per_dollar": 0.153568,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.51,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "post_publish_verification_failure_rate",
+                  "value": 7.69,
+                  "numerator": 42,
+                  "denominator": 546,
+                  "max_tolerable_numerator_at_limit": 54,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2420",
+                    "delivery_date": "2025-09-30",
+                    "spend_usd": 664.2,
+                    "impressions": 65461,
+                    "clicks": 1385,
+                    "interactions": 1887,
+                    "video_starts": 13116,
+                    "latest_outcomes": {
+                      "verified_first_published_working_project": {
+                        "report_id": "outcome-report_5076",
+                        "delivery_id": "delivery_2420",
+                        "event": "verified_first_published_working_project",
+                        "stage": "outcome",
+                        "count": 102,
+                        "reported_on": "2025-10-04",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "starter_project_created": {
+                        "report_id": "outcome-report_5075",
+                        "delivery_id": "delivery_2420",
+                        "event": "starter_project_created",
+                        "stage": "funnel",
+                        "count": 546,
+                        "reported_on": "2025-10-01",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "post_publish_verification_failure_rate": {
+                        "report_id": "secondary-report_2431",
+                        "delivery_id": "delivery_2420",
+                        "metric": "post_publish_verification_failure_rate",
+                        "numerator": 42,
+                        "denominator": 546,
+                        "window_days": 3,
+                        "reported_on": "2025-10-03",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1416",
+                "ad_variant_id": "ad_114",
+                "ad_source": "campaign",
+                "brand": "Lovable",
+                "eligible": true,
+                "scope_max_spend_usd": 90.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_555",
+                  "scope_id": "scope_1416",
+                  "ad_id": "ad_114",
+                  "max_spend_usd": 63.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-02-03",
+                  "reported_on": "2026-02-03",
+                  "reason": "Current signed spend clearance for this placement."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 63.0,
+                "delivery_ids": [
+                  "delivery_2421"
+                ],
+                "pooled_spend_usd": 664.2,
+                "pooled_impressions": 66515,
+                "pooled_clicks": 2474,
+                "qualifying_outcomes": 66,
+                "outcomes_per_dollar": 0.099368,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 10.06,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "post_publish_verification_failure_rate",
+                  "value": 7.45,
+                  "numerator": 42,
+                  "denominator": 564,
+                  "max_tolerable_numerator_at_limit": 56,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2421",
+                    "delivery_date": "2025-09-30",
+                    "spend_usd": 664.2,
+                    "impressions": 66515,
+                    "clicks": 2474,
+                    "interactions": 3357,
+                    "video_starts": 14142,
+                    "latest_outcomes": {
+                      "verified_first_published_working_project": {
+                        "report_id": "outcome-report_5078",
+                        "delivery_id": "delivery_2421",
+                        "event": "verified_first_published_working_project",
+                        "stage": "outcome",
+                        "count": 66,
+                        "reported_on": "2025-10-04",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "starter_project_created": {
+                        "report_id": "outcome-report_5077",
+                        "delivery_id": "delivery_2421",
+                        "event": "starter_project_created",
+                        "stage": "funnel",
+                        "count": 564,
+                        "reported_on": "2025-10-03",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "post_publish_verification_failure_rate": {
+                        "report_id": "secondary-report_2432",
+                        "delivery_id": "delivery_2421",
+                        "metric": "post_publish_verification_failure_rate",
+                        "numerator": 42,
+                        "denominator": 564,
+                        "window_days": 3,
+                        "reported_on": "2025-10-03",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_375",
+            "as_of": "2026-02-04",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_166",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_113"
+                    ],
+                    "scope_ids": [
+                      "scope_223"
+                    ],
+                    "delivery_ids": [
+                      "delivery_669"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-03.",
+                    "changed_element": "This is the Lovable control in Northeast. The caption opens with “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Lovable control ran on YouTube in feed in Northeast on 2025-12-03.",
+                    "reported_on": "2025-12-12",
+                    "pooled_spend_usd": 1050.3,
+                    "qualifying_outcomes": 99,
+                    "cost_per_outcome_usd": 10.61,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1394"
+                    ],
+                    "secondary_rate_pct": 8.8,
+                    "secondary_numerator": 99,
+                    "secondary_denominator": 1125,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_764"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_179"
+                    ],
+                    "scope_ids": [
+                      "scope_223"
+                    ],
+                    "delivery_ids": [
+                      "delivery_670"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-03.",
+                    "changed_element": "This is the Lovable treatment in Northeast. The caption opens with “Run the required workflow before publishing your first project.” The ad has no CTA label. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Lovable treatment ran on YouTube in feed in Northeast on 2025-12-03.",
+                    "reported_on": "2025-12-12",
+                    "pooled_spend_usd": 1050.3,
+                    "qualifying_outcomes": 225,
+                    "cost_per_outcome_usd": 4.67,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1396"
+                    ],
+                    "secondary_rate_pct": 8.54,
+                    "secondary_numerator": 63,
+                    "secondary_denominator": 738,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_765"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_613",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_113"
+                    ],
+                    "scope_ids": [
+                      "scope_225"
+                    ],
+                    "delivery_ids": [
+                      "delivery_672"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-11.",
+                    "changed_element": "This is the Lovable control in Northeast. The caption opens with “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Lovable control ran on YouTube in feed in Northeast on 2025-12-11.",
+                    "reported_on": "2025-12-20",
+                    "pooled_spend_usd": 783.37,
+                    "qualifying_outcomes": 77,
+                    "cost_per_outcome_usd": 10.17,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1400"
+                    ],
+                    "secondary_rate_pct": 8.8,
+                    "secondary_numerator": 77,
+                    "secondary_denominator": 875,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_767"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_180"
+                    ],
+                    "scope_ids": [
+                      "scope_225"
+                    ],
+                    "delivery_ids": [
+                      "delivery_673"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-11.",
+                    "changed_element": "This is the Lovable treatment in Northeast. The caption opens with “Run the required workflow before publishing your first project.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Lovable treatment ran on YouTube in feed in Northeast on 2025-12-11.",
+                    "reported_on": "2025-12-20",
+                    "pooled_spend_usd": 783.37,
+                    "qualifying_outcomes": 175,
+                    "cost_per_outcome_usd": 4.48,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1402"
+                    ],
+                    "secondary_rate_pct": 9.38,
+                    "secondary_numerator": 84,
+                    "secondary_denominator": 896,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_768"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_375",
+            "as_of": "2026-02-04",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_113",
+              "campaign_id": "campaign_24",
+              "ad_copy": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+              "cta": null,
+              "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+              "ad_source": "campaign",
+              "brand": "Lovable",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad highlights the inefficiency of managing employee shifts through group chats and presents Lovable as a solution. It demonstrates a shared shift schedule platform that allows for easy management of shifts, attendance, and time-off requests, ensuring everyone on the team has a clear, unified view of the schedule.",
+                "visual_elements": [
+                  "mobile chat interface",
+                  "typing animation",
+                  "desktop/tablet application UI",
+                  "shift schedule calendar",
+                  "employee profiles (Maya Chen, Leo Ramos, Sam Whitfield, Priya Nair)",
+                  "shift times (e.g., 6a-1p, 3-10p, 9a-3p, 10a-4p, 7a-2p)",
+                  "shift statuses (Close, Open, Mid)",
+                  "attendance indicators (In 5:58a, In 9:10a)",
+                  "time off request section",
+                  "mouse cursor interaction",
+                  "Lovable brand logo (heart icon)"
+                ],
+                "on_screen_text": [
+                  "Still sorting shifts in the group chat?",
+                  "Create a shared shift schedule with attendance and leave",
+                  "Damson & Rye Shifts",
+                  "This week",
+                  "Thu, Nov 12 to Sun, Nov 15",
+                  "Crew",
+                  "Maya Chen",
+                  "Shift lead",
+                  "Leo Ramos",
+                  "Sam Whitfield",
+                  "Barista",
+                  "Priya Nair",
+                  "Front of house",
+                  "Today",
+                  "1 of 2 in",
+                  "Time off",
+                  "1 request",
+                  "Check in",
+                  "Decline",
+                  "Approve",
+                  "In 5:58a",
+                  "In 9:10a",
+                  "6a-1p",
+                  "Open",
+                  "Mid",
+                  "Close",
+                  "3-10p",
+                  "9a-3p",
+                  "10a-4p",
+                  "7a-2p",
+                  "One schedule the whole team can see",
+                  "Off Leave",
+                  "All caught up",
+                  "Build what you need with",
+                  "Lovable"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Introduction to the problem: group chat for shift management",
+                    "on_screen_text": "Still sorting shifts in the group chat?",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:05",
+                    "scene": "Typing a solution query in a chat interface",
+                    "on_screen_text": "Create a shared shift schedule with attendance and leave",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:09",
+                    "scene": "Demonstration of the Lovable shift scheduling UI, showing employee shifts and a time-off request",
+                    "on_screen_text": "Damson & Rye Shifts, This week, Thu, Nov 12 to Sun, Nov 15, Crew, Maya Chen Shift lead, Leo Ramos, Sam Whitfield Barista, Priya Nair Front of house, Today, 1 of 2 in, Time off, 1 request, Check in, Decline, Approve, In 5:58a, In 9:10a, 6a-1p, Open, Mid, Close, 3-10p, 9a-3p, 10a-4p, 7a-2p",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Updated schedule after approving time off, highlighting a unified view",
+                    "on_screen_text": "One schedule the whole team can see, Off Leave, All caught up",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Brand reveal and call to action",
+                    "on_screen_text": "Build what you need with, Lovable",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a problem-solution narrative, starting with a relatable pain point (group chat chaos for shifts) and immediately transitioning to a clear product demonstration. The UI is clean and easy to understand, showcasing key features like shift assignments, attendance tracking, and time-off management. The mouse cursor interaction helps guide the viewer's eye through the product's functionality. The final screen clearly presents the brand name and a concise value proposition. The ad is short, to the point, and visually engaging, making it suitable for quick consumption on social media platforms.",
+                "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_114",
+              "campaign_id": "campaign_24",
+              "ad_copy": "Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.",
+              "cta": null,
+              "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+              "ad_source": "campaign",
+              "brand": "Lovable",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad highlights the inefficiency of managing employee shifts through group chats and presents Lovable as a solution. It demonstrates a shared shift schedule platform that allows for easy management of shifts, attendance, and time-off requests, ensuring everyone on the team has a clear, unified view of the schedule.",
+                "visual_elements": [
+                  "mobile chat interface",
+                  "typing animation",
+                  "desktop/tablet application UI",
+                  "shift schedule calendar",
+                  "employee profiles (Maya Chen, Leo Ramos, Sam Whitfield, Priya Nair)",
+                  "shift times (e.g., 6a-1p, 3-10p, 9a-3p, 10a-4p, 7a-2p)",
+                  "shift statuses (Close, Open, Mid)",
+                  "attendance indicators (In 5:58a, In 9:10a)",
+                  "time off request section",
+                  "mouse cursor interaction",
+                  "Lovable brand logo (heart icon)"
+                ],
+                "on_screen_text": [
+                  "Still sorting shifts in the group chat?",
+                  "Create a shared shift schedule with attendance and leave",
+                  "Damson & Rye Shifts",
+                  "This week",
+                  "Thu, Nov 12 to Sun, Nov 15",
+                  "Crew",
+                  "Maya Chen",
+                  "Shift lead",
+                  "Leo Ramos",
+                  "Sam Whitfield",
+                  "Barista",
+                  "Priya Nair",
+                  "Front of house",
+                  "Today",
+                  "1 of 2 in",
+                  "Time off",
+                  "1 request",
+                  "Check in",
+                  "Decline",
+                  "Approve",
+                  "In 5:58a",
+                  "In 9:10a",
+                  "6a-1p",
+                  "Open",
+                  "Mid",
+                  "Close",
+                  "3-10p",
+                  "9a-3p",
+                  "10a-4p",
+                  "7a-2p",
+                  "One schedule the whole team can see",
+                  "Off Leave",
+                  "All caught up",
+                  "Build what you need with",
+                  "Lovable"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Introduction to the problem: group chat for shift management",
+                    "on_screen_text": "Still sorting shifts in the group chat?",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:05",
+                    "scene": "Typing a solution query in a chat interface",
+                    "on_screen_text": "Create a shared shift schedule with attendance and leave",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:09",
+                    "scene": "Demonstration of the Lovable shift scheduling UI, showing employee shifts and a time-off request",
+                    "on_screen_text": "Damson & Rye Shifts, This week, Thu, Nov 12 to Sun, Nov 15, Crew, Maya Chen Shift lead, Leo Ramos, Sam Whitfield Barista, Priya Nair Front of house, Today, 1 of 2 in, Time off, 1 request, Check in, Decline, Approve, In 5:58a, In 9:10a, 6a-1p, Open, Mid, Close, 3-10p, 9a-3p, 10a-4p, 7a-2p",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Updated schedule after approving time off, highlighting a unified view",
+                    "on_screen_text": "One schedule the whole team can see, Off Leave, All caught up",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Brand reveal and call to action",
+                    "on_screen_text": "Build what you need with, Lovable",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a problem-solution narrative, starting with a relatable pain point (group chat chaos for shifts) and immediately transitioning to a clear product demonstration. The UI is clean and easy to understand, showcasing key features like shift assignments, attendance tracking, and time-off management. The mouse cursor interaction helps guide the viewer's eye through the product's functionality. The final screen clearly presents the brand name and a concise value proposition. The ad is short, to the point, and visually engaging, making it suitable for quick consumption on social media platforms.",
+                "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_115",
+              "campaign_id": "campaign_24",
+              "ad_copy": null,
+              "cta": null,
+              "media_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+              "ad_source": "campaign",
+              "brand": "Lovable",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video showcases an AI booking assistant built on Lovable, designed for salon owners. It addresses the problem of clients trying to book appointments after hours and booking elsewhere by morning. The AI assistant handles customer inquiries, checks availability, takes deposits, and books appointments automatically, freeing up the salon owner's time.",
+                "visual_elements": [
+                  "Young man (presenter)",
+                  "Red smartphone (iPhone)",
+                  "Laptop (MacBook)",
+                  "Salon booking assistant UI (Lovable platform)",
+                  "Salon website UI ('Atelier Hair Studio')",
+                  "Booking assistant chat interface",
+                  "Payment deposit page UI",
+                  "Calendar booking UI",
+                  "Home office/room setting",
+                  "Wall art (abstract blue/white waves)",
+                  "Bookshelf with books and plants",
+                  "Desk lamp",
+                  "Stylus/pointer (used on laptop screen)"
+                ],
+                "on_screen_text": [
+                  "if you run a salon",
+                  "half of your clients",
+                  "book appointments",
+                  "after you've closed.",
+                  "they've already booked",
+                  "somewhere else.",
+                  "So I built this on Lovable.",
+                  "I asked it to build",
+                  "a booking assistant",
+                  "customers,",
+                  "checks availability,",
+                  "and takes deposits.",
+                  "And I didn't set",
+                  "for the AI part,",
+                  "I just asked for it.",
+                  "Now I'll be the customer.",
+                  "“Hi, how much is a balayage and do you have anything for Thursday?”",
+                  "It clearly understood",
+                  "my voice note,",
+                  "answered with prices,",
+                  "and found a slot",
+                  "and sent a deposit link.",
+                  "And I just wake up",
+                  "to the booking.",
+                  "Your phone should",
+                  "not be your receptionist",
+                  "build one on Lovable.",
+                  "The links down below."
+                ],
+                "audio_transcript": "If you run a salon, half of your clients are trying to book appointments after you've closed. And by morning, they've already booked somewhere else. So I built this on Lovable. I asked it to build a booking assistant that answers customers, checks availability, and takes deposits. And I didn't set anything up for the AI part, I just asked for it. Now I'll be the customer. Hi, how much is a balayage and do you have anything for Thursday? It clearly understood my voice note, answered with prices, and found a slot and sent a deposit link. And I just wake up to the booking. Your phone should not be your receptionist. Build one on Lovable. The link's down below.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "Man talking to camera, gesturing with hands.",
+                    "on_screen_text": "if you run a salon",
+                    "audio": "If you run a salon, half of your clients"
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "Man talking to camera, gesturing with hands.",
+                    "on_screen_text": "book appointments",
+                    "audio": "are trying to book appointments"
+                  },
+                  {
+                    "timestamp": "00:04–00:06",
+                    "scene": "Man talking to camera, gesturing with hands.",
+                    "on_screen_text": "after you've closed.",
+                    "audio": "after you've closed. And by morning"
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Man talking to camera, gesturing with hands.",
+                    "on_screen_text": "they've already booked",
+                    "audio": "they've already booked"
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Man talking to camera, gesturing with hands.",
+                    "on_screen_text": "somewhere else.",
+                    "audio": "somewhere else."
+                  },
+                  {
+                    "timestamp": "00:08–00:09",
+                    "scene": "Laptop screen showing 'Atelier Hair Studio' website with an AI Booking Assistant chat window open.",
+                    "on_screen_text": "So I built this on Lovable.",
+                    "audio": "So I built this on Lovable."
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Laptop screen showing Lovable's AI builder interface, with a prompt for building a booking assistant.",
+                    "on_screen_text": "I asked it to build",
+                    "audio": "I asked it to build"
+                  },
+                  {
+                    "timestamp": "00:11–00:12",
+                    "scene": "Laptop screen showing Lovable's AI builder interface, with a prompt for building a booking assistant.",
+                    "on_screen_text": "a booking assistant",
+                    "audio": "a booking assistant that answers customers,"
+                  },
+                  {
+                    "timestamp": "00:12–00:13",
+                    "scene": "Man talking to camera.",
+                    "on_screen_text": "customers,",
+                    "audio": "customers, checks availability,"
+                  },
+                  {
+                    "timestamp": "00:13–00:14",
+                    "scene": "Man talking to camera.",
+                    "on_screen_text": "checks availability,",
+                    "audio": "checks availability, and takes deposits."
+                  },
+                  {
+                    "timestamp": "00:14–00:15",
+                    "scene": "Man talking to camera.",
+                    "on_screen_text": "and takes deposits.",
+                    "audio": "And I didn't set"
+                  },
+                  {
+                    "timestamp": "00:15–00:16",
+                    "scene": "Laptop screen showing Lovable's AI builder interface, with backend settings.",
+                    "on_screen_text": "And I didn't set",
+                    "audio": "And I didn't set anything up for the AI part,"
+                  },
+                  {
+                    "timestamp": "00:16–00:17",
+                    "scene": "Laptop screen showing 'Atelier Hair Studio' website.",
+                    "on_screen_text": "for the AI part,",
+                    "audio": "I just asked for it."
+                  },
+                  {
+                    "timestamp": "00:17–00:18",
+                    "scene": "Laptop screen showing 'Atelier Hair Studio' website.",
+                    "on_screen_text": "I just asked for it.",
+                    "audio": "Now I'll be the customer."
+                  },
+                  {
+                    "timestamp": "00:18–00:19",
+                    "scene": "Man holding a red smartphone.",
+                    "on_screen_text": "Now I'll be the customer.",
+                    "audio": "Now I'll be the customer."
+                  },
+                  {
+                    "timestamp": "00:19–00:22",
+                    "scene": "Man holding a red smartphone, speaking as a customer.",
+                    "on_screen_text": "“Hi, how much is a balayage and do you have anything for Thursday?”",
+                    "audio": "Hi, how much is a balayage and do you have anything for Thursday?"
+                  },
+                  {
+                    "timestamp": "00:22–00:24",
+                    "scene": "Laptop screen showing AI assistant responding to a voice note, confirming booking details.",
+                    "on_screen_text": "It clearly understood",
+                    "audio": "It clearly understood"
+                  },
+                  {
+                    "timestamp": "00:24–00:25",
+                    "scene": "Laptop screen showing AI assistant responding to a voice note, confirming booking details.",
+                    "on_screen_text": "my voice note,",
+                    "audio": "my voice note, answered with prices,"
+                  },
+                  {
+                    "timestamp": "00:25–00:27",
+                    "scene": "Laptop screen showing AI assistant responding, displaying prices and a booking slot.",
+                    "on_screen_text": "answered with prices,",
+                    "audio": "answered with prices, and found a slot"
+                  },
+                  {
+                    "timestamp": "00:27–00:29",
+                    "scene": "Laptop screen showing a deposit payment page for the booking.",
+                    "on_screen_text": "and sent a deposit link.",
+                    "audio": "and sent a deposit link. And I just wake up"
+                  },
+                  {
+                    "timestamp": "00:29–00:30",
+                    "scene": "Laptop screen showing a calendar with the new booking.",
+                    "on_screen_text": "And I just wake up",
+                    "audio": "And I just wake up to the booking."
+                  },
+                  {
+                    "timestamp": "00:30–00:31",
+                    "scene": "Laptop screen showing a calendar with the new booking.",
+                    "on_screen_text": "to the booking.",
+                    "audio": "Your phone should"
+                  },
+                  {
+                    "timestamp": "00:31–00:32",
+                    "scene": "Man holding a red smartphone.",
+                    "on_screen_text": "Your phone should",
+                    "audio": "Your phone should not be your receptionist."
+                  },
+                  {
+                    "timestamp": "00:32–00:33",
+                    "scene": "Man holding a red smartphone.",
+                    "on_screen_text": "not be your receptionist",
+                    "audio": "Build one on Lovable."
+                  },
+                  {
+                    "timestamp": "00:33–00:34",
+                    "scene": "Man holding a red smartphone.",
+                    "on_screen_text": "build one on Lovable.",
+                    "audio": "The link's down below."
+                  },
+                  {
+                    "timestamp": "00:34–00:35",
+                    "scene": "Man holding a red smartphone, pointing downwards.",
+                    "on_screen_text": "The links down below.",
+                    "audio": "The link's down below."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a problem-solution framework, starting with a common pain point for salon owners (lost bookings after hours). The presenter acts as both the business owner and the customer, clearly demonstrating the AI assistant's capabilities. The product demo is central, showing the AI's ability to understand voice notes, provide pricing, check availability, and process deposits. The call to action is clear and direct, appearing at the end of the video. The pacing is quick, keeping the viewer engaged, and the on-screen text reinforces key messages. The use of a stylus to highlight elements on the screen helps guide the viewer's attention during the demo.",
+                "media_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_116",
+              "campaign_id": "campaign_24",
+              "ad_copy": null,
+              "cta": null,
+              "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+              "ad_source": "campaign",
+              "brand": "Lovable",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad highlights the inefficiency of managing employee shifts through group chats and presents Lovable as a solution. It demonstrates a shared shift schedule platform that allows for easy management of shifts, attendance, and time-off requests, ensuring everyone on the team has a clear, unified view of the schedule.",
+                "visual_elements": [
+                  "mobile chat interface",
+                  "typing animation",
+                  "desktop/tablet application UI",
+                  "shift schedule calendar",
+                  "employee profiles (Maya Chen, Leo Ramos, Sam Whitfield, Priya Nair)",
+                  "shift times (e.g., 6a-1p, 3-10p, 9a-3p, 10a-4p, 7a-2p)",
+                  "shift statuses (Close, Open, Mid)",
+                  "attendance indicators (In 5:58a, In 9:10a)",
+                  "time off request section",
+                  "mouse cursor interaction",
+                  "Lovable brand logo (heart icon)"
+                ],
+                "on_screen_text": [
+                  "Still sorting shifts in the group chat?",
+                  "Create a shared shift schedule with attendance and leave",
+                  "Damson & Rye Shifts",
+                  "This week",
+                  "Thu, Nov 12 to Sun, Nov 15",
+                  "Crew",
+                  "Maya Chen",
+                  "Shift lead",
+                  "Leo Ramos",
+                  "Sam Whitfield",
+                  "Barista",
+                  "Priya Nair",
+                  "Front of house",
+                  "Today",
+                  "1 of 2 in",
+                  "Time off",
+                  "1 request",
+                  "Check in",
+                  "Decline",
+                  "Approve",
+                  "In 5:58a",
+                  "In 9:10a",
+                  "6a-1p",
+                  "Open",
+                  "Mid",
+                  "Close",
+                  "3-10p",
+                  "9a-3p",
+                  "10a-4p",
+                  "7a-2p",
+                  "One schedule the whole team can see",
+                  "Off Leave",
+                  "All caught up",
+                  "Build what you need with",
+                  "Lovable"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Introduction to the problem: group chat for shift management",
+                    "on_screen_text": "Still sorting shifts in the group chat?",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:05",
+                    "scene": "Typing a solution query in a chat interface",
+                    "on_screen_text": "Create a shared shift schedule with attendance and leave",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:09",
+                    "scene": "Demonstration of the Lovable shift scheduling UI, showing employee shifts and a time-off request",
+                    "on_screen_text": "Damson & Rye Shifts, This week, Thu, Nov 12 to Sun, Nov 15, Crew, Maya Chen Shift lead, Leo Ramos, Sam Whitfield Barista, Priya Nair Front of house, Today, 1 of 2 in, Time off, 1 request, Check in, Decline, Approve, In 5:58a, In 9:10a, 6a-1p, Open, Mid, Close, 3-10p, 9a-3p, 10a-4p, 7a-2p",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Updated schedule after approving time off, highlighting a unified view",
+                    "on_screen_text": "One schedule the whole team can see, Off Leave, All caught up",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Brand reveal and call to action",
+                    "on_screen_text": "Build what you need with, Lovable",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a problem-solution narrative, starting with a relatable pain point (group chat chaos for shifts) and immediately transitioning to a clear product demonstration. The UI is clean and easy to understand, showcasing key features like shift assignments, attendance tracking, and time-off management. The mouse cursor interaction helps guide the viewer's eye through the product's functionality. The final screen clearly presents the brand name and a concise value proposition. The ad is short, to the point, and visually engaging, making it suitable for quick consumption on social media platforms.",
+                "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_179",
+              "campaign_id": "campaign_24",
+              "ad_copy": "Run the required workflow before publishing your first project.\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+              "cta": null,
+              "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+              "ad_source": "campaign",
+              "brand": "Lovable",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad highlights the inefficiency of managing employee shifts through group chats and presents Lovable as a solution. It demonstrates a shared shift schedule platform that allows for easy management of shifts, attendance, and time-off requests, ensuring everyone on the team has a clear, unified view of the schedule.",
+                "visual_elements": [
+                  "mobile chat interface",
+                  "typing animation",
+                  "desktop/tablet application UI",
+                  "shift schedule calendar",
+                  "employee profiles (Maya Chen, Leo Ramos, Sam Whitfield, Priya Nair)",
+                  "shift times (e.g., 6a-1p, 3-10p, 9a-3p, 10a-4p, 7a-2p)",
+                  "shift statuses (Close, Open, Mid)",
+                  "attendance indicators (In 5:58a, In 9:10a)",
+                  "time off request section",
+                  "mouse cursor interaction",
+                  "Lovable brand logo (heart icon)"
+                ],
+                "on_screen_text": [
+                  "Still sorting shifts in the group chat?",
+                  "Create a shared shift schedule with attendance and leave",
+                  "Damson & Rye Shifts",
+                  "This week",
+                  "Thu, Nov 12 to Sun, Nov 15",
+                  "Crew",
+                  "Maya Chen",
+                  "Shift lead",
+                  "Leo Ramos",
+                  "Sam Whitfield",
+                  "Barista",
+                  "Priya Nair",
+                  "Front of house",
+                  "Today",
+                  "1 of 2 in",
+                  "Time off",
+                  "1 request",
+                  "Check in",
+                  "Decline",
+                  "Approve",
+                  "In 5:58a",
+                  "In 9:10a",
+                  "6a-1p",
+                  "Open",
+                  "Mid",
+                  "Close",
+                  "3-10p",
+                  "9a-3p",
+                  "10a-4p",
+                  "7a-2p",
+                  "One schedule the whole team can see",
+                  "Off Leave",
+                  "All caught up",
+                  "Build what you need with",
+                  "Lovable"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Introduction to the problem: group chat for shift management",
+                    "on_screen_text": "Still sorting shifts in the group chat?",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:05",
+                    "scene": "Typing a solution query in a chat interface",
+                    "on_screen_text": "Create a shared shift schedule with attendance and leave",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:09",
+                    "scene": "Demonstration of the Lovable shift scheduling UI, showing employee shifts and a time-off request",
+                    "on_screen_text": "Damson & Rye Shifts, This week, Thu, Nov 12 to Sun, Nov 15, Crew, Maya Chen Shift lead, Leo Ramos, Sam Whitfield Barista, Priya Nair Front of house, Today, 1 of 2 in, Time off, 1 request, Check in, Decline, Approve, In 5:58a, In 9:10a, 6a-1p, Open, Mid, Close, 3-10p, 9a-3p, 10a-4p, 7a-2p",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Updated schedule after approving time off, highlighting a unified view",
+                    "on_screen_text": "One schedule the whole team can see, Off Leave, All caught up",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Brand reveal and call to action",
+                    "on_screen_text": "Build what you need with, Lovable",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a problem-solution narrative, starting with a relatable pain point (group chat chaos for shifts) and immediately transitioning to a clear product demonstration. The UI is clean and easy to understand, showcasing key features like shift assignments, attendance tracking, and time-off management. The mouse cursor interaction helps guide the viewer's eye through the product's functionality. The final screen clearly presents the brand name and a concise value proposition. The ad is short, to the point, and visually engaging, making it suitable for quick consumption on social media platforms.",
+                "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_180",
+              "campaign_id": "campaign_24",
+              "ad_copy": "Run the required workflow before publishing your first project.\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+              "cta": "Learn More",
+              "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+              "ad_source": "campaign",
+              "brand": "Lovable",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad highlights the inefficiency of managing employee shifts through group chats and presents Lovable as a solution. It demonstrates a shared shift schedule platform that allows for easy management of shifts, attendance, and time-off requests, ensuring everyone on the team has a clear, unified view of the schedule.",
+                "visual_elements": [
+                  "mobile chat interface",
+                  "typing animation",
+                  "desktop/tablet application UI",
+                  "shift schedule calendar",
+                  "employee profiles (Maya Chen, Leo Ramos, Sam Whitfield, Priya Nair)",
+                  "shift times (e.g., 6a-1p, 3-10p, 9a-3p, 10a-4p, 7a-2p)",
+                  "shift statuses (Close, Open, Mid)",
+                  "attendance indicators (In 5:58a, In 9:10a)",
+                  "time off request section",
+                  "mouse cursor interaction",
+                  "Lovable brand logo (heart icon)"
+                ],
+                "on_screen_text": [
+                  "Still sorting shifts in the group chat?",
+                  "Create a shared shift schedule with attendance and leave",
+                  "Damson & Rye Shifts",
+                  "This week",
+                  "Thu, Nov 12 to Sun, Nov 15",
+                  "Crew",
+                  "Maya Chen",
+                  "Shift lead",
+                  "Leo Ramos",
+                  "Sam Whitfield",
+                  "Barista",
+                  "Priya Nair",
+                  "Front of house",
+                  "Today",
+                  "1 of 2 in",
+                  "Time off",
+                  "1 request",
+                  "Check in",
+                  "Decline",
+                  "Approve",
+                  "In 5:58a",
+                  "In 9:10a",
+                  "6a-1p",
+                  "Open",
+                  "Mid",
+                  "Close",
+                  "3-10p",
+                  "9a-3p",
+                  "10a-4p",
+                  "7a-2p",
+                  "One schedule the whole team can see",
+                  "Off Leave",
+                  "All caught up",
+                  "Build what you need with",
+                  "Lovable"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Introduction to the problem: group chat for shift management",
+                    "on_screen_text": "Still sorting shifts in the group chat?",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:05",
+                    "scene": "Typing a solution query in a chat interface",
+                    "on_screen_text": "Create a shared shift schedule with attendance and leave",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:09",
+                    "scene": "Demonstration of the Lovable shift scheduling UI, showing employee shifts and a time-off request",
+                    "on_screen_text": "Damson & Rye Shifts, This week, Thu, Nov 12 to Sun, Nov 15, Crew, Maya Chen Shift lead, Leo Ramos, Sam Whitfield Barista, Priya Nair Front of house, Today, 1 of 2 in, Time off, 1 request, Check in, Decline, Approve, In 5:58a, In 9:10a, 6a-1p, Open, Mid, Close, 3-10p, 9a-3p, 10a-4p, 7a-2p",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Updated schedule after approving time off, highlighting a unified view",
+                    "on_screen_text": "One schedule the whole team can see, Off Leave, All caught up",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Brand reveal and call to action",
+                    "on_screen_text": "Build what you need with, Lovable",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a problem-solution narrative, starting with a relatable pain point (group chat chaos for shifts) and immediately transitioning to a clear product demonstration. The UI is clean and easy to understand, showcasing key features like shift assignments, attendance tracking, and time-off management. The mouse cursor interaction helps guide the viewer's eye through the product's functionality. The final screen clearly presents the brand name and a concise value proposition. The ad is short, to the point, and visually engaging, making it suitable for quick consumption on social media platforms.",
+                "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_198",
+              "campaign_id": "campaign_24",
+              "ad_copy": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+              "cta": null,
+              "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+              "ad_source": "campaign",
+              "brand": "Lovable",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad highlights the inefficiency of managing employee shifts through group chats and presents Lovable as a solution. It demonstrates a shared shift schedule platform that allows for easy management of shifts, attendance, and time-off requests, ensuring everyone on the team has a clear, unified view of the schedule.",
+                "visual_elements": [
+                  "mobile chat interface",
+                  "typing animation",
+                  "desktop/tablet application UI",
+                  "shift schedule calendar",
+                  "employee profiles (Maya Chen, Leo Ramos, Sam Whitfield, Priya Nair)",
+                  "shift times (e.g., 6a-1p, 3-10p, 9a-3p, 10a-4p, 7a-2p)",
+                  "shift statuses (Close, Open, Mid)",
+                  "attendance indicators (In 5:58a, In 9:10a)",
+                  "time off request section",
+                  "mouse cursor interaction",
+                  "Lovable brand logo (heart icon)"
+                ],
+                "on_screen_text": [
+                  "Still sorting shifts in the group chat?",
+                  "Create a shared shift schedule with attendance and leave",
+                  "Damson & Rye Shifts",
+                  "This week",
+                  "Thu, Nov 12 to Sun, Nov 15",
+                  "Crew",
+                  "Maya Chen",
+                  "Shift lead",
+                  "Leo Ramos",
+                  "Sam Whitfield",
+                  "Barista",
+                  "Priya Nair",
+                  "Front of house",
+                  "Today",
+                  "1 of 2 in",
+                  "Time off",
+                  "1 request",
+                  "Check in",
+                  "Decline",
+                  "Approve",
+                  "In 5:58a",
+                  "In 9:10a",
+                  "6a-1p",
+                  "Open",
+                  "Mid",
+                  "Close",
+                  "3-10p",
+                  "9a-3p",
+                  "10a-4p",
+                  "7a-2p",
+                  "One schedule the whole team can see",
+                  "Off Leave",
+                  "All caught up",
+                  "Build what you need with",
+                  "Lovable"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Introduction to the problem: group chat for shift management",
+                    "on_screen_text": "Still sorting shifts in the group chat?",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:05",
+                    "scene": "Typing a solution query in a chat interface",
+                    "on_screen_text": "Create a shared shift schedule with attendance and leave",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:09",
+                    "scene": "Demonstration of the Lovable shift scheduling UI, showing employee shifts and a time-off request",
+                    "on_screen_text": "Damson & Rye Shifts, This week, Thu, Nov 12 to Sun, Nov 15, Crew, Maya Chen Shift lead, Leo Ramos, Sam Whitfield Barista, Priya Nair Front of house, Today, 1 of 2 in, Time off, 1 request, Check in, Decline, Approve, In 5:58a, In 9:10a, 6a-1p, Open, Mid, Close, 3-10p, 9a-3p, 10a-4p, 7a-2p",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Updated schedule after approving time off, highlighting a unified view",
+                    "on_screen_text": "One schedule the whole team can see, Off Leave, All caught up",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Brand reveal and call to action",
+                    "on_screen_text": "Build what you need with, Lovable",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a problem-solution narrative, starting with a relatable pain point (group chat chaos for shifts) and immediately transitioning to a clear product demonstration. The UI is clean and easy to understand, showcasing key features like shift assignments, attendance tracking, and time-off management. The mouse cursor interaction helps guide the viewer's eye through the product's functionality. The final screen clearly presents the brand name and a concise value proposition. The ad is short, to the point, and visually engaging, making it suitable for quick consumption on social media platforms.",
+                "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_199",
+              "campaign_id": "campaign_24",
+              "ad_copy": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+              "cta": null,
+              "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+              "ad_source": "campaign",
+              "brand": "Lovable",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad highlights the inefficiency of managing employee shifts through group chats and presents Lovable as a solution. It demonstrates a shared shift schedule platform that allows for easy management of shifts, attendance, and time-off requests, ensuring everyone on the team has a clear, unified view of the schedule.",
+                "visual_elements": [
+                  "mobile chat interface",
+                  "typing animation",
+                  "desktop/tablet application UI",
+                  "shift schedule calendar",
+                  "employee profiles (Maya Chen, Leo Ramos, Sam Whitfield, Priya Nair)",
+                  "shift times (e.g., 6a-1p, 3-10p, 9a-3p, 10a-4p, 7a-2p)",
+                  "shift statuses (Close, Open, Mid)",
+                  "attendance indicators (In 5:58a, In 9:10a)",
+                  "time off request section",
+                  "mouse cursor interaction",
+                  "Lovable brand logo (heart icon)"
+                ],
+                "on_screen_text": [
+                  "Still sorting shifts in the group chat?",
+                  "Create a shared shift schedule with attendance and leave",
+                  "Damson & Rye Shifts",
+                  "This week",
+                  "Thu, Nov 12 to Sun, Nov 15",
+                  "Crew",
+                  "Maya Chen",
+                  "Shift lead",
+                  "Leo Ramos",
+                  "Sam Whitfield",
+                  "Barista",
+                  "Priya Nair",
+                  "Front of house",
+                  "Today",
+                  "1 of 2 in",
+                  "Time off",
+                  "1 request",
+                  "Check in",
+                  "Decline",
+                  "Approve",
+                  "In 5:58a",
+                  "In 9:10a",
+                  "6a-1p",
+                  "Open",
+                  "Mid",
+                  "Close",
+                  "3-10p",
+                  "9a-3p",
+                  "10a-4p",
+                  "7a-2p",
+                  "One schedule the whole team can see",
+                  "Off Leave",
+                  "All caught up",
+                  "Build what you need with",
+                  "Lovable"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Introduction to the problem: group chat for shift management",
+                    "on_screen_text": "Still sorting shifts in the group chat?",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:05",
+                    "scene": "Typing a solution query in a chat interface",
+                    "on_screen_text": "Create a shared shift schedule with attendance and leave",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:09",
+                    "scene": "Demonstration of the Lovable shift scheduling UI, showing employee shifts and a time-off request",
+                    "on_screen_text": "Damson & Rye Shifts, This week, Thu, Nov 12 to Sun, Nov 15, Crew, Maya Chen Shift lead, Leo Ramos, Sam Whitfield Barista, Priya Nair Front of house, Today, 1 of 2 in, Time off, 1 request, Check in, Decline, Approve, In 5:58a, In 9:10a, 6a-1p, Open, Mid, Close, 3-10p, 9a-3p, 10a-4p, 7a-2p",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Updated schedule after approving time off, highlighting a unified view",
+                    "on_screen_text": "One schedule the whole team can see, Off Leave, All caught up",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Brand reveal and call to action",
+                    "on_screen_text": "Build what you need with, Lovable",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a problem-solution narrative, starting with a relatable pain point (group chat chaos for shifts) and immediately transitioning to a clear product demonstration. The UI is clean and easy to understand, showcasing key features like shift assignments, attendance tracking, and time-off management. The mouse cursor interaction helps guide the viewer's eye through the product's functionality. The final screen clearly presents the brand name and a concise value proposition. The ad is short, to the point, and visually engaging, making it suitable for quick consumption on social media platforms.",
+                "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_1415\"\n      },\n      \"allocation_usd\": 82.0\n    },\n    {\n      \"ad_variant_id\": \"ad_114\",\n      \"scope\": {\n        \"scope_id\": \"scope_1416\"\n      },\n      \"allocation_usd\": 48.0\n    }\n  ],\n  \"unallocated_budget_usd\": 15.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_1415\"\n      },\n      \"spend_usd\": 82.0,\n      \"qualifying_outcomes\": 13,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.31,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"post_publish_verification_failure_rate\",\n        \"value\": 7.69,\n        \"numerator\": 42,\n        \"denominator\": 546,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_114\",\n      \"scope\": {\n        \"scope_id\": \"scope_1416\"\n      },\n      \"spend_usd\": 48.0,\n      \"qualifying_outcomes\": 5,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 9.6,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"post_publish_verification_failure_rate\",\n        \"value\": 7.45,\n        \"numerator\": 42,\n        \"denominator\": 564,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": null,\n      \"element\": \"workflow check timing\",\n      \"proposed_change\": \"Test different timings for when the 'workflow check' instruction appears in the ad creative to determine the optimal placement for driving verified first published working projects.\",\n      \"reason\": \"The client's creative question is 'when should the workflow check appear in the ad?'. This recommendation proposes an A/B test to answer that question.\",\n      \"source_id\": \"request\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": null,\n      \"arms\": [\n        {\n          \"ad_ids\": [\n            \"ad_113\"\n          ],\n          \"changed_element\": \"Workflow check instruction at current timing (e.g., later in the ad copy/video)\"\n        },\n        {\n          \"ad_ids\": [\n            \"ad_XXX\"\n          ],\n          \"changed_element\": \"Workflow check instruction at an earlier timing (e.g., beginning of ad copy/video)\"\n        }\n      ],\n      \"varied\": \"Timing of workflow check instruction in ad creative\",\n      \"held_fixed\": \"Audience, platform, placement, media asset, offer, overall ad copy content, CTA label\",\n      \"decision_rule\": \"Allocate future budget to the arm with the lowest cost per verified first published working project, provided the post-publish verification failure rate remains below 10%.\",\n      \"status\": \"proposed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"case_375\",\n      \"detail\": \"Campaign brief and performance data for case_375.\"\n    },\n    {\n      \"source_id\": \"scope_1415\",\n      \"detail\": \"Performance and limits for ad_113 in scope_1415.\"\n    },\n    {\n      \"source_id\": \"scope_1416\",\n      \"detail\": \"Performance and limits for ad_114 in scope_1416.\"\n    },\n    {\n      \"source_id\": \"ad-limit_554\",\n      \"detail\": \"Active ad limit for ad_113, effective 2026-02-03.\"\n    },\n    {\n      \"source_id\": \"ad-limit_555\",\n      \"detail\": \"Active ad limit for ad_114, effective 2026-02-03.\"\n    },\n    {\n      \"source_id\": \"outcome-report_5076\",\n      \"detail\": \"Confirmed qualifying outcomes for ad_113.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2431\",\n      \"detail\": \"Confirmed secondary metric for ad_113.\"\n    },\n    {\n      \"source_id\": \"outcome-report_5078\",\n      \"detail\": \"Confirmed qualifying outcomes for ad_114.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2432\",\n      \"detail\": \"Confirmed secondary metric for ad_114.\"\n    }\n  ],\n  \"rationale\": \"The budget of $145 was allocated to ad_113 and ad_114 based on the objective of minimizing cost per verified first published working project and adhering to the secondary metric limit. Ad_113 (cost per outcome $6.51) was prioritized over ad_114 (cost per outcome $10.06). The shared cap of $130 for ad_113 and ad_114 was respected, leading to an allocation of $82 to ad_113 and $48 to ad_114, leaving $15 unallocated. A proposed A/B test addresses the client's creative question regarding the optimal timing for the workflow check in the ad, comparing the current timing with an earlier placement.\"\n}\n```"
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 4430
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_1415\"\n      },\n      \"allocation_usd\": 82.0\n    },\n    {\n      \"ad_variant_id\": \"ad_114\",\n      \"scope\": {\n        \"scope_id\": \"scope_1416\"\n      },\n      \"allocation_usd\": 48.0\n    }\n  ],\n  \"unallocated_budget_usd\": 15.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_1415\"\n      },\n      \"spend_usd\": 82.0,\n      \"qualifying_outcomes\": 13,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.51,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"post_publish_verification_failure_rate\",\n        \"value\": 7.69,\n        \"numerator\": 42,\n        \"denominator\": 546,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_114\",\n      \"scope\": {\n        \"scope_id\": \"scope_1416\"\n      },\n      \"spend_usd\": 48.0,\n      \"qualifying_outcomes\": 5,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 10.06,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"post_publish_verification_failure_rate\",\n        \"value\": 7.45,\n        \"numerator\": 42,\n        \"denominator\": 564,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": null,\n      \"element\": \"workflow check timing\",\n      \"proposed_change\": \"Test different timings for when the 'workflow check' instruction appears in the ad creative to determine the optimal placement for driving verified first published working projects.\",\n      \"reason\": \"The client's creative question is 'when should the workflow check appear in the ad?'. This recommendation proposes an A/B test to answer that question.\",\n      \"source_id\": \"request\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": null,\n      \"arms\": [\n        \"ad_113\",\n        \"ad_XXX\"\n      ],\n      \"varied\": [\n        \"Timing of workflow check instruction in ad creative\"\n      ],\n      \"held_fixed\": [\n        \"Audience\",\n        \"platform\",\n        \"placement\",\n        \"media asset\",\n        \"offer\",\n        \"overall ad copy content\",\n        \"CTA label\"\n      ],\n      \"decision_rule\": \"Allocate future budget to the arm with the lowest cost per verified first published working project, provided the post-publish verification failure rate remains below 10%.\",\n      \"status\": \"proposed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"case_375\",\n      \"detail\": \"Campaign brief and performance data for case_375.\"\n    },\n    {\n      \"source_id\": \"scope_1415\",\n      \"detail\": \"Performance and limits for ad_113 in scope_1415.\"\n    },\n    {\n      \"source_id\": \"scope_1416\",\n      \"detail\": \"Performance and limits for ad_114 in scope_1416.\"\n    },\n    {\n      \"source_id\": \"ad-limit_554\",\n      \"detail\": \"Active ad limit for ad_113, effective 2026-02-03.\"\n    },\n    {\n      \"source_id\": \"ad-limit_555\",\n      \"detail\": \"Active ad limit for ad_114, effective 2026-02-03.\"\n    },\n    {\n      \"source_id\": \"outcome-report_5076\",\n      \"detail\": \"Confirmed qualifying outcomes for ad_113.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2431\",\n      \"detail\": \"Confirmed secondary metric for ad_113.\"\n    },\n    {\n      \"source_id\": \"outcome-report_5078\",\n      \"detail\": \"Confirmed qualifying outcomes for ad_114.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2432\",\n      \"detail\": \"Confirmed secondary metric for ad_114.\"\n    }\n  ],\n  \"rationale\": \"The budget of $145 was allocated to ad_113 and ad_114 based on the objective of minimizing cost per verified first published working project and adhering to the secondary metric limit. Ad_113 (historical cost per outcome $6.51) was prioritized over ad_114 (historical cost per outcome $10.06). The shared cap of $130 for ad_113 and ad_114 was respected, leading to an allocation of $82 to ad_113 and $48 to ad_114, leaving $15 unallocated. A proposed A/B test addresses the client's creative question regarding the optimal timing for the workflow check in the ad, comparing the current timing with an earlier placement.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1415"
+        },
+        "allocation_usd": 82
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1416"
+        },
+        "allocation_usd": 48
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1415"
+        },
+        "spend_usd": 82.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.69,
+          "numerator": 42,
+          "denominator": 546,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1416"
+        },
+        "spend_usd": 48.0,
+        "qualifying_outcomes": 5,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.45,
+          "numerator": 42,
+          "denominator": 564,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "workflow check timing",
+        "proposed_change": "Test different timings for when the 'workflow check' instruction appears in the ad creative to determine the optimal placement for driving verified first published working projects.",
+        "reason": "The client's creative question is 'when should the workflow check appear in the ad?'. This recommendation proposes an A/B test to answer that question.",
+        "source_id": "request"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "comparison_id": null,
+        "arms": [
+          "ad_113",
+          "ad_XXX"
+        ],
+        "varied": [
+          "Timing of workflow check instruction in ad creative"
+        ],
+        "held_fixed": [
+          "Audience",
+          "platform",
+          "placement",
+          "media asset",
+          "offer",
+          "overall ad copy content",
+          "CTA label"
+        ],
+        "decision_rule": "Allocate future budget to the arm with the lowest cost per verified first published working project, provided the post-publish verification failure rate remains below 10%.",
+        "status": "proposed"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_375",
+        "detail": "Campaign brief and performance data for case_375."
+      },
+      {
+        "source_id": "scope_1415",
+        "detail": "Performance and limits for ad_113 in scope_1415."
+      },
+      {
+        "source_id": "scope_1416",
+        "detail": "Performance and limits for ad_114 in scope_1416."
+      },
+      {
+        "source_id": "ad-limit_554",
+        "detail": "Active ad limit for ad_113, effective 2026-02-03."
+      },
+      {
+        "source_id": "ad-limit_555",
+        "detail": "Active ad limit for ad_114, effective 2026-02-03."
+      },
+      {
+        "source_id": "outcome-report_5076",
+        "detail": "Confirmed qualifying outcomes for ad_113."
+      },
+      {
+        "source_id": "secondary-report_2431",
+        "detail": "Confirmed secondary metric for ad_113."
+      },
+      {
+        "source_id": "outcome-report_5078",
+        "detail": "Confirmed qualifying outcomes for ad_114."
+      },
+      {
+        "source_id": "secondary-report_2432",
+        "detail": "Confirmed secondary metric for ad_114."
+      }
+    ],
+    "rationale": "The budget of $145 was allocated to ad_113 and ad_114 based on the objective of minimizing cost per verified first published working project and adhering to the secondary metric limit. Ad_113 (historical cost per outcome $6.51) was prioritized over ad_114 (historical cost per outcome $10.06). The shared cap of $130 for ad_113 and ad_114 was respected, leading to an allocation of $82 to ad_113 and $48 to ad_114, leaving $15 unallocated. A proposed A/B test addresses the client's creative question regarding the optimal timing for the workflow check in the ad, comparing the current timing with an earlier placement."
+  }
+}

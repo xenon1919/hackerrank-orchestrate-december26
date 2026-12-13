@@ -1,0 +1,1210 @@
+{
+  "case_id": "case_290",
+  "campaign_id": "campaign_27",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-05-06",
+  "latency_sec": 16.31,
+  "usage": {
+    "calls": 2,
+    "input_tokens": 16089,
+    "output_tokens": 2579,
+    "total_tokens": 18668,
+    "cost_usd": 0.011274200000000002
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_27",
+            "filename": "hersheys.md",
+            "content": "# Hershey’s · Sell the new HERSHEY’S Creme Bars\n\n- **Campaign ID** `campaign_27`\n\n## What the campaign is about\n\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Cost per retained order containing a Creme Bar.\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_290",
+            "as_of": "2026-05-06",
+            "scopes": [
+              {
+                "scope_id": "scope_824",
+                "case_id": "case_290",
+                "country": "US",
+                "region": "Northeast",
+                "audience": "Shoppers browsing both featured Creme Bar flavors",
+                "platform": "Instagram",
+                "channel": "instagram_feed",
+                "device": "tablet",
+                "os": "iPadOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 160.0
+              },
+              {
+                "scope_id": "scope_825",
+                "case_id": "case_290",
+                "country": "US",
+                "region": "Midwest",
+                "audience": "Shoppers browsing both featured Creme Bar flavors",
+                "platform": "Instagram",
+                "channel": "instagram_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 160.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_824",
+                "ad_variant_id": "ad_127",
+                "ad_source": "campaign",
+                "brand": "Hershey’s",
+                "eligible": true,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_253",
+                  "scope_id": "scope_824",
+                  "ad_id": "ad_127",
+                  "max_spend_usd": 0.0,
+                  "remaining_capacity": 0,
+                  "effective_on": "2026-05-05",
+                  "reported_on": "2026-05-05",
+                  "reason": "Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_252",
+                    "scope_id": "scope_824",
+                    "ad_id": "ad_127",
+                    "max_spend_usd": 160.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-04-30",
+                    "reported_on": "2026-04-30",
+                    "reason": "Provisional allocation before review of participating retailer stock for featured flavors."
+                  }
+                ],
+                "future_effective_ad_limits": [
+                  {
+                    "limit_id": "ad-limit_254",
+                    "scope_id": "scope_824",
+                    "ad_id": "ad_127",
+                    "max_spend_usd": 160.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-05-11",
+                    "reported_on": "2026-05-06",
+                    "reason": "Next release for participating retailer stock for featured flavors."
+                  }
+                ],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1582"
+                ],
+                "pooled_spend_usd": 1167.48,
+                "pooled_impressions": 77409,
+                "pooled_clicks": 1627,
+                "qualifying_outcomes": 216,
+                "outcomes_per_dollar": 0.185014,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.41,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "featured_bar_substitution_rate",
+                  "value": 6.38,
+                  "numerator": 27,
+                  "denominator": 423,
+                  "max_tolerable_numerator_at_limit": 42,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1582",
+                    "delivery_date": "2026-04-20",
+                    "spend_usd": 1167.48,
+                    "impressions": 77409,
+                    "clicks": 1627,
+                    "interactions": 2193,
+                    "video_starts": 15444,
+                    "latest_outcomes": {
+                      "retained_order_with_featured_creme_bar": {
+                        "report_id": "outcome-report_3329",
+                        "delivery_id": "delivery_1582",
+                        "event": "retained_order_with_featured_creme_bar",
+                        "stage": "outcome",
+                        "count": 216,
+                        "reported_on": "2026-04-25",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_bar_order_placed": {
+                        "report_id": "outcome-report_3328",
+                        "delivery_id": "delivery_1582",
+                        "event": "featured_bar_order_placed",
+                        "stage": "funnel",
+                        "count": 423,
+                        "reported_on": "2026-04-22",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "featured_bar_substitution_rate": {
+                        "report_id": "secondary-report_1651",
+                        "delivery_id": "delivery_1582",
+                        "metric": "featured_bar_substitution_rate",
+                        "numerator": 27,
+                        "denominator": 423,
+                        "window_days": 3,
+                        "reported_on": "2026-04-23",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_825",
+                "ad_variant_id": "ad_128",
+                "ad_source": "campaign",
+                "brand": "Hershey’s",
+                "eligible": true,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_255",
+                  "scope_id": "scope_825",
+                  "ad_id": "ad_128",
+                  "max_spend_usd": 80.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-05-05",
+                  "reported_on": "2026-05-05",
+                  "reason": "Approved local backup capacity."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 80.0,
+                "delivery_ids": [
+                  "delivery_1583"
+                ],
+                "pooled_spend_usd": 1167.48,
+                "pooled_impressions": 92634,
+                "pooled_clicks": 2629,
+                "qualifying_outcomes": 162,
+                "outcomes_per_dollar": 0.13876,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 7.21,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "featured_bar_substitution_rate",
+                  "value": 7.59,
+                  "numerator": 88,
+                  "denominator": 1160,
+                  "max_tolerable_numerator_at_limit": 116,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1583",
+                    "delivery_date": "2026-04-20",
+                    "spend_usd": 1167.48,
+                    "impressions": 92634,
+                    "clicks": 2629,
+                    "interactions": 3164,
+                    "video_starts": 35640,
+                    "latest_outcomes": {
+                      "retained_order_with_featured_creme_bar": {
+                        "report_id": "outcome-report_3331",
+                        "delivery_id": "delivery_1583",
+                        "event": "retained_order_with_featured_creme_bar",
+                        "stage": "outcome",
+                        "count": 162,
+                        "reported_on": "2026-04-25",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_bar_order_placed": {
+                        "report_id": "outcome-report_3330",
+                        "delivery_id": "delivery_1583",
+                        "event": "featured_bar_order_placed",
+                        "stage": "funnel",
+                        "count": 1160,
+                        "reported_on": "2026-04-21",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "featured_bar_substitution_rate": {
+                        "report_id": "secondary-report_1652",
+                        "delivery_id": "delivery_1583",
+                        "metric": "featured_bar_substitution_rate",
+                        "numerator": 88,
+                        "denominator": 1160,
+                        "window_days": 3,
+                        "reported_on": "2026-04-24",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_290",
+            "as_of": "2026-05-06",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_251",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_127"
+                    ],
+                    "scope_ids": [
+                      "scope_235"
+                    ],
+                    "delivery_ids": [
+                      "delivery_687"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Shoppers looking for Creme Bars at participating retailers”. Hershey’s ran this ad in Northeast on 2026-04-22.",
+                    "changed_element": "This is the Hershey’s control in Northeast. The caption opens with “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Hershey’s control ran on Facebook feed in Northeast on 2026-04-22.",
+                    "reported_on": "2026-05-01",
+                    "pooled_spend_usd": 596.4,
+                    "qualifying_outcomes": 98,
+                    "cost_per_outcome_usd": 6.09,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1430"
+                    ],
+                    "secondary_rate_pct": 8.79,
+                    "secondary_numerator": 40,
+                    "secondary_denominator": 455,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_784"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_183"
+                    ],
+                    "scope_ids": [
+                      "scope_235"
+                    ],
+                    "delivery_ids": [
+                      "delivery_688"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Shoppers looking for Creme Bars at participating retailers”. Hershey’s ran this ad in Northeast on 2026-04-22.",
+                    "changed_element": "This is the Hershey’s treatment in Northeast. The caption opens with “Look for the Affogato Creme Bar in your retailer’s current stock.” The button reads “Shop Now”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Hershey’s treatment ran on Facebook feed in Northeast on 2026-04-22.",
+                    "reported_on": "2026-05-01",
+                    "pooled_spend_usd": 596.4,
+                    "qualifying_outcomes": 161,
+                    "cost_per_outcome_usd": 3.7,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1432"
+                    ],
+                    "secondary_rate_pct": 8.77,
+                    "secondary_numerator": 35,
+                    "secondary_denominator": 399,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_785"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_397",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_208"
+                    ],
+                    "scope_ids": [
+                      "scope_1277"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2232"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2232 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-05-06",
+                    "pooled_spend_usd": 791.44,
+                    "qualifying_outcomes": 105,
+                    "cost_per_outcome_usd": 7.54,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4691"
+                    ],
+                    "secondary_rate_pct": 6.52,
+                    "secondary_numerator": 24,
+                    "secondary_denominator": 368,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2260"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_209"
+                    ],
+                    "scope_ids": [
+                      "scope_1277"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2233"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2233 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-05-06",
+                    "pooled_spend_usd": 791.44,
+                    "qualifying_outcomes": 105,
+                    "cost_per_outcome_usd": 7.54,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4693"
+                    ],
+                    "secondary_rate_pct": 7.41,
+                    "secondary_numerator": 32,
+                    "secondary_denominator": 432,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2261"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_437",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_127"
+                    ],
+                    "scope_ids": [
+                      "scope_237"
+                    ],
+                    "delivery_ids": [
+                      "delivery_690"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Shoppers looking for Creme Bars at participating retailers”. Hershey’s ran this ad in Northeast on 2026-04-25.",
+                    "changed_element": "This is the Hershey’s control in Northeast. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a…” The button reads “Shop Now”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Hershey’s control ran on Facebook feed in Northeast on 2026-04-25.",
+                    "reported_on": "2026-05-06",
+                    "pooled_spend_usd": 652.88,
+                    "qualifying_outcomes": 112,
+                    "cost_per_outcome_usd": 5.83,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1436"
+                    ],
+                    "secondary_rate_pct": null,
+                    "secondary_numerator": null,
+                    "secondary_denominator": null,
+                    "secondary_status": "unavailable",
+                    "meets_secondary_limit": null,
+                    "secondary_report_ids": []
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_183"
+                    ],
+                    "scope_ids": [
+                      "scope_237"
+                    ],
+                    "delivery_ids": [
+                      "delivery_691"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Shoppers looking for Creme Bars at participating retailers”. Hershey’s ran this ad in Northeast on 2026-04-25.",
+                    "changed_element": "This is the Hershey’s treatment in Northeast. Added an opening line to the existing ad copy. The caption opens with “Look for the Affogato Creme Bar in your retailer’s current stock.” The button reads “Shop Now”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Hershey’s treatment ran on Facebook feed in Northeast on 2026-04-25.",
+                    "reported_on": "2026-05-06",
+                    "pooled_spend_usd": 652.88,
+                    "qualifying_outcomes": 184,
+                    "cost_per_outcome_usd": 3.55,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1438"
+                    ],
+                    "secondary_rate_pct": null,
+                    "secondary_numerator": null,
+                    "secondary_denominator": null,
+                    "secondary_status": "unavailable",
+                    "meets_secondary_limit": null,
+                    "secondary_report_ids": []
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_86",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_209"
+                    ],
+                    "scope_ids": [
+                      "scope_1106"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1996"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1996 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-05-06",
+                    "pooled_spend_usd": 791.44,
+                    "qualifying_outcomes": 120,
+                    "cost_per_outcome_usd": 6.6,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4194"
+                    ],
+                    "secondary_rate_pct": 7.41,
+                    "secondary_numerator": 32,
+                    "secondary_denominator": 432,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2060"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_208"
+                    ],
+                    "scope_ids": [
+                      "scope_1106"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1995"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1995 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-05-06",
+                    "pooled_spend_usd": 791.44,
+                    "qualifying_outcomes": 120,
+                    "cost_per_outcome_usd": 6.6,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4192"
+                    ],
+                    "secondary_rate_pct": 6.52,
+                    "secondary_numerator": 24,
+                    "secondary_denominator": 368,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2059"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_290",
+            "as_of": "2026-05-06",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_127",
+              "campaign_id": "campaign_27",
+              "ad_copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+              "cta": "Shop Now",
+              "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+              "ad_source": "campaign",
+              "brand": "Hershey’s",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This energetic ad showcases Hershey's new Creme Bars (Salted Caramel and Affogato) through a series of dynamic shots featuring young, trendy individuals enjoying the chocolate on a subway train and platform. The ad emphasizes a fun, vibrant lifestyle associated with the new flavors.",
+                "visual_elements": [
+                  "Hershey's Salted Caramel Creme Bar",
+                  "Hershey's Affogato Creme Bar",
+                  "Young woman with blonde hair and glasses",
+                  "Young woman with dark hair and bangs",
+                  "Young woman with long brown hair",
+                  "Bald man with glasses and beard",
+                  "Subway train interior",
+                  "Subway platform",
+                  "Multiple people (passengers)",
+                  "Hands holding chocolate bars"
+                ],
+                "on_screen_text": [
+                  "NEW",
+                  "HERSHEY'S",
+                  "Creme Bars"
+                ],
+                "audio_transcript": "Music with lyrics: \"it goes like this\", \"up, up, up, up\" (repeated). Voiceover: \"New Hershey's Salted Caramel and Affogato Creme Bars.\"",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Young woman with blonde hair and glasses on a subway train, holding a Hershey's bar.",
+                    "on_screen_text": "",
+                    "audio": "Upbeat pop music"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Close-up of the woman biting into the chocolate bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, sound of biting chocolate"
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Woman dancing on the subway, holding the chocolate bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, lyrics: \"it goes like this\""
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Another young woman with dark hair dancing on the subway, holding onto an overhead rail.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, lyrics: \"up, up, up, up\""
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Same woman dancing, looking at the camera.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Woman with long brown hair and a bald man with glasses on the subway. The man is holding a Hershey's bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Close-up of the bald man holding a Hershey's bar (Hershey's Affogato) and pointing up.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:08–00:09",
+                    "scene": "Woman with dark hair hanging upside down from a subway rail, looking at the camera.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Woman with dark hair on a subway platform, dancing as a train passes.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Two hands holding Hershey's Creme Bars (Salted Caramel and Affogato) with a subway train blurring in the background. Text overlay appears.",
+                    "on_screen_text": "NEW\nHERSHEY'S\nCreme Bars",
+                    "audio": "Music fades, voiceover: \"New Hershey's Salted Caramel and Affogato Creme Bars.\""
+                  }
+                ],
+                "creative_notes": "The ad features a fast-paced, energetic style with trendy music and diverse young people, aiming to appeal to a youthful demographic. Product integration is constant, with the chocolate bars being held and consumed throughout. The subway setting adds an urban, dynamic feel. The voiceover at the end clearly introduces the new product and its flavors. The ad effectively showcases the product in a lively, engaging context.",
+                "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_128",
+              "campaign_id": "campaign_27",
+              "ad_copy": "Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.",
+              "cta": "Shop Now",
+              "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+              "ad_source": "campaign",
+              "brand": "Hershey’s",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This 6-second ad introduces Hershey's new Salted Caramel Creme and Affogato Creme bars. It features close-ups of the product packaging held by hands with stylish nails, interspersed with scenes of young women dancing and having fun in a subway car, conveying a vibrant and modern vibe.",
+                "visual_elements": [
+                  "Hershey's Salted Caramel Creme bar (King Size)",
+                  "Hershey's Affogato bar (King Size)",
+                  "Female hands with long, styled nails (black/white/nude, purple/iridescent)",
+                  "Three young women dancing",
+                  "Subway/train interior (moving)"
+                ],
+                "on_screen_text": [
+                  "HERSHEY'S Salted Caramel Creme",
+                  "KING SIZE",
+                  "HERSHEY'S Affogato",
+                  "NEW HERSHEY'S Creme Bars"
+                ],
+                "audio_transcript": "New Hershey's Salted Caramel and Affogato Creme bars. I love you, you love me, it's Hershey's, we we.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Close-up of a hand with black and white nails holding a Hershey's Salted Caramel Creme bar in a moving train.",
+                    "on_screen_text": "HERSHEY'S Salted Caramel Creme, KING SIZE",
+                    "audio": "New Hershey's Salted Caramel"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Close-up of a hand with purple iridescent nails holding a Hershey's Affogato bar in a moving train.",
+                    "on_screen_text": "HERSHEY'S Affogato, KING SIZE",
+                    "audio": "and Affogato Creme bars."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Three women dancing and raising their arms in a subway car.",
+                    "on_screen_text": "",
+                    "audio": "I love you, you love me,"
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Three women dancing and posing in a subway car, with a text overlay.",
+                    "on_screen_text": "NEW HERSHEY'S Creme Bars",
+                    "audio": "it's Hershey's, we we."
+                  }
+                ],
+                "creative_notes": "The ad quickly introduces two new product flavors with prominent product shots at the beginning, showcasing the packaging clearly. The use of stylish nails holding the bars adds a trendy, fashion-forward aesthetic. The subway setting and dancing women suggest a youthful, energetic, and on-the-go target audience. The music is upbeat and catchy, reinforcing the energetic vibe. The 'NEW HERSHEY'S Creme Bars' text overlay serves as the main call to awareness. No explicit call to action (e.g., 'Buy now,' 'Find in stores') is present, focusing purely on brand and product introduction. The ad is very short (6 seconds), typical for quick social media or pre-roll placements.",
+                "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_129",
+              "campaign_id": "campaign_27",
+              "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+              "cta": "Shop Now",
+              "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+              "ad_source": "campaign",
+              "brand": "Hershey’s",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This 6-second ad introduces Hershey's new Salted Caramel Creme and Affogato Creme bars. It features close-ups of the product packaging held by hands with stylish nails, interspersed with scenes of young women dancing and having fun in a subway car, conveying a vibrant and modern vibe.",
+                "visual_elements": [
+                  "Hershey's Salted Caramel Creme bar (King Size)",
+                  "Hershey's Affogato bar (King Size)",
+                  "Female hands with long, styled nails (black/white/nude, purple/iridescent)",
+                  "Three young women dancing",
+                  "Subway/train interior (moving)"
+                ],
+                "on_screen_text": [
+                  "HERSHEY'S Salted Caramel Creme",
+                  "KING SIZE",
+                  "HERSHEY'S Affogato",
+                  "NEW HERSHEY'S Creme Bars"
+                ],
+                "audio_transcript": "New Hershey's Salted Caramel and Affogato Creme bars. I love you, you love me, it's Hershey's, we we.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Close-up of a hand with black and white nails holding a Hershey's Salted Caramel Creme bar in a moving train.",
+                    "on_screen_text": "HERSHEY'S Salted Caramel Creme, KING SIZE",
+                    "audio": "New Hershey's Salted Caramel"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Close-up of a hand with purple iridescent nails holding a Hershey's Affogato bar in a moving train.",
+                    "on_screen_text": "HERSHEY'S Affogato, KING SIZE",
+                    "audio": "and Affogato Creme bars."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Three women dancing and raising their arms in a subway car.",
+                    "on_screen_text": "",
+                    "audio": "I love you, you love me,"
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Three women dancing and posing in a subway car, with a text overlay.",
+                    "on_screen_text": "NEW HERSHEY'S Creme Bars",
+                    "audio": "it's Hershey's, we we."
+                  }
+                ],
+                "creative_notes": "The ad quickly introduces two new product flavors with prominent product shots at the beginning, showcasing the packaging clearly. The use of stylish nails holding the bars adds a trendy, fashion-forward aesthetic. The subway setting and dancing women suggest a youthful, energetic, and on-the-go target audience. The music is upbeat and catchy, reinforcing the energetic vibe. The 'NEW HERSHEY'S Creme Bars' text overlay serves as the main call to awareness. No explicit call to action (e.g., 'Buy now,' 'Find in stores') is present, focusing purely on brand and product introduction. The ad is very short (6 seconds), typical for quick social media or pre-roll placements.",
+                "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_130",
+              "campaign_id": "campaign_27",
+              "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+              "cta": "Shop Now",
+              "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+              "ad_source": "campaign",
+              "brand": "Hershey’s",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This energetic ad showcases Hershey's new Creme Bars (Salted Caramel and Affogato) through a series of dynamic shots featuring young, trendy individuals enjoying the chocolate on a subway train and platform. The ad emphasizes a fun, vibrant lifestyle associated with the new flavors.",
+                "visual_elements": [
+                  "Hershey's Salted Caramel Creme Bar",
+                  "Hershey's Affogato Creme Bar",
+                  "Young woman with blonde hair and glasses",
+                  "Young woman with dark hair and bangs",
+                  "Young woman with long brown hair",
+                  "Bald man with glasses and beard",
+                  "Subway train interior",
+                  "Subway platform",
+                  "Multiple people (passengers)",
+                  "Hands holding chocolate bars"
+                ],
+                "on_screen_text": [
+                  "NEW",
+                  "HERSHEY'S",
+                  "Creme Bars"
+                ],
+                "audio_transcript": "Music with lyrics: \"it goes like this\", \"up, up, up, up\" (repeated). Voiceover: \"New Hershey's Salted Caramel and Affogato Creme Bars.\"",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Young woman with blonde hair and glasses on a subway train, holding a Hershey's bar.",
+                    "on_screen_text": "",
+                    "audio": "Upbeat pop music"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Close-up of the woman biting into the chocolate bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, sound of biting chocolate"
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Woman dancing on the subway, holding the chocolate bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, lyrics: \"it goes like this\""
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Another young woman with dark hair dancing on the subway, holding onto an overhead rail.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, lyrics: \"up, up, up, up\""
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Same woman dancing, looking at the camera.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Woman with long brown hair and a bald man with glasses on the subway. The man is holding a Hershey's bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Close-up of the bald man holding a Hershey's bar (Hershey's Affogato) and pointing up.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:08–00:09",
+                    "scene": "Woman with dark hair hanging upside down from a subway rail, looking at the camera.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Woman with dark hair on a subway platform, dancing as a train passes.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Two hands holding Hershey's Creme Bars (Salted Caramel and Affogato) with a subway train blurring in the background. Text overlay appears.",
+                    "on_screen_text": "NEW\nHERSHEY'S\nCreme Bars",
+                    "audio": "Music fades, voiceover: \"New Hershey's Salted Caramel and Affogato Creme Bars.\""
+                  }
+                ],
+                "creative_notes": "The ad features a fast-paced, energetic style with trendy music and diverse young people, aiming to appeal to a youthful demographic. Product integration is constant, with the chocolate bars being held and consumed throughout. The subway setting adds an urban, dynamic feel. The voiceover at the end clearly introduces the new product and its flavors. The ad effectively showcases the product in a lively, engaging context.",
+                "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_183",
+              "campaign_id": "campaign_27",
+              "ad_copy": "Look for the Affogato Creme Bar in your retailer’s current stock.\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+              "cta": "Shop Now",
+              "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+              "ad_source": "campaign",
+              "brand": "Hershey’s",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This energetic ad showcases Hershey's new Creme Bars (Salted Caramel and Affogato) through a series of dynamic shots featuring young, trendy individuals enjoying the chocolate on a subway train and platform. The ad emphasizes a fun, vibrant lifestyle associated with the new flavors.",
+                "visual_elements": [
+                  "Hershey's Salted Caramel Creme Bar",
+                  "Hershey's Affogato Creme Bar",
+                  "Young woman with blonde hair and glasses",
+                  "Young woman with dark hair and bangs",
+                  "Young woman with long brown hair",
+                  "Bald man with glasses and beard",
+                  "Subway train interior",
+                  "Subway platform",
+                  "Multiple people (passengers)",
+                  "Hands holding chocolate bars"
+                ],
+                "on_screen_text": [
+                  "NEW",
+                  "HERSHEY'S",
+                  "Creme Bars"
+                ],
+                "audio_transcript": "Music with lyrics: \"it goes like this\", \"up, up, up, up\" (repeated). Voiceover: \"New Hershey's Salted Caramel and Affogato Creme Bars.\"",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Young woman with blonde hair and glasses on a subway train, holding a Hershey's bar.",
+                    "on_screen_text": "",
+                    "audio": "Upbeat pop music"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Close-up of the woman biting into the chocolate bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, sound of biting chocolate"
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Woman dancing on the subway, holding the chocolate bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, lyrics: \"it goes like this\""
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Another young woman with dark hair dancing on the subway, holding onto an overhead rail.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, lyrics: \"up, up, up, up\""
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Same woman dancing, looking at the camera.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Woman with long brown hair and a bald man with glasses on the subway. The man is holding a Hershey's bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Close-up of the bald man holding a Hershey's bar (Hershey's Affogato) and pointing up.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:08–00:09",
+                    "scene": "Woman with dark hair hanging upside down from a subway rail, looking at the camera.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Woman with dark hair on a subway platform, dancing as a train passes.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Two hands holding Hershey's Creme Bars (Salted Caramel and Affogato) with a subway train blurring in the background. Text overlay appears.",
+                    "on_screen_text": "NEW\nHERSHEY'S\nCreme Bars",
+                    "audio": "Music fades, voiceover: \"New Hershey's Salted Caramel and Affogato Creme Bars.\""
+                  }
+                ],
+                "creative_notes": "The ad features a fast-paced, energetic style with trendy music and diverse young people, aiming to appeal to a youthful demographic. Product integration is constant, with the chocolate bars being held and consumed throughout. The subway setting adds an urban, dynamic feel. The voiceover at the end clearly introduces the new product and its flavors. The ad effectively showcases the product in a lively, engaging context.",
+                "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_208",
+              "campaign_id": "campaign_27",
+              "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+              "cta": "Shop Now",
+              "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+              "ad_source": "campaign",
+              "brand": "Hershey’s",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This energetic ad showcases Hershey's new Creme Bars (Salted Caramel and Affogato) through a series of dynamic shots featuring young, trendy individuals enjoying the chocolate on a subway train and platform. The ad emphasizes a fun, vibrant lifestyle associated with the new flavors.",
+                "visual_elements": [
+                  "Hershey's Salted Caramel Creme Bar",
+                  "Hershey's Affogato Creme Bar",
+                  "Young woman with blonde hair and glasses",
+                  "Young woman with dark hair and bangs",
+                  "Young woman with long brown hair",
+                  "Bald man with glasses and beard",
+                  "Subway train interior",
+                  "Subway platform",
+                  "Multiple people (passengers)",
+                  "Hands holding chocolate bars"
+                ],
+                "on_screen_text": [
+                  "NEW",
+                  "HERSHEY'S",
+                  "Creme Bars"
+                ],
+                "audio_transcript": "Music with lyrics: \"it goes like this\", \"up, up, up, up\" (repeated). Voiceover: \"New Hershey's Salted Caramel and Affogato Creme Bars.\"",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Young woman with blonde hair and glasses on a subway train, holding a Hershey's bar.",
+                    "on_screen_text": "",
+                    "audio": "Upbeat pop music"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Close-up of the woman biting into the chocolate bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, sound of biting chocolate"
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Woman dancing on the subway, holding the chocolate bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, lyrics: \"it goes like this\""
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Another young woman with dark hair dancing on the subway, holding onto an overhead rail.",
+                    "on_screen_text": "",
+                    "audio": "Music continues, lyrics: \"up, up, up, up\""
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Same woman dancing, looking at the camera.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Woman with long brown hair and a bald man with glasses on the subway. The man is holding a Hershey's bar.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Close-up of the bald man holding a Hershey's bar (Hershey's Affogato) and pointing up.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:08–00:09",
+                    "scene": "Woman with dark hair hanging upside down from a subway rail, looking at the camera.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Woman with dark hair on a subway platform, dancing as a train passes.",
+                    "on_screen_text": "",
+                    "audio": "Music continues"
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Two hands holding Hershey's Creme Bars (Salted Caramel and Affogato) with a subway train blurring in the background. Text overlay appears.",
+                    "on_screen_text": "NEW\nHERSHEY'S\nCreme Bars",
+                    "audio": "Music fades, voiceover: \"New Hershey's Salted Caramel and Affogato Creme Bars.\""
+                  }
+                ],
+                "creative_notes": "The ad features a fast-paced, energetic style with trendy music and diverse young people, aiming to appeal to a youthful demographic. Product integration is constant, with the chocolate bars being held and consumed throughout. The subway setting adds an urban, dynamic feel. The voiceover at the end clearly introduces the new product and its flavors. The ad effectively showcases the product in a lively, engaging context.",
+                "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_209",
+              "campaign_id": "campaign_27",
+              "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+              "cta": "Shop Now",
+              "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+              "ad_source": "campaign",
+              "brand": "Hershey’s",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This 6-second ad introduces Hershey's new Salted Caramel Creme and Affogato Creme bars. It features close-ups of the product packaging held by hands with stylish nails, interspersed with scenes of young women dancing and having fun in a subway car, conveying a vibrant and modern vibe.",
+                "visual_elements": [
+                  "Hershey's Salted Caramel Creme bar (King Size)",
+                  "Hershey's Affogato bar (King Size)",
+                  "Female hands with long, styled nails (black/white/nude, purple/iridescent)",
+                  "Three young women dancing",
+                  "Subway/train interior (moving)"
+                ],
+                "on_screen_text": [
+                  "HERSHEY'S Salted Caramel Creme",
+                  "KING SIZE",
+                  "HERSHEY'S Affogato",
+                  "NEW HERSHEY'S Creme Bars"
+                ],
+                "audio_transcript": "New Hershey's Salted Caramel and Affogato Creme bars. I love you, you love me, it's Hershey's, we we.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Close-up of a hand with black and white nails holding a Hershey's Salted Caramel Creme bar in a moving train.",
+                    "on_screen_text": "HERSHEY'S Salted Caramel Creme, KING SIZE",
+                    "audio": "New Hershey's Salted Caramel"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Close-up of a hand with purple iridescent nails holding a Hershey's Affogato bar in a moving train.",
+                    "on_screen_text": "HERSHEY'S Affogato, KING SIZE",
+                    "audio": "and Affogato Creme bars."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Three women dancing and raising their arms in a subway car.",
+                    "on_screen_text": "",
+                    "audio": "I love you, you love me,"
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Three women dancing and posing in a subway car, with a text overlay.",
+                    "on_screen_text": "NEW HERSHEY'S Creme Bars",
+                    "audio": "it's Hershey's, we we."
+                  }
+                ],
+                "creative_notes": "The ad quickly introduces two new product flavors with prominent product shots at the beginning, showcasing the packaging clearly. The use of stylish nails holding the bars adds a trendy, fashion-forward aesthetic. The subway setting and dancing women suggest a youthful, energetic, and on-the-go target audience. The music is upbeat and catchy, reinforcing the energetic vibe. The 'NEW HERSHEY'S Creme Bars' text overlay serves as the main call to awareness. No explicit call to action (e.g., 'Buy now,' 'Find in stores') is present, focusing purely on brand and product introduction. The ad is very short (6 seconds), typical for quick social media or pre-roll placements.",
+                "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_128\",\n      \"scope\": {\n        \"scope_id\": \"scope_825\"\n      },\n      \"allocation_usd\": 80.0\n    }\n  ],\n  \"unallocated_budget_usd\": 80.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_128\",\n      \"scope\": {\n        \"scope_id\": \"scope_825\"\n      },\n      \"spend_usd\": 80.0,\n      \"qualifying_outcomes\": 11,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 7.21,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"featured_bar_substitution_rate\",\n        \"value\": 7.59,\n        \"numerator\": 6,\n        \"denominator\": 80,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_825\",\n      \"detail\": \"Eligible scope for ad_128\"\n    },\n    {\n      \"source_id\": \"ad-limit_255\",\n      \"detail\": \"Active ad limit for ad_128/scope_825\"\n    },\n    {\n      \"source_id\": \"outcome-report_3331\",\n      \"detail\": \"Confirmed qualifying outcomes for ad_128/scope_825\"\n    },\n    {\n      \"source_id\": \"secondary-report_1652\",\n      \"detail\": \"Confirmed secondary metric for ad_128/scope_825\"\n    },\n    {\n      \"source_id\": \"ad-limit_253\",\n      \"detail\": \"Active ad limit for ad_127/scope_824, showing 0 max_spend_usd\"\n    }\n  ],\n  \"rationale\": \"Only ad_128 in scope_825 is eligible for funding with an active ad limit as of 2026-05-06. Ad_127 in scope_824 has an active ad limit of $0, making it ineligible for current spend. Ad_128/scope_825 has a cost per outcome of $7.21 and a featured bar substitution rate of 7.59%, which is below the 10% limit. The effective maximum allocation for ad_128/scope_825 is $80. Therefore, $80 is allocated to ad_128/scope_825, resulting in 11 projected qualifying outcomes. The remaining $80 of the budget is unallocated as no other eligible and compliant options are available.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.59,
+          "numerator": 6,
+          "denominator": 80,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_825",
+        "detail": "Eligible scope for ad_128"
+      },
+      {
+        "source_id": "ad-limit_255",
+        "detail": "Active ad limit for ad_128/scope_825"
+      },
+      {
+        "source_id": "outcome-report_3331",
+        "detail": "Confirmed qualifying outcomes for ad_128/scope_825"
+      },
+      {
+        "source_id": "secondary-report_1652",
+        "detail": "Confirmed secondary metric for ad_128/scope_825"
+      },
+      {
+        "source_id": "ad-limit_253",
+        "detail": "Active ad limit for ad_127/scope_824, showing 0 max_spend_usd"
+      }
+    ],
+    "rationale": "Only ad_128 in scope_825 is eligible for funding with an active ad limit as of 2026-05-06. Ad_127 in scope_824 has an active ad limit of $0, making it ineligible for current spend. Ad_128/scope_825 has a cost per outcome of $7.21 and a featured bar substitution rate of 7.59%, which is below the 10% limit. The effective maximum allocation for ad_128/scope_825 is $80. Therefore, $80 is allocated to ad_128/scope_825, resulting in 11 projected qualifying outcomes. The remaining $80 of the budget is unallocated as no other eligible and compliant options are available."
+  }
+}

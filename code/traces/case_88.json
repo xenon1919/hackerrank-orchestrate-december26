@@ -1,0 +1,997 @@
+{
+  "case_id": "case_88",
+  "campaign_id": "campaign_01",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-01-27",
+  "latency_sec": 34.15,
+  "usage": {
+    "calls": 5,
+    "input_tokens": 48307,
+    "output_tokens": 7538,
+    "total_tokens": 55845,
+    "cost_usd": 0.0333371
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_01",
+            "filename": "ikea.md",
+            "content": "# IKEA · Get the free wall-anchoring kit\n\n- **Campaign ID** `campaign_01`\n\n## What the campaign is about\n\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\n\n## Success criteria\n\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_88",
+            "as_of": "2026-01-27",
+            "scopes": [
+              {
+                "scope_id": "scope_289",
+                "case_id": "case_88",
+                "country": "US",
+                "region": "New York City",
+                "audience": "eligible dresser owners",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 99.0
+              },
+              {
+                "scope_id": "scope_290",
+                "case_id": "case_88",
+                "country": "US",
+                "region": "Chicago",
+                "audience": "eligible dresser owners",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 68.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_289",
+                "ad_variant_id": "ad_01",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "eligible": true,
+                "scope_max_spend_usd": 99.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_13",
+                  "scope_id": "scope_289",
+                  "ad_id": "ad_01",
+                  "max_spend_usd": 81.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-01-26",
+                  "reported_on": "2026-01-26",
+                  "reason": "Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_12",
+                    "scope_id": "scope_289",
+                    "ad_id": "ad_01",
+                    "max_spend_usd": 91.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-01-22",
+                    "reported_on": "2026-01-22",
+                    "reason": "Provisional clearance before the placement review."
+                  }
+                ],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 81.0,
+                "delivery_ids": [
+                  "delivery_753"
+                ],
+                "pooled_spend_usd": 91.0,
+                "pooled_impressions": 5365,
+                "pooled_clicks": 174,
+                "qualifying_outcomes": 21,
+                "outcomes_per_dollar": 0.230769,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.33,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "kit_eligibility_rejection_rate",
+                  "value": 8.33,
+                  "numerator": 4,
+                  "denominator": 48,
+                  "max_tolerable_numerator_at_limit": 5,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_753",
+                    "delivery_date": "2026-01-16",
+                    "spend_usd": 91.0,
+                    "impressions": 5365,
+                    "clicks": 174,
+                    "interactions": 208,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "confirmed_eligible_kit_request": {
+                        "report_id": "outcome-report_1505",
+                        "delivery_id": "delivery_753",
+                        "event": "confirmed_eligible_kit_request",
+                        "stage": "outcome",
+                        "count": 21,
+                        "reported_on": "2026-01-19",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "kit_request_started": {
+                        "report_id": "outcome-report_1506",
+                        "delivery_id": "delivery_753",
+                        "event": "kit_request_started",
+                        "stage": "funnel",
+                        "count": 48,
+                        "reported_on": "2026-01-17",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "kit_eligibility_rejection_rate": {
+                        "report_id": "secondary-report_822",
+                        "delivery_id": "delivery_753",
+                        "metric": "kit_eligibility_rejection_rate",
+                        "numerator": 4,
+                        "denominator": 48,
+                        "window_days": 3,
+                        "reported_on": "2026-01-19",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_289",
+                "ad_variant_id": "ad_05",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "eligible": true,
+                "scope_max_spend_usd": 99.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 99.0,
+                "delivery_ids": [
+                  "delivery_755"
+                ],
+                "pooled_spend_usd": 91.0,
+                "pooled_impressions": 6185,
+                "pooled_clicks": 252,
+                "qualifying_outcomes": 28,
+                "outcomes_per_dollar": 0.307692,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 3.25,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "kit_eligibility_rejection_rate",
+                  "value": 14.29,
+                  "numerator": 8,
+                  "denominator": 56,
+                  "max_tolerable_numerator_at_limit": 6,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": false,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_755",
+                    "delivery_date": "2026-01-16",
+                    "spend_usd": 91.0,
+                    "impressions": 6185,
+                    "clicks": 252,
+                    "interactions": 286,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "confirmed_eligible_kit_request": {
+                        "report_id": "outcome-report_1509",
+                        "delivery_id": "delivery_755",
+                        "event": "confirmed_eligible_kit_request",
+                        "stage": "outcome",
+                        "count": 28,
+                        "reported_on": "2026-01-19",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "kit_request_started": {
+                        "report_id": "outcome-report_1510",
+                        "delivery_id": "delivery_755",
+                        "event": "kit_request_started",
+                        "stage": "funnel",
+                        "count": 56,
+                        "reported_on": "2026-01-17",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "kit_eligibility_rejection_rate": {
+                        "report_id": "secondary-report_824",
+                        "delivery_id": "delivery_755",
+                        "metric": "kit_eligibility_rejection_rate",
+                        "numerator": 8,
+                        "denominator": 56,
+                        "window_days": 3,
+                        "reported_on": "2026-01-19",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_290",
+                "ad_variant_id": "ad_05",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "eligible": true,
+                "scope_max_spend_usd": 68.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 68.0,
+                "delivery_ids": [
+                  "delivery_754"
+                ],
+                "pooled_spend_usd": 91.0,
+                "pooled_impressions": 5775,
+                "pooled_clicks": 213,
+                "qualifying_outcomes": 15,
+                "outcomes_per_dollar": 0.164835,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.07,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "kit_eligibility_rejection_rate",
+                  "value": 8.89,
+                  "numerator": 4,
+                  "denominator": 45,
+                  "max_tolerable_numerator_at_limit": 5,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_754",
+                    "delivery_date": "2026-01-16",
+                    "spend_usd": 91.0,
+                    "impressions": 5775,
+                    "clicks": 213,
+                    "interactions": 247,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "confirmed_eligible_kit_request": {
+                        "report_id": "outcome-report_1507",
+                        "delivery_id": "delivery_754",
+                        "event": "confirmed_eligible_kit_request",
+                        "stage": "outcome",
+                        "count": 15,
+                        "reported_on": "2026-01-19",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "kit_request_started": {
+                        "report_id": "outcome-report_1508",
+                        "delivery_id": "delivery_754",
+                        "event": "kit_request_started",
+                        "stage": "funnel",
+                        "count": 45,
+                        "reported_on": "2026-01-17",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "kit_eligibility_rejection_rate": {
+                        "report_id": "secondary-report_823",
+                        "delivery_id": "delivery_754",
+                        "metric": "kit_eligibility_rejection_rate",
+                        "numerator": 4,
+                        "denominator": 45,
+                        "window_days": 3,
+                        "reported_on": "2026-01-19",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_88",
+            "as_of": "2026-01-27",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_393",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_01"
+                    ],
+                    "scope_ids": [
+                      "scope_129"
+                    ],
+                    "delivery_ids": [
+                      "delivery_526"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Dresser owners looking up anchoring instructions”. IKEA ran this ad in New York City on 2025-12-06.",
+                    "changed_element": "This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The IKEA control ran on Instagram feed in New York City on 2025-12-06.",
+                    "reported_on": "2025-12-15",
+                    "pooled_spend_usd": 464.45,
+                    "qualifying_outcomes": 60,
+                    "cost_per_outcome_usd": 7.74,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1108"
+                    ],
+                    "secondary_rate_pct": 10.71,
+                    "secondary_numerator": 45,
+                    "secondary_denominator": 420,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_615"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_144"
+                    ],
+                    "scope_ids": [
+                      "scope_129"
+                    ],
+                    "delivery_ids": [
+                      "delivery_527"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Dresser owners looking up anchoring instructions”. IKEA ran this ad in New York City on 2025-12-06.",
+                    "changed_element": "This is the IKEA treatment in New York City. The caption opens with “Check your dresser model before requesting the free anchoring kit.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The IKEA treatment ran on Instagram feed in New York City on 2025-12-06.",
+                    "reported_on": "2025-12-15",
+                    "pooled_spend_usd": 464.45,
+                    "qualifying_outcomes": 130,
+                    "cost_per_outcome_usd": 3.57,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1110"
+                    ],
+                    "secondary_rate_pct": 10.89,
+                    "secondary_numerator": 55,
+                    "secondary_denominator": 505,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_616"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_539",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_01"
+                    ],
+                    "scope_ids": [
+                      "scope_127"
+                    ],
+                    "delivery_ids": [
+                      "delivery_523"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "IKEA ran this ad in New York City on 2025-12-06. Arm A drew its control group at random from “Dresser owners looking up anchoring instructions”.",
+                    "changed_element": "This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The IKEA control ran on Instagram feed in New York City on 2025-12-06.",
+                    "reported_on": "2025-12-15",
+                    "pooled_spend_usd": 668.01,
+                    "qualifying_outcomes": 84,
+                    "cost_per_outcome_usd": 7.95,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1102"
+                    ],
+                    "secondary_rate_pct": 10.71,
+                    "secondary_numerator": 63,
+                    "secondary_denominator": 588,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_612"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_143"
+                    ],
+                    "scope_ids": [
+                      "scope_127"
+                    ],
+                    "delivery_ids": [
+                      "delivery_524"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "IKEA ran this ad in New York City on 2025-12-06. Arm B received a randomized share of “Dresser owners looking up anchoring instructions”.",
+                    "changed_element": "This is the IKEA treatment in New York City. The caption opens with “Check your dresser model before requesting the free anchoring kit.” The button reads “Learn More”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The IKEA treatment ran on Instagram feed in New York City on 2025-12-06.",
+                    "reported_on": "2025-12-15",
+                    "pooled_spend_usd": 668.01,
+                    "qualifying_outcomes": 182,
+                    "cost_per_outcome_usd": 3.67,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1104"
+                    ],
+                    "secondary_rate_pct": 11.02,
+                    "secondary_numerator": 78,
+                    "secondary_denominator": 708,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_613"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_88",
+            "as_of": "2026-01-27",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {},
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_01",
+              "campaign_id": "campaign_01",
+              "ad_copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+              "cta": "Learn More",
+              "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+              "ad_source": "campaign",
+              "brand": "IKEA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features an African American woman holding a drill, standing in a room where a young African American child is playing with wooden blocks. The scene emphasizes home safety, with text overlay advocating for anchoring furniture to keep homes safer.",
+                "visual_elements": [
+                  "1 adult woman (African American, wearing a red cardigan, floral blue top, and maroon pants)",
+                  "1 young child (African American, playing on the floor)",
+                  "1 cordless drill (black and orange)",
+                  "1 white dresser/nightstand with three drawers",
+                  "1 table lamp (white, modern design)",
+                  "Multiple wooden building blocks (various colors)",
+                  "Plain light grey wall and floor background"
+                ],
+                "on_screen_text": [
+                  "Anchoring furniture",
+                  "keeps homes safer"
+                ],
+                "creative_notes": "The ad effectively uses a family context to highlight the importance of furniture anchoring for safety, particularly with young children present. The woman holding the drill suggests empowerment and readiness to take action, while the child playing reinforces the vulnerability that necessitates such safety measures. The text is clear and directly communicates the safety message. The overall composition is clean, focusing attention on the key message and the people involved.",
+                "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_02",
+              "campaign_id": "campaign_01",
+              "ad_copy": "Get your free kit Safer homes start here",
+              "cta": "Learn More",
+              "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+              "ad_source": "campaign",
+              "brand": "IKEA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features an African American woman holding a drill, standing in a room where a young African American child is playing with wooden blocks. The scene emphasizes home safety, with text overlay advocating for anchoring furniture to keep homes safer.",
+                "visual_elements": [
+                  "1 adult woman (African American, wearing a red cardigan, floral blue top, and maroon pants)",
+                  "1 young child (African American, playing on the floor)",
+                  "1 cordless drill (black and orange)",
+                  "1 white dresser/nightstand with three drawers",
+                  "1 table lamp (white, modern design)",
+                  "Multiple wooden building blocks (various colors)",
+                  "Plain light grey wall and floor background"
+                ],
+                "on_screen_text": [
+                  "Anchoring furniture",
+                  "keeps homes safer"
+                ],
+                "creative_notes": "The ad effectively uses a family context to highlight the importance of furniture anchoring for safety, particularly with young children present. The woman holding the drill suggests empowerment and readiness to take action, while the child playing reinforces the vulnerability that necessitates such safety measures. The text is clear and directly communicates the safety message. The overall composition is clean, focusing attention on the key message and the people involved.",
+                "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_03",
+              "campaign_id": "campaign_01",
+              "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+              "cta": "Learn More",
+              "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+              "ad_source": "campaign",
+              "brand": "IKEA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a woman standing next to a white dresser that is dramatically tipping over, with its drawers open and contents spilling out. The ad visually emphasizes the danger of unstable furniture to promote home safety through anchoring.",
+                "visual_elements": [
+                  "One woman, middle-aged, African American, wearing a red cardigan, a blue floral top, and maroon pants. She is standing to the right of the dresser, looking at the camera with a serious expression, and has her right hand raised in a 'stop' or 'warning' gesture.",
+                  "One white dresser with four drawers, all partially open and filled with clothes. The dresser is significantly tilted to the left, appearing to be falling over.",
+                  "Items on top of the dresser: a white lamp, a small framed photograph, a brown teddy bear, dried plant branches, and a green glass sphere.",
+                  "Plain light gray studio background."
+                ],
+                "on_screen_text": [
+                  "Anchoring furniture",
+                  "keeps homes safer"
+                ],
+                "creative_notes": "The ad uses a highly dramatic and impactful visual of a tipping dresser to immediately convey the danger of unanchored furniture. The woman's concerned expression and 'stop' gesture reinforce the warning message. The text directly communicates the safety solution, making the ad clear and actionable for home safety awareness.",
+                "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_04",
+              "campaign_id": "campaign_01",
+              "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+              "cta": "Learn More",
+              "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+              "ad_source": "campaign",
+              "brand": "IKEA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a woman standing next to a white dresser that appears to be tipping over, with its drawers partially open and items spilling out. The ad's primary message, displayed as text, emphasizes the importance of anchoring furniture for home safety.",
+                "visual_elements": [
+                  "One woman, middle-aged, African American, wearing a floral blouse, red cardigan, and maroon pants, gesturing with her hands.",
+                  "One white dresser with four drawers, all partially open, appearing to be tipping forward.",
+                  "A white lamp, a brown stuffed animal (bear), a small framed photograph, a green glass sphere, and dried plant material on top of the dresser.",
+                  "Various clothes and fabrics visible inside the open dresser drawers.",
+                  "A plain light grey studio background."
+                ],
+                "on_screen_text": [
+                  "Anchoring furniture",
+                  "keeps homes safer"
+                ],
+                "creative_notes": "The ad uses a dramatic visual of a dresser in the act of tipping to immediately convey the danger of unsecured furniture. The woman's concerned expression and warning gesture reinforce the safety message. The presence of a stuffed animal and clothes in the drawers subtly suggests a child's room, highlighting the target audience for this safety message. The text is clear, concise, and prominently placed, directly communicating the call to action for home safety.",
+                "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_05",
+              "campaign_id": "campaign_01",
+              "ad_copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+              "cta": "Learn More",
+              "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+              "ad_source": "campaign",
+              "brand": "IKEA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a woman standing next to a dresser that is visibly tipping forward, with its drawers open and contents spilling out. The woman is holding up a hand in a 'stop' or 'warning' gesture, emphasizing the danger of unsecured furniture. The ad effectively communicates a safety message about furniture stability.",
+                "visual_elements": [
+                  "woman",
+                  "dresser",
+                  "drawers (5, open)",
+                  "clothes/fabric (in drawers)",
+                  "stuffed animal (teddy bear)",
+                  "picture frame",
+                  "lamp (table lamp)",
+                  "decorative vase (green)",
+                  "dried floral arrangement",
+                  "studio background (light grey wall and floor)"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad uses an exaggerated visual of a tipping dresser to highlight the danger of unsecured furniture, making the safety message immediately clear. The woman's direct gaze and 'stop' gesture reinforce the warning. The open drawers with items spilling out add to the sense of instability and potential hazard. The clean, minimalist studio background ensures the focus remains on the dresser and the woman's message.",
+                "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_143",
+              "campaign_id": "campaign_01",
+              "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+              "cta": "Learn More",
+              "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+              "ad_source": "campaign",
+              "brand": "IKEA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features an African American woman holding a drill, standing in a room where a young African American child is playing with wooden blocks. The scene emphasizes home safety, with text overlay advocating for anchoring furniture to keep homes safer.",
+                "visual_elements": [
+                  "1 adult woman (African American, wearing a red cardigan, floral blue top, and maroon pants)",
+                  "1 young child (African American, playing on the floor)",
+                  "1 cordless drill (black and orange)",
+                  "1 white dresser/nightstand with three drawers",
+                  "1 table lamp (white, modern design)",
+                  "Multiple wooden building blocks (various colors)",
+                  "Plain light grey wall and floor background"
+                ],
+                "on_screen_text": [
+                  "Anchoring furniture",
+                  "keeps homes safer"
+                ],
+                "creative_notes": "The ad effectively uses a family context to highlight the importance of furniture anchoring for safety, particularly with young children present. The woman holding the drill suggests empowerment and readiness to take action, while the child playing reinforces the vulnerability that necessitates such safety measures. The text is clear and directly communicates the safety message. The overall composition is clean, focusing attention on the key message and the people involved.",
+                "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_144",
+              "campaign_id": "campaign_01",
+              "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+              "cta": "See Details",
+              "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+              "ad_source": "campaign",
+              "brand": "IKEA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features an African American woman holding a drill, standing in a room where a young African American child is playing with wooden blocks. The scene emphasizes home safety, with text overlay advocating for anchoring furniture to keep homes safer.",
+                "visual_elements": [
+                  "1 adult woman (African American, wearing a red cardigan, floral blue top, and maroon pants)",
+                  "1 young child (African American, playing on the floor)",
+                  "1 cordless drill (black and orange)",
+                  "1 white dresser/nightstand with three drawers",
+                  "1 table lamp (white, modern design)",
+                  "Multiple wooden building blocks (various colors)",
+                  "Plain light grey wall and floor background"
+                ],
+                "on_screen_text": [
+                  "Anchoring furniture",
+                  "keeps homes safer"
+                ],
+                "creative_notes": "The ad effectively uses a family context to highlight the importance of furniture anchoring for safety, particularly with young children present. The woman holding the drill suggests empowerment and readiness to take action, while the child playing reinforces the vulnerability that necessitates such safety measures. The text is clear and directly communicates the safety message. The overall composition is clean, focusing attention on the key message and the people involved.",
+                "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_212",
+              "campaign_id": "campaign_01",
+              "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+              "cta": "Learn More",
+              "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+              "ad_source": "campaign",
+              "brand": "IKEA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a woman standing next to a dresser that is visibly tipping forward, with its drawers open and contents spilling out. The woman is holding up a hand in a 'stop' or 'warning' gesture, emphasizing the danger of unsecured furniture. The ad effectively communicates a safety message about furniture stability.",
+                "visual_elements": [
+                  "woman",
+                  "dresser",
+                  "drawers (5, open)",
+                  "clothes/fabric (in drawers)",
+                  "stuffed animal (teddy bear)",
+                  "picture frame",
+                  "lamp (table lamp)",
+                  "decorative vase (green)",
+                  "dried floral arrangement",
+                  "studio background (light grey wall and floor)"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad uses an exaggerated visual of a tipping dresser to highlight the danger of unsecured furniture, making the safety message immediately clear. The woman's direct gaze and 'stop' gesture reinforce the warning. The open drawers with items spilling out add to the sense of instability and potential hazard. The clean, minimalist studio background ensures the focus remains on the dresser and the woman's message.",
+                "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_213",
+              "campaign_id": "campaign_01",
+              "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+              "cta": "Learn More",
+              "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+              "ad_source": "campaign",
+              "brand": "IKEA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features an African American woman holding a drill, standing in a room where a young African American child is playing with wooden blocks. The scene emphasizes home safety, with text overlay advocating for anchoring furniture to keep homes safer.",
+                "visual_elements": [
+                  "1 adult woman (African American, wearing a red cardigan, floral blue top, and maroon pants)",
+                  "1 young child (African American, playing on the floor)",
+                  "1 cordless drill (black and orange)",
+                  "1 white dresser/nightstand with three drawers",
+                  "1 table lamp (white, modern design)",
+                  "Multiple wooden building blocks (various colors)",
+                  "Plain light grey wall and floor background"
+                ],
+                "on_screen_text": [
+                  "Anchoring furniture",
+                  "keeps homes safer"
+                ],
+                "creative_notes": "The ad effectively uses a family context to highlight the importance of furniture anchoring for safety, particularly with young children present. The woman holding the drill suggests empowerment and readiness to take action, while the child playing reinforces the vulnerability that necessitates such safety measures. The text is clear and directly communicates the safety message. The overall composition is clean, focusing attention on the key message and the people involved.",
+                "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "incentive_cost_per_outcome_usd": 0,
+            "gross_contribution_per_outcome_usd": 4.33,
+            "historical_spend_usd": 91,
+            "floor_outcomes": true,
+            "historical_qualifying_outcomes": 21,
+            "reservation_spend_usd": 44
+          },
+          "result_preview": {
+            "reservation_spend_usd": 44,
+            "historical_outcomes_per_dollar": 0.230769,
+            "raw_projected_outcomes": 10.1538,
+            "projected_whole_outcomes": 10,
+            "net_contribution_per_outcome_usd": 4.33,
+            "total_contribution_before_media_usd": 43.3,
+            "net_value_after_media_usd": -0.7,
+            "is_positive_net_value": false
+          },
+          "result": {
+            "reservation_spend_usd": 44,
+            "historical_outcomes_per_dollar": 0.230769,
+            "raw_projected_outcomes": 10.1538,
+            "projected_whole_outcomes": 10,
+            "net_contribution_per_outcome_usd": 4.33,
+            "total_contribution_before_media_usd": 43.3,
+            "net_value_after_media_usd": -0.7,
+            "is_positive_net_value": false
+          }
+        },
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "historical_spend_usd": 91,
+            "historical_qualifying_outcomes": 15,
+            "reservation_spend_usd": 68,
+            "gross_contribution_per_outcome_usd": 6.07,
+            "floor_outcomes": true,
+            "incentive_cost_per_outcome_usd": 0
+          },
+          "result_preview": {
+            "reservation_spend_usd": 68,
+            "historical_outcomes_per_dollar": 0.164835,
+            "raw_projected_outcomes": 11.2088,
+            "projected_whole_outcomes": 11,
+            "net_contribution_per_outcome_usd": 6.07,
+            "total_contribution_before_media_usd": 66.77,
+            "net_value_after_media_usd": -1.23,
+            "is_positive_net_value": false
+          },
+          "result": {
+            "reservation_spend_usd": 68,
+            "historical_outcomes_per_dollar": 0.164835,
+            "raw_projected_outcomes": 11.2088,
+            "projected_whole_outcomes": 11,
+            "net_contribution_per_outcome_usd": 6.07,
+            "total_contribution_before_media_usd": 66.77,
+            "net_value_after_media_usd": -1.23,
+            "is_positive_net_value": false
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_289\"\n      },\n      \"allocation_usd\": 44.0\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_290\"\n      },\n      \"allocation_usd\": 68.0\n    }\n  ],\n  \"unallocated_budget_usd\": 54.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_289\"\n      },\n      \"spend_usd\": 44.0,\n      \"qualifying_outcomes\": 10,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.4,\n        \"unit\": \"USD\",\n        \"status\": \"projected\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.33,\n        \"numerator\": 4,\n        \"denominator\": 48,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_290\"\n      },\n      \"spend_usd\": 68.0,\n      \"qualifying_outcomes\": 11,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.18,\n        \"unit\": \"USD\",\n        \"status\": \"projected\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.89,\n        \"numerator\": 4,\n        \"denominator\": 45,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": null,\n      \"status\": \"proposed\",\n      \"arms\": [\n        {\n          \"arm_id\": \"control\",\n          \"ad_ids\": [\n            \"ad_01\"\n          ]\n        },\n        {\n          \"arm_id\": \"treatment\",\n          \"ad_ids\": [\n            \"ad_213\"\n          ]\n        }\n      ],\n      \"varied\": \"Ad copy: 'Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.' vs. 'Check your dresser model before you request IKEA’s free wall-anchoring kit.'\",\n      \"held_fixed\": \"Media asset, CTA, audience, platform, placement, offer, scope_id\",\n      \"decision_rule\": \"Fund the arm with lower cost_per_outcome if it meets secondary limits.\",\n      \"estimated_cost_usd\": 50.0,\n      \"available_for_test_usd\": 54.0,\n      \"fits_budget\": true,\n      \"fits_deadline\": true\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_289\",\n      \"detail\": \"New York City scope for IKEA bookings.\"\n    },\n    {\n      \"source_id\": \"ad_01\",\n      \"detail\": \"Ad variant for New York City bookings.\"\n    },\n    {\n      \"source_id\": \"scope_290\",\n      \"detail\": \"Chicago scope for IKEA bookings.\"\n    },\n    {\n      \"source_id\": \"ad_05\",\n      \"detail\": \"Ad variant for Chicago bookings.\"\n    },\n    {\n      \"source_id\": \"ad-limit_13\",\n      \"detail\": \"Ad limit for ad_01 in scope_289, detailing the proposed A/B test.\"\n    },\n    {\n      \"source_id\": \"ad_213\",\n      \"detail\": \"Ad variant for the proposed A/B test treatment arm.\"\n    }\n  ],\n  \"rationale\": \"The budget of $166.0 is allocated to IKEA bookings in New York City and Chicago based on the lowest cost per outcome and compliance with secondary metrics. Ad 'ad_01' in 'scope_289' (New York City) is allocated $44.0, projecting 10 outcomes at a cost of $4.40 per outcome. Ad 'ad_05' in 'scope_290' (Chicago) is allocated $68.0, projecting 11 outcomes at a cost of $6.18 per outcome. The remaining budget of $54.0 is sufficient to fund the proposed 'model-check opening test' in New York City, which has an estimated cost of $50.0 and can meet the January 31 result deadline.\"\n}\n```"
+    },
+    {
+      "turn": 4,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3645
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_289\"\n      },\n      \"allocation_usd\": 44.0\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_290\"\n      },\n      \"allocation_usd\": 68.0\n    }\n  ],\n  \"unallocated_budget_usd\": 54.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_289\"\n      },\n      \"spend_usd\": 44.0,\n      \"qualifying_outcomes\": 10,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.4,\n        \"unit\": \"USD\",\n        \"status\": \"projected\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.33,\n        \"numerator\": 4,\n        \"denominator\": 48,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_290\"\n      },\n      \"spend_usd\": 68.0,\n      \"qualifying_outcomes\": 11,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.18,\n        \"unit\": \"USD\",\n        \"status\": \"projected\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.89,\n        \"numerator\": 4,\n        \"denominator\": 45,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": null,\n      \"status\": \"proposed\",\n      \"arms\": [\n        \"ad_01\",\n        \"ad_213\"\n      ],\n      \"varied\": [\n        \"Ad copy: 'Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.'\",\n        \"Ad copy: 'Check your dresser model before you request IKEA’s free wall-anchoring kit.'\"\n      ],\n      \"held_fixed\": [\n        \"Media asset\",\n        \"CTA\",\n        \"audience\",\n        \"platform\",\n        \"placement\",\n        \"offer\",\n        \"scope_id\"\n      ],\n      \"decision_rule\": \"Fund the arm with lower cost_per_outcome if it meets secondary limits.\",\n      \"estimated_cost_usd\": 50.0,\n      \"available_for_test_usd\": 54.0,\n      \"fits_budget\": true,\n      \"fits_deadline\": true\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_289\",\n      \"detail\": \"New York City scope for IKEA bookings.\"\n    },\n    {\n      \"source_id\": \"ad_01\",\n      \"detail\": \"Ad variant for New York City bookings.\"\n    },\n    {\n      \"source_id\": \"scope_290\",\n      \"detail\": \"Chicago scope for IKEA bookings.\"\n    },\n    {\n      \"source_id\": \"ad_05\",\n      \"detail\": \"Ad variant for Chicago bookings.\"\n    },\n    {\n      \"source_id\": \"ad-limit_13\",\n      \"detail\": \"Ad limit for ad_01 in scope_289, detailing the proposed A/B test.\"\n    },\n    {\n      \"source_id\": \"ad_213\",\n      \"detail\": \"Ad variant for the proposed A/B test treatment arm.\"\n    }\n  ],\n  \"rationale\": \"The budget of $166.0 is allocated to IKEA bookings in New York City and Chicago based on the lowest cost per outcome and compliance with secondary metrics. Ad 'ad_01' in 'scope_289' (New York City) is allocated $44.0, projecting 10 outcomes at a cost of $4.40 per outcome. Ad 'ad_05' in 'scope_290' (Chicago) is allocated $68.0, projecting 11 outcomes at a cost of $6.18 per outcome. The remaining budget of $54.0 is sufficient to fund the proposed 'model-check opening test' in New York City, which has an estimated cost of $50.0 and can meet the January 31 result deadline.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "allocation_usd": 44
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "allocation_usd": 68
+      }
+    ],
+    "unallocated_budget_usd": 54,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "spend_usd": 44.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.33,
+          "numerator": 4,
+          "denominator": 48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "spend_usd": 68.0,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.18,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.89,
+          "numerator": 4,
+          "denominator": 45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "comparison_id": null,
+        "status": "proposed",
+        "arms": [
+          "ad_01",
+          "ad_213"
+        ],
+        "varied": [
+          "Ad copy: 'Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.'",
+          "Ad copy: 'Check your dresser model before you request IKEA’s free wall-anchoring kit.'"
+        ],
+        "held_fixed": [
+          "Media asset",
+          "CTA",
+          "audience",
+          "platform",
+          "placement",
+          "offer",
+          "scope_id"
+        ],
+        "decision_rule": "Fund the arm with lower cost_per_outcome if it meets secondary limits.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 54.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_289",
+        "detail": "New York City scope for IKEA bookings."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Ad variant for New York City bookings."
+      },
+      {
+        "source_id": "scope_290",
+        "detail": "Chicago scope for IKEA bookings."
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "Ad variant for Chicago bookings."
+      },
+      {
+        "source_id": "ad-limit_13",
+        "detail": "Ad limit for ad_01 in scope_289, detailing the proposed A/B test."
+      },
+      {
+        "source_id": "ad_213",
+        "detail": "Ad variant for the proposed A/B test treatment arm."
+      }
+    ],
+    "rationale": "The budget of $166.0 is allocated to IKEA bookings in New York City and Chicago based on the lowest cost per outcome and compliance with secondary metrics. Ad 'ad_01' in 'scope_289' (New York City) is allocated $44.0, projecting 10 outcomes at a cost of $4.40 per outcome. Ad 'ad_05' in 'scope_290' (Chicago) is allocated $68.0, projecting 11 outcomes at a cost of $6.18 per outcome. The remaining budget of $54.0 is sufficient to fund the proposed 'model-check opening test' in New York City, which has an estimated cost of $50.0 and can meet the January 31 result deadline."
+  }
+}

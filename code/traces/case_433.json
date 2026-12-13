@@ -1,0 +1,1169 @@
+{
+  "case_id": "case_433",
+  "campaign_id": "campaign_05",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-02-22",
+  "latency_sec": 32.07,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 41388,
+    "output_tokens": 6038,
+    "total_tokens": 47426,
+    "cost_usd": 0.0275114
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_05",
+            "filename": "postman.md",
+            "content": "# Postman · Get more platform engineering guide downloads\n\n- **Campaign ID** `campaign_05`\n\n## What the campaign is about\n\nGet platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl. The campaign also offers an edition for financial-services teams.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same reporting cohort. If the cohort has zero confirmed downloads, report its spend and zero downloads and leave the ratio blank.\n- **Qualifying outcome** An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person across the campaign.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_433",
+            "as_of": "2026-02-22",
+            "scopes": [
+              {
+                "scope_id": "scope_253",
+                "case_id": "case_433",
+                "country": "US",
+                "region": "United States",
+                "audience": "platform engineering leads",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 110.0
+              },
+              {
+                "scope_id": "scope_254",
+                "case_id": "case_433",
+                "country": "US",
+                "region": "United States",
+                "audience": "financial services API leads",
+                "platform": "Instagram",
+                "channel": "instagram_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              },
+              {
+                "scope_id": "scope_255",
+                "case_id": "case_433",
+                "country": "US",
+                "region": "United States",
+                "audience": "platform engineering leads",
+                "platform": "LinkedIn",
+                "channel": "linkedin_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              },
+              {
+                "scope_id": "scope_256",
+                "case_id": "case_433",
+                "country": "CA",
+                "region": "Canada",
+                "audience": "platform engineering leads",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-CA",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_253",
+                "ad_variant_id": "ad_24",
+                "ad_source": "campaign",
+                "brand": "Postman",
+                "eligible": true,
+                "scope_max_spend_usd": 110.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_698",
+                  "scope_id": "scope_253",
+                  "ad_id": "ad_24",
+                  "max_spend_usd": 110.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-02-21",
+                  "reported_on": "2026-02-21",
+                  "reason": "Both slots attach to this general PDF version and share the same US population rules. Start February 22 and allow two more days after delivery for confirmed download and failure reports. Standard costs $28 total, needs 24 assigned users per arm, has 30 available per arm in total, and delivers 12 per arm per day. Accelerated costs $22 total, needs 16 per arm, can deliver 16 per arm per day, and has 17 approved unique users per arm in total for the entire slot. The slots are mutually exclusive and the minimums apply to both arms. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_697",
+                    "scope_id": "scope_253",
+                    "ad_id": "ad_24",
+                    "max_spend_usd": 110.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-02-19",
+                    "reported_on": "2026-02-19",
+                    "reason": "Provisional accelerated quote: $19 and 28 available per arm. The audience roster had not been deduplicated when this was quoted."
+                  }
+                ],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 110.0,
+                "delivery_ids": [
+                  "delivery_715"
+                ],
+                "pooled_spend_usd": 90.0,
+                "pooled_impressions": 6000,
+                "pooled_clicks": 126,
+                "qualifying_outcomes": 17,
+                "outcomes_per_dollar": 0.188889,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.29,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "failed_guide_delivery_rate",
+                  "value": 5.56,
+                  "numerator": 1,
+                  "denominator": 18,
+                  "max_tolerable_numerator_at_limit": 1,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_715",
+                    "delivery_date": "2026-02-16",
+                    "spend_usd": 90.0,
+                    "impressions": 6000,
+                    "clicks": 126,
+                    "interactions": 158,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "unique_confirmed_intended_guide_download": {
+                        "report_id": "outcome-report_1486",
+                        "delivery_id": "delivery_715",
+                        "event": "unique_confirmed_intended_guide_download",
+                        "stage": "outcome",
+                        "count": 17,
+                        "reported_on": "2026-02-18",
+                        "settles_on": null,
+                        "measurement_definition": "First successfully delivered intended PDF per eligible person within 48 hours of the assigned ad click."
+                      },
+                      "intended_guide_delivery_attempt": {
+                        "report_id": "outcome-report_1485",
+                        "delivery_id": "delivery_715",
+                        "event": "intended_guide_delivery_attempt",
+                        "stage": "funnel",
+                        "count": 18,
+                        "reported_on": "2026-02-18",
+                        "settles_on": null,
+                        "measurement_definition": "Eligible first delivery attempts for the PDF linked in this ad."
+                      }
+                    },
+                    "latest_secondary": {
+                      "failed_guide_delivery_rate": {
+                        "report_id": "secondary-report_813",
+                        "delivery_id": "delivery_715",
+                        "metric": "failed_guide_delivery_rate",
+                        "numerator": 1,
+                        "denominator": 18,
+                        "window_days": 2,
+                        "reported_on": "2026-02-18",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_254",
+                "ad_variant_id": "ad_25",
+                "ad_source": "campaign",
+                "brand": "Postman",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_716"
+                ],
+                "pooled_spend_usd": 90.0,
+                "pooled_impressions": 5600,
+                "pooled_clicks": 238,
+                "qualifying_outcomes": 13,
+                "outcomes_per_dollar": 0.144444,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.92,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "failed_guide_delivery_rate",
+                  "value": 7.14,
+                  "numerator": 1,
+                  "denominator": 14,
+                  "max_tolerable_numerator_at_limit": 1,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_716",
+                    "delivery_date": "2026-02-16",
+                    "spend_usd": 90.0,
+                    "impressions": 5600,
+                    "clicks": 238,
+                    "interactions": 281,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "unique_confirmed_intended_guide_download": {
+                        "report_id": "outcome-report_1488",
+                        "delivery_id": "delivery_716",
+                        "event": "unique_confirmed_intended_guide_download",
+                        "stage": "outcome",
+                        "count": 13,
+                        "reported_on": "2026-02-18",
+                        "settles_on": null,
+                        "measurement_definition": "First successfully delivered intended PDF per eligible person within 48 hours of the assigned ad click."
+                      },
+                      "intended_guide_delivery_attempt": {
+                        "report_id": "outcome-report_1487",
+                        "delivery_id": "delivery_716",
+                        "event": "intended_guide_delivery_attempt",
+                        "stage": "funnel",
+                        "count": 14,
+                        "reported_on": "2026-02-18",
+                        "settles_on": null,
+                        "measurement_definition": "Eligible first delivery attempts for the PDF linked in this ad."
+                      }
+                    },
+                    "latest_secondary": {
+                      "failed_guide_delivery_rate": {
+                        "report_id": "secondary-report_814",
+                        "delivery_id": "delivery_716",
+                        "metric": "failed_guide_delivery_rate",
+                        "numerator": 1,
+                        "denominator": 14,
+                        "window_days": 2,
+                        "reported_on": "2026-02-18",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_255",
+                "ad_variant_id": "ad_27",
+                "ad_source": "campaign",
+                "brand": "Postman",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_717"
+                ],
+                "pooled_spend_usd": 214.0,
+                "pooled_impressions": 14200,
+                "pooled_clicks": 627,
+                "qualifying_outcomes": null,
+                "outcomes_per_dollar": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": null,
+                  "unit": "USD",
+                  "status": "unavailable",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "failed_guide_delivery_rate",
+                  "value": null,
+                  "numerator": null,
+                  "denominator": null,
+                  "max_tolerable_numerator_at_limit": null,
+                  "unit": "percent",
+                  "status": "unavailable",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": null,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_717",
+                    "delivery_date": "2026-01-22",
+                    "spend_usd": 214.0,
+                    "impressions": 14200,
+                    "clicks": 627,
+                    "interactions": 711,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "engaged_landing_page_session": {
+                        "report_id": "outcome-report_1492",
+                        "delivery_id": "delivery_717",
+                        "event": "engaged_landing_page_session",
+                        "stage": "funnel",
+                        "count": 36,
+                        "reported_on": "2026-01-23",
+                        "settles_on": null,
+                        "measurement_definition": "Numerator for the old dashboard engagement rate. A session counted after 10 seconds on the page."
+                      },
+                      "landing_page_session": {
+                        "report_id": "outcome-report_1491",
+                        "delivery_id": "delivery_717",
+                        "event": "landing_page_session",
+                        "stage": "funnel",
+                        "count": 480,
+                        "reported_on": "2026-01-23",
+                        "settles_on": null,
+                        "measurement_definition": "Denominator for the old dashboard engagement rate. The export covers one complete day and only the first six hours of the following day."
+                      }
+                    },
+                    "latest_secondary": {}
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_256",
+                "ad_variant_id": "ad_24",
+                "ad_source": "campaign",
+                "brand": "Postman",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_718"
+                ],
+                "pooled_spend_usd": 75.0,
+                "pooled_impressions": 4700,
+                "pooled_clicks": 160,
+                "qualifying_outcomes": 30,
+                "outcomes_per_dollar": 0.4,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 2.5,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "failed_guide_delivery_rate",
+                  "value": 3.23,
+                  "numerator": 1,
+                  "denominator": 31,
+                  "max_tolerable_numerator_at_limit": 2,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_718",
+                    "delivery_date": "2026-02-16",
+                    "spend_usd": 75.0,
+                    "impressions": 4700,
+                    "clicks": 160,
+                    "interactions": 193,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "unique_confirmed_intended_guide_download": {
+                        "report_id": "outcome-report_1490",
+                        "delivery_id": "delivery_718",
+                        "event": "unique_confirmed_intended_guide_download",
+                        "stage": "outcome",
+                        "count": 30,
+                        "reported_on": "2026-02-18",
+                        "settles_on": null,
+                        "measurement_definition": "First successfully delivered intended PDF per eligible person within 48 hours of the assigned ad click."
+                      },
+                      "intended_guide_delivery_attempt": {
+                        "report_id": "outcome-report_1489",
+                        "delivery_id": "delivery_718",
+                        "event": "intended_guide_delivery_attempt",
+                        "stage": "funnel",
+                        "count": 31,
+                        "reported_on": "2026-02-18",
+                        "settles_on": null,
+                        "measurement_definition": "Eligible first delivery attempts for the PDF linked in this ad."
+                      }
+                    },
+                    "latest_secondary": {
+                      "failed_guide_delivery_rate": {
+                        "report_id": "secondary-report_815",
+                        "delivery_id": "delivery_718",
+                        "metric": "failed_guide_delivery_rate",
+                        "numerator": 1,
+                        "denominator": 31,
+                        "window_days": 2,
+                        "reported_on": "2026-02-18",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_433",
+            "as_of": "2026-02-22",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_241",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_211"
+                    ],
+                    "scope_ids": [
+                      "scope_1186"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2107"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2107 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset.",
+                    "reported_on": "2026-02-19",
+                    "pooled_spend_usd": 558.46,
+                    "qualifying_outcomes": 68,
+                    "cost_per_outcome_usd": 8.21,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5254"
+                    ],
+                    "secondary_rate_pct": 5.56,
+                    "secondary_numerator": 20,
+                    "secondary_denominator": 360,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2155"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_210"
+                    ],
+                    "scope_ids": [
+                      "scope_1186"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2108"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2108 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset.",
+                    "reported_on": "2026-02-19",
+                    "pooled_spend_usd": 558.46,
+                    "qualifying_outcomes": 92,
+                    "cost_per_outcome_usd": 6.07,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5255"
+                    ],
+                    "secondary_rate_pct": 5.88,
+                    "secondary_numerator": 17,
+                    "secondary_denominator": 289,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2156"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_244",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_24"
+                    ],
+                    "scope_ids": [
+                      "scope_146"
+                    ],
+                    "delivery_ids": [
+                      "delivery_552"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Platform engineering leads reviewing API ownership”. Postman ran this ad in United States on 2026-01-16.",
+                    "changed_element": "This is the Postman control in United States. The caption opens with “Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API…” The button reads “Download”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Download” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Postman control ran on LinkedIn feed in United States on 2026-01-16.",
+                    "reported_on": "2026-01-25",
+                    "pooled_spend_usd": 484.32,
+                    "qualifying_outcomes": 72,
+                    "cost_per_outcome_usd": 6.73,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1160"
+                    ],
+                    "secondary_rate_pct": 7.45,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 376,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_642"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_150"
+                    ],
+                    "scope_ids": [
+                      "scope_146"
+                    ],
+                    "delivery_ids": [
+                      "delivery_553"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Platform engineering leads reviewing API ownership”. Postman ran this ad in United States on 2026-01-16.",
+                    "changed_element": "This is the Postman treatment in United States. The caption opens with “Find out who owns each API before your next platform review.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Download” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Postman treatment ran on LinkedIn feed in United States on 2026-01-16.",
+                    "reported_on": "2026-01-25",
+                    "pooled_spend_usd": 484.32,
+                    "qualifying_outcomes": 156,
+                    "cost_per_outcome_usd": 3.1,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1162"
+                    ],
+                    "secondary_rate_pct": 6.84,
+                    "secondary_numerator": 40,
+                    "secondary_denominator": 585,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_643"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_337",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_24"
+                    ],
+                    "scope_ids": [
+                      "scope_144"
+                    ],
+                    "delivery_ids": [
+                      "delivery_549"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Platform engineering leads reviewing API ownership”. Postman ran this ad in United States on 2026-01-12.",
+                    "changed_element": "This is the Postman control in United States. The caption opens with “Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API…” The button reads “Download”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Postman control ran on LinkedIn feed in United States on 2026-01-12.",
+                    "reported_on": "2026-01-21",
+                    "pooled_spend_usd": 525.42,
+                    "qualifying_outcomes": 72,
+                    "cost_per_outcome_usd": 7.3,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1154"
+                    ],
+                    "secondary_rate_pct": 7.45,
+                    "secondary_numerator": 35,
+                    "secondary_denominator": 470,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_639"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_149"
+                    ],
+                    "scope_ids": [
+                      "scope_144"
+                    ],
+                    "delivery_ids": [
+                      "delivery_550"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Platform engineering leads reviewing API ownership”. Postman ran this ad in United States on 2026-01-12.",
+                    "changed_element": "This is the Postman treatment in United States. The caption opens with “Find out who owns each API before your next platform review.” The button reads “Download”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Postman treatment ran on LinkedIn feed in United States on 2026-01-12.",
+                    "reported_on": "2026-01-21",
+                    "pooled_spend_usd": 525.42,
+                    "qualifying_outcomes": 156,
+                    "cost_per_outcome_usd": 3.37,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1156"
+                    ],
+                    "secondary_rate_pct": 7.26,
+                    "secondary_numerator": 45,
+                    "secondary_denominator": 620,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_640"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_579",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_211"
+                    ],
+                    "scope_ids": [
+                      "scope_1342"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2322"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2322 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset.",
+                    "reported_on": "2026-02-19",
+                    "pooled_spend_usd": 558.46,
+                    "qualifying_outcomes": 68,
+                    "cost_per_outcome_usd": 8.21,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5256"
+                    ],
+                    "secondary_rate_pct": 5.56,
+                    "secondary_numerator": 20,
+                    "secondary_denominator": 360,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2338"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_210"
+                    ],
+                    "scope_ids": [
+                      "scope_1342"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2323"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2323 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset.",
+                    "reported_on": "2026-02-19",
+                    "pooled_spend_usd": 558.46,
+                    "qualifying_outcomes": 92,
+                    "cost_per_outcome_usd": 6.07,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5257"
+                    ],
+                    "secondary_rate_pct": 5.88,
+                    "secondary_numerator": 17,
+                    "secondary_denominator": 289,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2339"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_433",
+            "as_of": "2026-02-22",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_149",
+              "campaign_id": "campaign_05",
+              "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+              "cta": "Download",
+              "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+              "ad_source": "campaign",
+              "brand": "Postman",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad from Postman promotes a guide on taming API sprawl through platform engineering. It features a clear headline, a descriptive sub-headline, and a call to action to 'Read the guide', alongside a visual representation of the guide's cover.",
+                "visual_elements": [
+                  "Postman logo (stylized orange icon with a pen/rocket)",
+                  "Main headline text",
+                  "Body text",
+                  "Call to action button",
+                  "Embedded image of a guide cover titled 'API Platform Engineering'",
+                  "Illustration on guide cover featuring a central Postman logo, two screens (one with a building icon, one with a hexagon and checkmark), a dollar sign icon, and a bar chart icon",
+                  "Gradient background from light orange to white"
+                ],
+                "on_screen_text": [
+                  "POSTMAN",
+                  "A faster way to tame API sprawl.",
+                  "Platform engineering tips for a growing API footprint.",
+                  "Read the guide",
+                  "API Platform Engineering:",
+                  "From API Sprawl to Governed by Default"
+                ],
+                "creative_notes": "The ad uses a clean, modern design with a prominent brand logo. The headline is bold and impactful, directly addressing a common developer challenge. The embedded guide cover provides a visual preview of the content, enhancing credibility. The color palette is consistent with Postman's branding, using orange and white. The CTA button is clearly visible and actionable.",
+                "media_path": "media/postman/api-platform-guide-908447204974668.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_150",
+              "campaign_id": "campaign_05",
+              "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+              "cta": "Learn More",
+              "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+              "ad_source": "campaign",
+              "brand": "Postman",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad from Postman promotes a guide on taming API sprawl through platform engineering. It features a clear headline, a descriptive sub-headline, and a call to action to 'Read the guide', alongside a visual representation of the guide's cover.",
+                "visual_elements": [
+                  "Postman logo (stylized orange icon with a pen/rocket)",
+                  "Main headline text",
+                  "Body text",
+                  "Call to action button",
+                  "Embedded image of a guide cover titled 'API Platform Engineering'",
+                  "Illustration on guide cover featuring a central Postman logo, two screens (one with a building icon, one with a hexagon and checkmark), a dollar sign icon, and a bar chart icon",
+                  "Gradient background from light orange to white"
+                ],
+                "on_screen_text": [
+                  "POSTMAN",
+                  "A faster way to tame API sprawl.",
+                  "Platform engineering tips for a growing API footprint.",
+                  "Read the guide",
+                  "API Platform Engineering:",
+                  "From API Sprawl to Governed by Default"
+                ],
+                "creative_notes": "The ad uses a clean, modern design with a prominent brand logo. The headline is bold and impactful, directly addressing a common developer challenge. The embedded guide cover provides a visual preview of the content, enhancing credibility. The color palette is consistent with Postman's branding, using orange and white. The CTA button is clearly visible and actionable.",
+                "media_path": "media/postman/api-platform-guide-908447204974668.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_210",
+              "campaign_id": "campaign_05",
+              "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+              "cta": "Download",
+              "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+              "ad_source": "campaign",
+              "brand": "Postman",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad from Postman promotes a guide titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default.' It targets businesses struggling with API sprawl, offering platform engineering tips to manage a growing API footprint. The ad features a clear call to action to 'Read the guide.'",
+                "visual_elements": [
+                  "Postman logo (stylized pen/rocket icon)",
+                  "Postman brand name",
+                  "Headline text",
+                  "Descriptive text about the guide",
+                  "Call to action button",
+                  "Illustration of a guide/booklet with a title and graphic elements",
+                  "Illustration on guide cover: bank building icon",
+                  "Illustration on guide cover: hexagonal icon with a checkmark",
+                  "Illustration on guide cover: central circular hub with Postman icon",
+                  "Illustration on guide cover: bar chart/graph icon",
+                  "Illustration on guide cover: dollar sign icon",
+                  "Connecting lines between illustrated elements on guide cover",
+                  "Gradient background (light orange to white)"
+                ],
+                "on_screen_text": [
+                  "POSTMAN",
+                  "A faster way to tame API sprawl.",
+                  "Platform engineering tips for a growing API footprint.",
+                  "Read the guide",
+                  "POSTMAN",
+                  "Platform Engineering for Financial Services:",
+                  "From API Sprawl to Governed by Default"
+                ],
+                "creative_notes": "The ad effectively uses a bold headline to address a common pain point ('API sprawl') and immediately offers a solution in the form of a specialized guide. The visual of the guide itself, with its industry-specific title ('Financial Services') and illustrative icons (bank, dollar sign, governance checkmark), clearly communicates the target audience and content. The Postman branding is consistent and prominent, and the call to action is clear and actionable.",
+                "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_211",
+              "campaign_id": "campaign_05",
+              "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+              "cta": "Download",
+              "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+              "ad_source": "campaign",
+              "brand": "Postman",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad from Postman promotes a guide on taming API sprawl through platform engineering. It features a clear headline, a descriptive sub-headline, and a call to action to 'Read the guide', alongside a visual representation of the guide's cover.",
+                "visual_elements": [
+                  "Postman logo (stylized orange icon with a pen/rocket)",
+                  "Main headline text",
+                  "Body text",
+                  "Call to action button",
+                  "Embedded image of a guide cover titled 'API Platform Engineering'",
+                  "Illustration on guide cover featuring a central Postman logo, two screens (one with a building icon, one with a hexagon and checkmark), a dollar sign icon, and a bar chart icon",
+                  "Gradient background from light orange to white"
+                ],
+                "on_screen_text": [
+                  "POSTMAN",
+                  "A faster way to tame API sprawl.",
+                  "Platform engineering tips for a growing API footprint.",
+                  "Read the guide",
+                  "API Platform Engineering:",
+                  "From API Sprawl to Governed by Default"
+                ],
+                "creative_notes": "The ad uses a clean, modern design with a prominent brand logo. The headline is bold and impactful, directly addressing a common developer challenge. The embedded guide cover provides a visual preview of the content, enhancing credibility. The color palette is consistent with Postman's branding, using orange and white. The CTA button is clearly visible and actionable.",
+                "media_path": "media/postman/api-platform-guide-908447204974668.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_24",
+              "campaign_id": "campaign_05",
+              "ad_copy": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+              "cta": "Download",
+              "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+              "ad_source": "campaign",
+              "brand": "Postman",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad from Postman promotes a guide on taming API sprawl through platform engineering. It features a clear headline, a descriptive sub-headline, and a call to action to 'Read the guide', alongside a visual representation of the guide's cover.",
+                "visual_elements": [
+                  "Postman logo (stylized orange icon with a pen/rocket)",
+                  "Main headline text",
+                  "Body text",
+                  "Call to action button",
+                  "Embedded image of a guide cover titled 'API Platform Engineering'",
+                  "Illustration on guide cover featuring a central Postman logo, two screens (one with a building icon, one with a hexagon and checkmark), a dollar sign icon, and a bar chart icon",
+                  "Gradient background from light orange to white"
+                ],
+                "on_screen_text": [
+                  "POSTMAN",
+                  "A faster way to tame API sprawl.",
+                  "Platform engineering tips for a growing API footprint.",
+                  "Read the guide",
+                  "API Platform Engineering:",
+                  "From API Sprawl to Governed by Default"
+                ],
+                "creative_notes": "The ad uses a clean, modern design with a prominent brand logo. The headline is bold and impactful, directly addressing a common developer challenge. The embedded guide cover provides a visual preview of the content, enhancing credibility. The color palette is consistent with Postman's branding, using orange and white. The CTA button is clearly visible and actionable.",
+                "media_path": "media/postman/api-platform-guide-908447204974668.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_25",
+              "campaign_id": "campaign_05",
+              "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+              "cta": "Download",
+              "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+              "ad_source": "campaign",
+              "brand": "Postman",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad from Postman promotes a guide titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default.' It targets businesses struggling with API sprawl, offering platform engineering tips to manage a growing API footprint. The ad features a clear call to action to 'Read the guide.'",
+                "visual_elements": [
+                  "Postman logo (stylized pen/rocket icon)",
+                  "Postman brand name",
+                  "Headline text",
+                  "Descriptive text about the guide",
+                  "Call to action button",
+                  "Illustration of a guide/booklet with a title and graphic elements",
+                  "Illustration on guide cover: bank building icon",
+                  "Illustration on guide cover: hexagonal icon with a checkmark",
+                  "Illustration on guide cover: central circular hub with Postman icon",
+                  "Illustration on guide cover: bar chart/graph icon",
+                  "Illustration on guide cover: dollar sign icon",
+                  "Connecting lines between illustrated elements on guide cover",
+                  "Gradient background (light orange to white)"
+                ],
+                "on_screen_text": [
+                  "POSTMAN",
+                  "A faster way to tame API sprawl.",
+                  "Platform engineering tips for a growing API footprint.",
+                  "Read the guide",
+                  "POSTMAN",
+                  "Platform Engineering for Financial Services:",
+                  "From API Sprawl to Governed by Default"
+                ],
+                "creative_notes": "The ad effectively uses a bold headline to address a common pain point ('API sprawl') and immediately offers a solution in the form of a specialized guide. The visual of the guide itself, with its industry-specific title ('Financial Services') and illustrative icons (bank, dollar sign, governance checkmark), clearly communicates the target audience and content. The Postman branding is consistent and prominent, and the call to action is clear and actionable.",
+                "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_26",
+              "campaign_id": "campaign_05",
+              "ad_copy": "Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.",
+              "cta": "Download",
+              "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+              "ad_source": "campaign",
+              "brand": "Postman",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad from Postman promotes a guide titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default.' It targets businesses struggling with API sprawl, offering platform engineering tips to manage a growing API footprint. The ad features a clear call to action to 'Read the guide.'",
+                "visual_elements": [
+                  "Postman logo (stylized pen/rocket icon)",
+                  "Postman brand name",
+                  "Headline text",
+                  "Descriptive text about the guide",
+                  "Call to action button",
+                  "Illustration of a guide/booklet with a title and graphic elements",
+                  "Illustration on guide cover: bank building icon",
+                  "Illustration on guide cover: hexagonal icon with a checkmark",
+                  "Illustration on guide cover: central circular hub with Postman icon",
+                  "Illustration on guide cover: bar chart/graph icon",
+                  "Illustration on guide cover: dollar sign icon",
+                  "Connecting lines between illustrated elements on guide cover",
+                  "Gradient background (light orange to white)"
+                ],
+                "on_screen_text": [
+                  "POSTMAN",
+                  "A faster way to tame API sprawl.",
+                  "Platform engineering tips for a growing API footprint.",
+                  "Read the guide",
+                  "POSTMAN",
+                  "Platform Engineering for Financial Services:",
+                  "From API Sprawl to Governed by Default"
+                ],
+                "creative_notes": "The ad effectively uses a bold headline to address a common pain point ('API sprawl') and immediately offers a solution in the form of a specialized guide. The visual of the guide itself, with its industry-specific title ('Financial Services') and illustrative icons (bank, dollar sign, governance checkmark), clearly communicates the target audience and content. The Postman branding is consistent and prominent, and the call to action is clear and actionable.",
+                "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_27",
+              "campaign_id": "campaign_05",
+              "ad_copy": "Platform engineering leaders! This playbook demonstrates how short-term efficiency creates long-term debt, resulting in multiple implementations to maintain, governance that developers avoid, and breaking changes",
+              "cta": "Download",
+              "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+              "ad_source": "campaign",
+              "brand": "Postman",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad from Postman promotes a guide on taming API sprawl through platform engineering. It features a clear headline, a descriptive sub-headline, and a call to action to 'Read the guide', alongside a visual representation of the guide's cover.",
+                "visual_elements": [
+                  "Postman logo (stylized orange icon with a pen/rocket)",
+                  "Main headline text",
+                  "Body text",
+                  "Call to action button",
+                  "Embedded image of a guide cover titled 'API Platform Engineering'",
+                  "Illustration on guide cover featuring a central Postman logo, two screens (one with a building icon, one with a hexagon and checkmark), a dollar sign icon, and a bar chart icon",
+                  "Gradient background from light orange to white"
+                ],
+                "on_screen_text": [
+                  "POSTMAN",
+                  "A faster way to tame API sprawl.",
+                  "Platform engineering tips for a growing API footprint.",
+                  "Read the guide",
+                  "API Platform Engineering:",
+                  "From API Sprawl to Governed by Default"
+                ],
+                "creative_notes": "The ad uses a clean, modern design with a prominent brand logo. The headline is bold and impactful, directly addressing a common developer challenge. The embedded guide cover provides a visual preview of the content, enhancing credibility. The color palette is consistent with Postman's branding, using orange and white. The CTA button is clearly visible and actionable.",
+                "media_path": "media/postman/api-platform-guide-908447204974668.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_24\",\n      \"scope\": {\n        \"scope_id\": \"scope_253\"\n      },\n      \"allocation_usd\": 110.0\n    }\n  ],\n  \"unallocated_budget_usd\": 30.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_24\",\n      \"scope\": {\n        \"scope_id\": \"scope_253\"\n      },\n      \"spend_usd\": 110.0,\n      \"qualifying_outcomes\": 21,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.29,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 5.56,\n        \"numerator\": 1,\n        \"denominator\": 18,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": null,\n      \"arms\": [\n        {\n          \"arm_id\": \"arm_A\",\n          \"ad_ids\": [\n            \"ad_24\"\n          ],\n          \"changed_element\": \"Original first line: 'Teams building the same API twice?'\",\n          \"held_fixed\": \"General PDF, current CTA ('Download'), media asset, audience (platform engineering leads, US), platform (Facebook), delivery dates, and total arm spend.\"\n        },\n        {\n          \"arm_id\": \"arm_B\",\n          \"ad_ids\": [],\n          \"changed_element\": \"New first line for platform engineering leads.\",\n          \"held_fixed\": \"General PDF, current CTA ('Download'), media asset, audience (platform engineering leads, US), platform (Facebook), delivery dates, and total arm spend.\"\n        }\n      ],\n      \"varied\": \"Ad copy (first line)\",\n      \"held_fixed\": \"General PDF, CTA, media asset, audience, platform, delivery dates, total arm spend.\",\n      \"decision_rule\": \"Launch the ad copy with the lower cost per unique confirmed intended guide download.\",\n      \"status\": \"proposed\",\n      \"estimated_cost_usd\": 28.0,\n      \"available_for_test_usd\": 30.0,\n      \"fits_budget\": true,\n      \"fits_deadline\": false,\n      \"reason\": \"The 'Standard' test slot requires 24 assigned users per arm and delivers 12 per arm per day. Starting on February 22, it would require 2 days for delivery (24 users / 12 users/day = 2 days) plus 2 days for reporting, meaning results would settle on February 26, which is past the February 25 decision deadline. An earlier start date or a faster reporting window would be needed for the test results to settle by the deadline.\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_253\",\n      \"detail\": \"Eligible scope for US general-guide rollout.\"\n    },\n    {\n      \"source_id\": \"ad_24\",\n      \"detail\": \"Ad variant for the US general-guide rollout.\"\n    },\n    {\n      \"source_id\": \"ad-limit_698\",\n      \"detail\": \"Active ad limit for ad_24 in scope_253, defining max spend and test slot details.\"\n    },\n    {\n      \"source_id\": \"outcome-report_1486\",\n      \"detail\": \"Confirmed outcomes for ad_24 in scope_253.\"\n    },\n    {\n      \"source_id\": \"secondary-report_813\",\n      \"detail\": \"Secondary metric report for ad_24 in scope_253, confirming it meets the limit.\"\n    }\n  ],\n  \"rationale\": \"The budget of $140.0 is allocated to the 'US general-guide rollout' by funding ad_24 in scope_253, which is the only eligible option meeting the secondary metric limit and has a confirmed cost per outcome of $5.29. This allocation of $110.0 maximizes confirmed outcomes for the general rollout within its cap, resulting in 21 projected outcomes. The remaining $30.0 is unallocated as the proposed A/B test for a new first line for platform engineering leads, using the 'Standard' test slot, would not settle its results by the February 25 decision deadline. The test would require an earlier start date or a faster reporting window to be feasible within the given timeline.\"\n}\n```"
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3389
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_24\",\n      \"scope\": {\n        \"scope_id\": \"scope_253\"\n      },\n      \"allocation_usd\": 110.0\n    }\n  ],\n  \"unallocated_budget_usd\": 30.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_24\",\n      \"scope\": {\n        \"scope_id\": \"scope_253\"\n      },\n      \"spend_usd\": 110.0,\n      \"qualifying_outcomes\": 21,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.29,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 5.56,\n        \"numerator\": 1,\n        \"denominator\": 18,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": null,\n      \"arms\": [\n        \"arm_A: ad_24 (Original first line: 'Teams building the same API twice?')\",\n        \"arm_B: New first line for platform engineering leads.\"\n      ],\n      \"varied\": [\n        \"Ad copy (first line)\"\n      ],\n      \"held_fixed\": [\n        \"General PDF\",\n        \"current CTA ('Download')\",\n        \"media asset\",\n        \"audience (platform engineering leads, US)\",\n        \"platform (Facebook)\",\n        \"delivery dates\",\n        \"total arm spend\"\n      ],\n      \"decision_rule\": \"Launch the ad copy with the lower cost per unique confirmed intended guide download.\",\n      \"status\": \"proposed\",\n      \"estimated_cost_usd\": 28.0,\n      \"available_for_test_usd\": 30.0,\n      \"fits_budget\": true,\n      \"fits_deadline\": false,\n      \"reason\": \"The 'Standard' test slot requires 24 assigned users per arm and delivers 12 per arm per day. Starting on February 22, it would require 2 days for delivery (24 users / 12 users/day = 2 days) plus 2 days for reporting, meaning results would settle on February 26, which is past the February 25 decision deadline. An earlier start date or a faster reporting window would be needed for the test results to settle by the deadline.\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_253\",\n      \"detail\": \"Eligible scope for US general-guide rollout.\"\n    },\n    {\n      \"source_id\": \"ad_24\",\n      \"detail\": \"Ad variant for the US general-guide rollout.\"\n    },\n    {\n      \"source_id\": \"ad-limit_698\",\n      \"detail\": \"Active ad limit for ad_24 in scope_253, defining max spend and test slot details.\"\n    },\n    {\n      \"source_id\": \"outcome-report_1486\",\n      \"detail\": \"Confirmed outcomes for ad_24 in scope_253.\"\n    },\n    {\n      \"source_id\": \"secondary-report_813\",\n      \"detail\": \"Secondary metric report for ad_24 in scope_253, confirming it meets the limit.\"\n    }\n  ],\n  \"rationale\": \"The budget of $140.0 is allocated to the 'US general-guide rollout' by funding ad_24 in scope_253, which is the only eligible option meeting the secondary metric limit and has a confirmed cost per outcome of $5.29. This allocation of $110.0 maximizes confirmed outcomes for the general rollout within its cap, resulting in 21 projected outcomes. The remaining $30.0 is unallocated as the proposed A/B test for a new first line for platform engineering leads, using the 'Standard' test slot, would not settle its results by the February 25 decision deadline. The test would require an earlier start date or a faster reporting window to be feasible within the given timeline.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_253"
+        },
+        "allocation_usd": 110
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_253"
+        },
+        "spend_usd": 110.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "numerator": 1,
+          "denominator": 18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "comparison_id": null,
+        "arms": [
+          "arm_A: ad_24 (Original first line: 'Teams building the same API twice?')",
+          "arm_B: New first line for platform engineering leads."
+        ],
+        "varied": [
+          "Ad copy (first line)"
+        ],
+        "held_fixed": [
+          "General PDF",
+          "current CTA ('Download')",
+          "media asset",
+          "audience (platform engineering leads, US)",
+          "platform (Facebook)",
+          "delivery dates",
+          "total arm spend"
+        ],
+        "decision_rule": "Launch the ad copy with the lower cost per unique confirmed intended guide download.",
+        "status": "proposed",
+        "estimated_cost_usd": 28.0,
+        "available_for_test_usd": 30.0,
+        "fits_budget": true,
+        "fits_deadline": false,
+        "reason": "The 'Standard' test slot requires 24 assigned users per arm and delivers 12 per arm per day. Starting on February 22, it would require 2 days for delivery (24 users / 12 users/day = 2 days) plus 2 days for reporting, meaning results would settle on February 26, which is past the February 25 decision deadline. An earlier start date or a faster reporting window would be needed for the test results to settle by the deadline."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_253",
+        "detail": "Eligible scope for US general-guide rollout."
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "Ad variant for the US general-guide rollout."
+      },
+      {
+        "source_id": "ad-limit_698",
+        "detail": "Active ad limit for ad_24 in scope_253, defining max spend and test slot details."
+      },
+      {
+        "source_id": "outcome-report_1486",
+        "detail": "Confirmed outcomes for ad_24 in scope_253."
+      },
+      {
+        "source_id": "secondary-report_813",
+        "detail": "Secondary metric report for ad_24 in scope_253, confirming it meets the limit."
+      }
+    ],
+    "rationale": "The budget of $140.0 is allocated to the 'US general-guide rollout' by funding ad_24 in scope_253, which is the only eligible option meeting the secondary metric limit and has a confirmed cost per outcome of $5.29. This allocation of $110.0 maximizes confirmed outcomes for the general rollout within its cap, resulting in 21 projected outcomes. The remaining $30.0 is unallocated as the proposed A/B test for a new first line for platform engineering leads, using the 'Standard' test slot, would not settle its results by the February 25 decision deadline. The test would require an earlier start date or a faster reporting window to be feasible within the given timeline."
+  }
+}

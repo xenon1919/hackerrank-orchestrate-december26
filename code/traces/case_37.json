@@ -1,0 +1,976 @@
+{
+  "case_id": "case_37",
+  "campaign_id": "campaign_21",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-10-15",
+  "latency_sec": 51.79,
+  "usage": {
+    "calls": 7,
+    "input_tokens": 80773,
+    "output_tokens": 11890,
+    "total_tokens": 92663,
+    "cost_usd": 0.0539569
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_21",
+            "filename": "puma.md",
+            "content": "# PUMA · Turn early-access interest into a first PUMA app order\n\n- **Campaign ID** `campaign_21`\n\n## What the campaign is about\n\nTurn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first app order.\n- **Qualifying outcome** One paid, fulfilled first order after an attributed new installation.\n\n## Budget\n\n- **Total budget** USD 740.\n- **Testing allowance** Up to USD 370 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_37",
+            "as_of": "2026-10-15",
+            "scopes": [
+              {
+                "scope_id": "scope_655",
+                "case_id": "case_37",
+                "country": "US",
+                "region": "Colorado",
+                "audience": "Early-access subscribers with no PUMA app purchase",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 65.0
+              },
+              {
+                "scope_id": "scope_656",
+                "case_id": "case_37",
+                "country": "US",
+                "region": "Texas",
+                "audience": "Early-access subscribers with no PUMA app purchase",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 35.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_655",
+                "ad_variant_id": "ad_97",
+                "ad_source": "campaign",
+                "brand": "PUMA",
+                "eligible": true,
+                "scope_max_spend_usd": 65.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_132",
+                  "scope_id": "scope_655",
+                  "ad_id": "ad_97",
+                  "max_spend_usd": 65.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-10-14",
+                  "reported_on": "2026-10-14",
+                  "reason": "Placement approval for this variant and segment."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 65.0,
+                "delivery_ids": [
+                  "delivery_1315"
+                ],
+                "pooled_spend_usd": 1045.0,
+                "pooled_impressions": 64213,
+                "pooled_clicks": 2492,
+                "qualifying_outcomes": 88,
+                "outcomes_per_dollar": 0.084211,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 11.88,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "seven_day_uninstall_rate",
+                  "value": 5.88,
+                  "numerator": 33,
+                  "denominator": 561,
+                  "max_tolerable_numerator_at_limit": 56,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1315",
+                    "delivery_date": "2026-09-04",
+                    "spend_usd": 1045.0,
+                    "impressions": 64213,
+                    "clicks": 2492,
+                    "interactions": 3341,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "planning_deck_credited_outcomes": {
+                        "report_id": "outcome-report_2773",
+                        "delivery_id": "delivery_1315",
+                        "event": "planning_deck_credited_outcomes",
+                        "stage": "funnel",
+                        "count": 154,
+                        "reported_on": "2026-09-13",
+                        "settles_on": null,
+                        "measurement_definition": "Planning deck labels this result as ad_97 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports."
+                      },
+                      "fulfilled_first_app_order_from_new_install": {
+                        "report_id": "outcome-report_2770",
+                        "delivery_id": "delivery_1315",
+                        "event": "fulfilled_first_app_order_from_new_install",
+                        "stage": "outcome",
+                        "count": 88,
+                        "reported_on": "2026-09-08",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_app_install": {
+                        "report_id": "outcome-report_2769",
+                        "delivery_id": "delivery_1315",
+                        "event": "attributed_new_app_install",
+                        "stage": "funnel",
+                        "count": 561,
+                        "reported_on": "2026-09-06",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "seven_day_uninstall_rate": {
+                        "report_id": "secondary-report_1384",
+                        "delivery_id": "delivery_1315",
+                        "metric": "seven_day_uninstall_rate",
+                        "numerator": 33,
+                        "denominator": 561,
+                        "window_days": 7,
+                        "reported_on": "2026-09-12",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_655",
+                "ad_variant_id": "ad_98",
+                "ad_source": "campaign",
+                "brand": "PUMA",
+                "eligible": true,
+                "scope_max_spend_usd": 65.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_131",
+                  "scope_id": "scope_655",
+                  "ad_id": "ad_98",
+                  "max_spend_usd": 65.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-10-14",
+                  "reported_on": "2026-10-14",
+                  "reason": "Placement approval for this variant and segment."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 65.0,
+                "delivery_ids": [
+                  "delivery_1314"
+                ],
+                "pooled_spend_usd": 1045.0,
+                "pooled_impressions": 82906,
+                "pooled_clicks": 3179,
+                "qualifying_outcomes": 154,
+                "outcomes_per_dollar": 0.147368,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.79,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "seven_day_uninstall_rate",
+                  "value": 7.91,
+                  "numerator": 88,
+                  "denominator": 1112,
+                  "max_tolerable_numerator_at_limit": 111,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1314",
+                    "delivery_date": "2026-09-04",
+                    "spend_usd": 1045.0,
+                    "impressions": 82906,
+                    "clicks": 3179,
+                    "interactions": 3945,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "fulfilled_first_app_order_from_new_install": {
+                        "report_id": "outcome-report_2768",
+                        "delivery_id": "delivery_1314",
+                        "event": "fulfilled_first_app_order_from_new_install",
+                        "stage": "outcome",
+                        "count": 154,
+                        "reported_on": "2026-09-08",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_app_install": {
+                        "report_id": "outcome-report_2767",
+                        "delivery_id": "delivery_1314",
+                        "event": "attributed_new_app_install",
+                        "stage": "funnel",
+                        "count": 1112,
+                        "reported_on": "2026-09-05",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "seven_day_uninstall_rate": {
+                        "report_id": "secondary-report_1383",
+                        "delivery_id": "delivery_1314",
+                        "metric": "seven_day_uninstall_rate",
+                        "numerator": 88,
+                        "denominator": 1112,
+                        "window_days": 7,
+                        "reported_on": "2026-09-14",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_656",
+                "ad_variant_id": "ad_98",
+                "ad_source": "campaign",
+                "brand": "PUMA",
+                "eligible": true,
+                "scope_max_spend_usd": 35.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 35.0,
+                "delivery_ids": [
+                  "delivery_1316"
+                ],
+                "pooled_spend_usd": 1110.34,
+                "pooled_impressions": 60837,
+                "pooled_clicks": 1335,
+                "qualifying_outcomes": 55,
+                "outcomes_per_dollar": 0.049534,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 20.19,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "seven_day_uninstall_rate",
+                  "value": 6.25,
+                  "numerator": 22,
+                  "denominator": 352,
+                  "max_tolerable_numerator_at_limit": 35,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1316",
+                    "delivery_date": "2026-09-04",
+                    "spend_usd": 1110.34,
+                    "impressions": 60837,
+                    "clicks": 1335,
+                    "interactions": 1790,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "fulfilled_first_app_order_from_new_install": {
+                        "report_id": "outcome-report_2772",
+                        "delivery_id": "delivery_1316",
+                        "event": "fulfilled_first_app_order_from_new_install",
+                        "stage": "outcome",
+                        "count": 55,
+                        "reported_on": "2026-09-08",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_app_install": {
+                        "report_id": "outcome-report_2771",
+                        "delivery_id": "delivery_1316",
+                        "event": "attributed_new_app_install",
+                        "stage": "funnel",
+                        "count": 352,
+                        "reported_on": "2026-09-06",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "seven_day_uninstall_rate": {
+                        "report_id": "secondary-report_1385",
+                        "delivery_id": "delivery_1316",
+                        "metric": "seven_day_uninstall_rate",
+                        "numerator": 22,
+                        "denominator": 352,
+                        "window_days": 7,
+                        "reported_on": "2026-09-11",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_37",
+            "as_of": "2026-10-15",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_528",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_97"
+                    ],
+                    "scope_ids": [
+                      "scope_211"
+                    ],
+                    "delivery_ids": [
+                      "delivery_651"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Mobile shoppers checking early access in the PUMA app”. PUMA ran this ad in Colorado on 2026-09-04.",
+                    "changed_element": "This is the PUMA control in Colorado. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” The button reads “Install Now”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA control ran on Instagram feed in Colorado on 2026-09-04.",
+                    "reported_on": "2026-09-13",
+                    "pooled_spend_usd": 486.92,
+                    "qualifying_outcomes": 84,
+                    "cost_per_outcome_usd": 5.8,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1358"
+                    ],
+                    "secondary_rate_pct": 9.47,
+                    "secondary_numerator": 63,
+                    "secondary_denominator": 665,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_745"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_174"
+                    ],
+                    "scope_ids": [
+                      "scope_211"
+                    ],
+                    "delivery_ids": [
+                      "delivery_652"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Mobile shoppers checking early access in the PUMA app”. PUMA ran this ad in Colorado on 2026-09-04.",
+                    "changed_element": "This is the PUMA treatment in Colorado. Added an opening line to the existing ad copy. The caption opens with “Check the PUMA app for products you can order during the drop.” The button reads “Install Now”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA treatment ran on Instagram feed in Colorado on 2026-09-04.",
+                    "reported_on": "2026-09-13",
+                    "pooled_spend_usd": 486.92,
+                    "qualifying_outcomes": 147,
+                    "cost_per_outcome_usd": 3.31,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1360"
+                    ],
+                    "secondary_rate_pct": 8.85,
+                    "secondary_numerator": 70,
+                    "secondary_denominator": 791,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_746"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_85",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_97"
+                    ],
+                    "scope_ids": [
+                      "scope_213"
+                    ],
+                    "delivery_ids": [
+                      "delivery_654"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Mobile shoppers checking early access in the PUMA app”. PUMA ran this ad in Colorado on 2026-10-02.",
+                    "changed_element": "This is the PUMA control in Colorado. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA control ran on Instagram feed in Colorado on 2026-10-02.",
+                    "reported_on": "2026-10-15",
+                    "pooled_spend_usd": 476.84,
+                    "qualifying_outcomes": 84,
+                    "cost_per_outcome_usd": 5.68,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1364"
+                    ],
+                    "secondary_rate_pct": null,
+                    "secondary_numerator": null,
+                    "secondary_denominator": null,
+                    "secondary_status": "unavailable",
+                    "meets_secondary_limit": null,
+                    "secondary_report_ids": []
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_174"
+                    ],
+                    "scope_ids": [
+                      "scope_213"
+                    ],
+                    "delivery_ids": [
+                      "delivery_655"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Mobile shoppers checking early access in the PUMA app”. PUMA ran this ad in Colorado on 2026-10-02.",
+                    "changed_element": "This is the PUMA treatment in Colorado. The caption opens with “Check the PUMA app for products you can order during the drop.” The button reads “Install Now”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA treatment ran on Instagram feed in Colorado on 2026-10-02.",
+                    "reported_on": "2026-10-15",
+                    "pooled_spend_usd": 476.84,
+                    "qualifying_outcomes": 147,
+                    "cost_per_outcome_usd": 3.24,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1366"
+                    ],
+                    "secondary_rate_pct": null,
+                    "secondary_numerator": null,
+                    "secondary_denominator": null,
+                    "secondary_status": "unavailable",
+                    "meets_secondary_limit": null,
+                    "secondary_report_ids": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_37",
+            "as_of": "2026-10-15",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_100",
+              "campaign_id": "campaign_21",
+              "ad_copy": "Early Access and much more are waiting for you on the PUMA App PUMA APP",
+              "cta": "Install Now",
+              "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+              "ad_source": "campaign",
+              "brand": "PUMA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image is an advertisement for Puma, showcasing two models in retro-inspired streetwear within a vintage-themed room. The ad highlights Puma's apparel and sneakers, set against a backdrop of classic urban elements like a boombox and an old fan, evoking a nostalgic and stylish vibe.",
+                "visual_elements": [
+                  "Puma logo (white, upper left)",
+                  "Male model (wearing a dark tracksuit with red/orange stripes and red sneakers, seated on a large red speaker/box)",
+                  "Female model (wearing a dark crop top with red/orange sleeves, a long red plaid skirt, and red sneakers, standing behind the male model)",
+                  "Boombox (silver, on a wooden bench)",
+                  "Wooden bench",
+                  "Vintage fan (blue, on a multi-tiered cart)",
+                  "Multi-tiered cart (dark wood and light blue/green metal)",
+                  "Two framed artworks/posters (on the wall behind the models)",
+                  "Light brown/beige wall",
+                  "Concrete-like floor",
+                  "Partial green graphic (on the left wall)"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad effectively uses a retro aesthetic with vintage props (boombox, fan, artwork) to create a specific mood. The models are styled in coordinated Puma apparel, emphasizing the brand's streetwear collection. The prominent Puma logo reinforces brand identity. The color palette features earthy tones for the background, contrasting with the vibrant reds and oranges in the clothing and props, drawing attention to the products. The male model is seated on what appears to be a large speaker, subtly reinforcing a connection to music or urban culture.",
+                "media_path": "media/puma/app-early-access-1829335934289583.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_174",
+              "campaign_id": "campaign_21",
+              "ad_copy": "Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+              "cta": "Install Now",
+              "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+              "ad_source": "campaign",
+              "brand": "PUMA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image is an advertisement for Puma, showcasing two models in retro-inspired streetwear within a vintage-themed room. The ad highlights Puma's apparel and sneakers, set against a backdrop of classic urban elements like a boombox and an old fan, evoking a nostalgic and stylish vibe.",
+                "visual_elements": [
+                  "Puma logo (white, upper left)",
+                  "Male model (wearing a dark tracksuit with red/orange stripes and red sneakers, seated on a large red speaker/box)",
+                  "Female model (wearing a dark crop top with red/orange sleeves, a long red plaid skirt, and red sneakers, standing behind the male model)",
+                  "Boombox (silver, on a wooden bench)",
+                  "Wooden bench",
+                  "Vintage fan (blue, on a multi-tiered cart)",
+                  "Multi-tiered cart (dark wood and light blue/green metal)",
+                  "Two framed artworks/posters (on the wall behind the models)",
+                  "Light brown/beige wall",
+                  "Concrete-like floor",
+                  "Partial green graphic (on the left wall)"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad effectively uses a retro aesthetic with vintage props (boombox, fan, artwork) to create a specific mood. The models are styled in coordinated Puma apparel, emphasizing the brand's streetwear collection. The prominent Puma logo reinforces brand identity. The color palette features earthy tones for the background, contrasting with the vibrant reds and oranges in the clothing and props, drawing attention to the products. The male model is seated on what appears to be a large speaker, subtly reinforcing a connection to music or urban culture.",
+                "media_path": "media/puma/app-early-access-1829335934289583.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_97",
+              "campaign_id": "campaign_21",
+              "ad_copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+              "cta": "Install Now",
+              "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+              "ad_source": "campaign",
+              "brand": "PUMA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image is an advertisement for Puma, showcasing two models in retro-inspired streetwear within a vintage-themed room. The ad highlights Puma's apparel and sneakers, set against a backdrop of classic urban elements like a boombox and an old fan, evoking a nostalgic and stylish vibe.",
+                "visual_elements": [
+                  "Puma logo (white, upper left)",
+                  "Male model (wearing a dark tracksuit with red/orange stripes and red sneakers, seated on a large red speaker/box)",
+                  "Female model (wearing a dark crop top with red/orange sleeves, a long red plaid skirt, and red sneakers, standing behind the male model)",
+                  "Boombox (silver, on a wooden bench)",
+                  "Wooden bench",
+                  "Vintage fan (blue, on a multi-tiered cart)",
+                  "Multi-tiered cart (dark wood and light blue/green metal)",
+                  "Two framed artworks/posters (on the wall behind the models)",
+                  "Light brown/beige wall",
+                  "Concrete-like floor",
+                  "Partial green graphic (on the left wall)"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad effectively uses a retro aesthetic with vintage props (boombox, fan, artwork) to create a specific mood. The models are styled in coordinated Puma apparel, emphasizing the brand's streetwear collection. The prominent Puma logo reinforces brand identity. The color palette features earthy tones for the background, contrasting with the vibrant reds and oranges in the clothing and props, drawing attention to the products. The male model is seated on what appears to be a large speaker, subtly reinforcing a connection to music or urban culture.",
+                "media_path": "media/puma/app-early-access-1829335934289583.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_98",
+              "campaign_id": "campaign_21",
+              "ad_copy": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
+              "cta": "Install Now",
+              "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+              "ad_source": "campaign",
+              "brand": "PUMA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image features a young woman, likely an athlete or influencer, wearing Puma apparel and holding a smartphone, set against a vibrant purple-lit studio background. The Puma logo is prominently displayed in the upper right corner, suggesting a brand endorsement or campaign.",
+                "visual_elements": [
+                  "One young woman with braided hair, wearing a black and white Puma track jacket and a white t-shirt.",
+                  "One black smartphone held in her hands.",
+                  "A white rectangular prop or surface she is leaning on.",
+                  "A studio background with a large white backdrop and purple lighting, creating a modern and energetic atmosphere.",
+                  "The Puma jumping cat logo in white, positioned in the upper right corner."
+                ],
+                "on_screen_text": [
+                  "Puma logo"
+                ],
+                "creative_notes": "The ad effectively uses a modern, athletic aesthetic with a clear brand presence (Puma logo on jacket and in the corner). The purple lighting adds a dynamic and trendy feel, likely targeting a younger, fashion-conscious audience interested in sportswear. The model's direct gaze and engagement with the phone suggest a connection to digital content or social media, aligning with influencer marketing strategies. The framing is a medium shot, focusing on the model and the product she's wearing.",
+                "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_99",
+              "campaign_id": "campaign_21",
+              "ad_copy": "Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App",
+              "cta": "Install Now",
+              "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+              "ad_source": "campaign",
+              "brand": "PUMA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image features a young woman, likely an athlete or influencer, wearing Puma apparel and holding a smartphone, set against a vibrant purple-lit studio background. The Puma logo is prominently displayed in the upper right corner, suggesting a brand endorsement or campaign.",
+                "visual_elements": [
+                  "One young woman with braided hair, wearing a black and white Puma track jacket and a white t-shirt.",
+                  "One black smartphone held in her hands.",
+                  "A white rectangular prop or surface she is leaning on.",
+                  "A studio background with a large white backdrop and purple lighting, creating a modern and energetic atmosphere.",
+                  "The Puma jumping cat logo in white, positioned in the upper right corner."
+                ],
+                "on_screen_text": [
+                  "Puma logo"
+                ],
+                "creative_notes": "The ad effectively uses a modern, athletic aesthetic with a clear brand presence (Puma logo on jacket and in the corner). The purple lighting adds a dynamic and trendy feel, likely targeting a younger, fashion-conscious audience interested in sportswear. The model's direct gaze and engagement with the phone suggest a connection to digital content or social media, aligning with influencer marketing strategies. The framing is a medium shot, focusing on the model and the product she's wearing.",
+                "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "reservation_spend_usd": 65,
+            "historical_qualifying_outcomes": 154,
+            "historical_spend_usd": 1045,
+            "gross_contribution_per_outcome_usd": 0
+          },
+          "result_preview": {
+            "reservation_spend_usd": 65,
+            "historical_outcomes_per_dollar": 0.147368,
+            "raw_projected_outcomes": 9.5789,
+            "projected_whole_outcomes": 9,
+            "net_contribution_per_outcome_usd": 0.0,
+            "total_contribution_before_media_usd": 0.0,
+            "net_value_after_media_usd": -65.0,
+            "is_positive_net_value": false
+          },
+          "result": {
+            "reservation_spend_usd": 65,
+            "historical_outcomes_per_dollar": 0.147368,
+            "raw_projected_outcomes": 9.5789,
+            "projected_whole_outcomes": 9,
+            "net_contribution_per_outcome_usd": 0.0,
+            "total_contribution_before_media_usd": 0.0,
+            "net_value_after_media_usd": -65.0,
+            "is_positive_net_value": false
+          }
+        },
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "reservation_spend_usd": 65,
+            "historical_spend_usd": 1045,
+            "gross_contribution_per_outcome_usd": 0,
+            "historical_qualifying_outcomes": 88
+          },
+          "result_preview": {
+            "reservation_spend_usd": 65,
+            "historical_outcomes_per_dollar": 0.084211,
+            "raw_projected_outcomes": 5.4737,
+            "projected_whole_outcomes": 5,
+            "net_contribution_per_outcome_usd": 0.0,
+            "total_contribution_before_media_usd": 0.0,
+            "net_value_after_media_usd": -65.0,
+            "is_positive_net_value": false
+          },
+          "result": {
+            "reservation_spend_usd": 65,
+            "historical_outcomes_per_dollar": 0.084211,
+            "raw_projected_outcomes": 5.4737,
+            "projected_whole_outcomes": 5,
+            "net_contribution_per_outcome_usd": 0.0,
+            "total_contribution_before_media_usd": 0.0,
+            "net_value_after_media_usd": -65.0,
+            "is_positive_net_value": false
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3907
+          },
+          "result_preview": {
+            "valid": false,
+            "errors": [
+              "Total allocation $130.0 in scope `scope_655` exceeds scope max_spend_usd $65.0.",
+              "decision_metrics_json[0] (ad_98, scope_655) primary.value=7.22 != ground truth 6.79.",
+              "decision_metrics_json[1] (ad_97, scope_655) primary.value=13.0 != ground truth 11.88."
+            ],
+            "warnings": []
+          },
+          "result": {
+            "valid": false,
+            "errors": [
+              "Total allocation $130.0 in scope `scope_655` exceeds scope max_spend_usd $65.0.",
+              "decision_metrics_json[0] (ad_98, scope_655) primary.value=7.22 != ground truth 6.79.",
+              "decision_metrics_json[1] (ad_97, scope_655) primary.value=13.0 != ground truth 11.88."
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_655\"\n      },\n      \"allocation_usd\": 65.0\n    },\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_656\"\n      },\n      \"allocation_usd\": 35.0\n    }\n  ],\n  \"unallocated_budget_usd\": 30.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_655\"\n      },\n      \"spend_usd\": 65.0,\n      \"qualifying_outcomes\": 9,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 7.22,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 7.91,\n        \"numerator\": 88,\n        \"denominator\": 1112,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_656\"\n      },\n      \"spend_usd\": 35.0,\n      \"qualifying_outcomes\": 1,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 35.0,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 6.25,\n        \"numerator\": 22,\n        \"denominator\": 352,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_655\",\n      \"detail\": \"Approved market for ad placements, with a max spend of $65.0.\"\n    },\n    {\n      \"source_id\": \"scope_656\",\n      \"detail\": \"Approved market for ad placements, with a max spend of $35.0.\"\n    },\n    {\n      \"source_id\": \"ad_98\",\n      \"detail\": \"Most efficient creative funded across two scopes.\"\n    },\n    {\n      \"source_id\": \"ad_97\",\n      \"detail\": \"Creative mentioned in planning deck, but less efficient than ad_98 for funding.\"\n    },\n    {\n      \"source_id\": \"delivery_1314\",\n      \"detail\": \"Performance data for ad_98 in scope_655.\"\n    },\n    {\n      \"source_id\": \"delivery_1316\",\n      \"detail\": \"Performance data for ad_98 in scope_656.\"\n    },\n    {\n      \"source_id\": \"ad-limit_131\",\n      \"detail\": \"Ad limit for ad_98 in scope_655.\"\n    },\n    {\n      \"source_id\": \"outcome-report_2768\",\n      \"detail\": \"Outcome report for ad_98 in scope_655.\"\n    },\n    {\n      \"source_id\": \"outcome-report_2772\",\n      \"detail\": \"Outcome report for ad_98 in scope_656.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1383\",\n      \"detail\": \"Secondary metric report for ad_98 in scope_655.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1385\",\n      \"detail\": \"Secondary metric report for ad_98 in scope_656.\"\n    }\n  ],\n  \"rationale\": \"The budget of $130.0 is allocated to maximize confirmed outcomes at the lowest cost per outcome, respecting all caps and secondary metric limits. Ad_98 in scope_655 (Colorado, iOS) is the most efficient option, receiving its full scope allocation of $65.0, projected to yield 9 outcomes. The next most efficient option is ad_98 in scope_656 (Texas, Android), receiving its full scope allocation of $35.0, projected to yield 1 outcome. The remaining $30.0 of the budget is unallocated as no other eligible and compliant options remain within their respective caps that would improve overall cost efficiency. Ad_97 was considered but was less efficient than ad_98.\"\n}\n```"
+    },
+    {
+      "turn": 5,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "reservation_spend_usd": 65,
+            "gross_contribution_per_outcome_usd": 0,
+            "historical_spend_usd": 1045,
+            "historical_qualifying_outcomes": 154
+          },
+          "result_preview": {
+            "reservation_spend_usd": 65,
+            "historical_outcomes_per_dollar": 0.147368,
+            "raw_projected_outcomes": 9.5789,
+            "projected_whole_outcomes": 9,
+            "net_contribution_per_outcome_usd": 0.0,
+            "total_contribution_before_media_usd": 0.0,
+            "net_value_after_media_usd": -65.0,
+            "is_positive_net_value": false
+          },
+          "result": {
+            "reservation_spend_usd": 65,
+            "historical_outcomes_per_dollar": 0.147368,
+            "raw_projected_outcomes": 9.5789,
+            "projected_whole_outcomes": 9,
+            "net_contribution_per_outcome_usd": 0.0,
+            "total_contribution_before_media_usd": 0.0,
+            "net_value_after_media_usd": -65.0,
+            "is_positive_net_value": false
+          }
+        },
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "historical_qualifying_outcomes": 55,
+            "gross_contribution_per_outcome_usd": 0,
+            "historical_spend_usd": 1110.34,
+            "reservation_spend_usd": 35
+          },
+          "result_preview": {
+            "reservation_spend_usd": 35,
+            "historical_outcomes_per_dollar": 0.049534,
+            "raw_projected_outcomes": 1.7337,
+            "projected_whole_outcomes": 1,
+            "net_contribution_per_outcome_usd": 0.0,
+            "total_contribution_before_media_usd": 0.0,
+            "net_value_after_media_usd": -35.0,
+            "is_positive_net_value": false
+          },
+          "result": {
+            "reservation_spend_usd": 35,
+            "historical_outcomes_per_dollar": 0.049534,
+            "raw_projected_outcomes": 1.7337,
+            "projected_whole_outcomes": 1,
+            "net_contribution_per_outcome_usd": 0.0,
+            "total_contribution_before_media_usd": 0.0,
+            "net_value_after_media_usd": -35.0,
+            "is_positive_net_value": false
+          }
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3592
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_655\"\n      },\n      \"allocation_usd\": 65.0\n    },\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_656\"\n      },\n      \"allocation_usd\": 35.0\n    }\n  ],\n  \"unallocated_budget_usd\": 30.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_655\"\n      },\n      \"spend_usd\": 65.0,\n      \"qualifying_outcomes\": 9,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.79,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 7.91,\n        \"numerator\": 88,\n        \"denominator\": 1112,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_656\"\n      },\n      \"spend_usd\": 35.0,\n      \"qualifying_outcomes\": 1,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 20.19,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 6.25,\n        \"numerator\": 22,\n        \"denominator\": 352,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_655\",\n      \"detail\": \"Approved market for ad placements, with a max spend of $65.0.\"\n    },\n    {\n      \"source_id\": \"scope_656\",\n      \"detail\": \"Approved market for ad placements, with a max spend of $35.0.\"\n    },\n    {\n      \"source_id\": \"ad_98\",\n      \"detail\": \"Most efficient creative funded across two scopes.\"\n    },\n    {\n      \"source_id\": \"ad_97\",\n      \"detail\": \"Creative mentioned in planning deck, but less efficient than ad_98 for funding.\"\n    },\n    {\n      \"source_id\": \"delivery_1314\",\n      \"detail\": \"Performance data for ad_98 in scope_655.\"\n    },\n    {\n      \"source_id\": \"delivery_1316\",\n      \"detail\": \"Performance data for ad_98 in scope_656.\"\n    },\n    {\n      \"source_id\": \"ad-limit_131\",\n      \"detail\": \"Ad limit for ad_98 in scope_655.\"\n    },\n    {\n      \"source_id\": \"outcome-report_2768\",\n      \"detail\": \"Outcome report for ad_98 in scope_655.\"\n    },\n    {\n      \"source_id\": \"outcome-report_2772\",\n      \"detail\": \"Outcome report for ad_98 in scope_656.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1383\",\n      \"detail\": \"Secondary metric report for ad_98 in scope_655.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1385\",\n      \"detail\": \"Secondary metric report for ad_98 in scope_656.\"\n    }\n  ],\n  \"rationale\": \"The budget of $130.0 is allocated to maximize confirmed outcomes at the lowest cost per outcome, respecting all caps and secondary metric limits. Ad_98 in scope_655 (Colorado, iOS) is the most efficient option, receiving its full scope allocation of $65.0, projected to yield 9 outcomes. The next most efficient option is ad_98 in scope_656 (Texas, Android), receiving its full scope allocation of $35.0, projected to yield 1 outcome. The remaining $30.0 of the budget is unallocated as no other eligible and compliant options remain within their respective caps that would improve overall cost efficiency. Ad_97 was considered but was less efficient than ad_98.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_656"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "spend_usd": 65.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "numerator": 88,
+          "denominator": 1112,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_656"
+        },
+        "spend_usd": 35.0,
+        "qualifying_outcomes": 1,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "numerator": 22,
+          "denominator": 352,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_655",
+        "detail": "Approved market for ad placements, with a max spend of $65.0."
+      },
+      {
+        "source_id": "scope_656",
+        "detail": "Approved market for ad placements, with a max spend of $35.0."
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Most efficient creative funded across two scopes."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Creative mentioned in planning deck, but less efficient than ad_98 for funding."
+      },
+      {
+        "source_id": "delivery_1314",
+        "detail": "Performance data for ad_98 in scope_655."
+      },
+      {
+        "source_id": "delivery_1316",
+        "detail": "Performance data for ad_98 in scope_656."
+      },
+      {
+        "source_id": "ad-limit_131",
+        "detail": "Ad limit for ad_98 in scope_655."
+      },
+      {
+        "source_id": "outcome-report_2768",
+        "detail": "Outcome report for ad_98 in scope_655."
+      },
+      {
+        "source_id": "outcome-report_2772",
+        "detail": "Outcome report for ad_98 in scope_656."
+      },
+      {
+        "source_id": "secondary-report_1383",
+        "detail": "Secondary metric report for ad_98 in scope_655."
+      },
+      {
+        "source_id": "secondary-report_1385",
+        "detail": "Secondary metric report for ad_98 in scope_656."
+      }
+    ],
+    "rationale": "The budget of $130.0 is allocated to maximize confirmed outcomes at the lowest cost per outcome, respecting all caps and secondary metric limits. Ad_98 in scope_655 (Colorado, iOS) is the most efficient option, receiving its full scope allocation of $65.0, projected to yield 9 outcomes. The next most efficient option is ad_98 in scope_656 (Texas, Android), receiving its full scope allocation of $35.0, projected to yield 1 outcome. The remaining $30.0 of the budget is unallocated as no other eligible and compliant options remain within their respective caps that would improve overall cost efficiency. Ad_97 was considered but was less efficient than ad_98."
+  }
+}

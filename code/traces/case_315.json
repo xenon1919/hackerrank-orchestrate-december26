@@ -1,0 +1,1972 @@
+{
+  "case_id": "case_315",
+  "campaign_id": "campaign_25",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-07-14",
+  "latency_sec": 16.51,
+  "usage": {
+    "calls": 3,
+    "input_tokens": 44479,
+    "output_tokens": 2757,
+    "total_tokens": 47236,
+    "cost_usd": 0.020236200000000003
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_25",
+            "filename": "jbl.md",
+            "content": "# JBL · Sell Soundgear Clips for everyday plans\n\n- **Campaign ID** `campaign_25`\n\n## What the campaign is about\n\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Soundgear Clips order.\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 570.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_315",
+            "as_of": "2026-07-14",
+            "scopes": [
+              {
+                "scope_id": "scope_487",
+                "case_id": "case_315",
+                "country": "US",
+                "region": "California",
+                "audience": "JBL shoppers who opened the clips fit guide",
+                "platform": "Instagram",
+                "channel": "instagram_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18-24",
+                "eligible": 1,
+                "max_spend_usd": 150.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_487",
+                "ad_variant_id": "ad_117",
+                "ad_source": "campaign",
+                "brand": "JBL",
+                "eligible": true,
+                "scope_max_spend_usd": 150.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 150.0,
+                "delivery_ids": [
+                  "delivery_1056"
+                ],
+                "pooled_spend_usd": 85.12,
+                "pooled_impressions": 5042,
+                "pooled_clicks": 126,
+                "qualifying_outcomes": 20,
+                "outcomes_per_dollar": 0.234962,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.26,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_soundgear_clips_return_rate",
+                  "value": 7.14,
+                  "numerator": 2,
+                  "denominator": 28,
+                  "max_tolerable_numerator_at_limit": 2,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1056",
+                    "delivery_date": "2026-07-03",
+                    "spend_usd": 85.12,
+                    "impressions": 5042,
+                    "clicks": 126,
+                    "interactions": 182,
+                    "video_starts": 1481,
+                    "latest_outcomes": {
+                      "retained_eligible_soundgear_clips_order": {
+                        "report_id": "outcome-report_2189",
+                        "delivery_id": "delivery_1056",
+                        "event": "retained_eligible_soundgear_clips_order",
+                        "stage": "outcome",
+                        "count": 20,
+                        "reported_on": "2026-07-13",
+                        "settles_on": null,
+                        "measurement_definition": "Final unique qualifying outcomes after reconciliation."
+                      },
+                      "soundgear_order_placed": {
+                        "report_id": "outcome-report_2185",
+                        "delivery_id": "delivery_1056",
+                        "event": "soundgear_order_placed",
+                        "stage": "funnel",
+                        "count": 28,
+                        "reported_on": "2026-07-06",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_soundgear_clips_return_rate": {
+                        "report_id": "secondary-report_1125",
+                        "delivery_id": "delivery_1056",
+                        "metric": "eligible_soundgear_clips_return_rate",
+                        "numerator": 2,
+                        "denominator": 28,
+                        "window_days": 7,
+                        "reported_on": "2026-07-10",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_487",
+                "ad_variant_id": "ad_118",
+                "ad_source": "campaign",
+                "brand": "JBL",
+                "eligible": true,
+                "scope_max_spend_usd": 150.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_103",
+                  "scope_id": "scope_487",
+                  "ad_id": "ad_118",
+                  "max_spend_usd": 75.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-07-13",
+                  "reported_on": "2026-07-13",
+                  "reason": "Current approved ceiling for this delivery line."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 75.0,
+                "delivery_ids": [
+                  "delivery_1057"
+                ],
+                "pooled_spend_usd": 85.12,
+                "pooled_impressions": 6455,
+                "pooled_clicks": 197,
+                "qualifying_outcomes": 11,
+                "outcomes_per_dollar": 0.129229,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 7.74,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_soundgear_clips_return_rate",
+                  "value": 8.0,
+                  "numerator": 4,
+                  "denominator": 50,
+                  "max_tolerable_numerator_at_limit": 5,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1057",
+                    "delivery_date": "2026-07-03",
+                    "spend_usd": 85.12,
+                    "impressions": 6455,
+                    "clicks": 197,
+                    "interactions": 277,
+                    "video_starts": 1794,
+                    "latest_outcomes": {
+                      "retained_eligible_soundgear_clips_order": {
+                        "report_id": "outcome-report_2187",
+                        "delivery_id": "delivery_1057",
+                        "event": "retained_eligible_soundgear_clips_order",
+                        "stage": "outcome",
+                        "count": 11,
+                        "reported_on": "2026-07-10",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "soundgear_order_placed": {
+                        "report_id": "outcome-report_2186",
+                        "delivery_id": "delivery_1057",
+                        "event": "soundgear_order_placed",
+                        "stage": "funnel",
+                        "count": 50,
+                        "reported_on": "2026-07-04",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_soundgear_clips_return_rate": {
+                        "report_id": "secondary-report_1126",
+                        "delivery_id": "delivery_1057",
+                        "metric": "eligible_soundgear_clips_return_rate",
+                        "numerator": 4,
+                        "denominator": 50,
+                        "window_days": 7,
+                        "reported_on": "2026-07-10",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_315",
+            "as_of": "2026-07-14",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_479",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_117"
+                    ],
+                    "scope_ids": [
+                      "scope_227"
+                    ],
+                    "delivery_ids": [
+                      "delivery_675"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Shoppers comparing open-ear clips for daily use”. JBL ran this ad in California on 2026-05-10.",
+                    "changed_element": "This is the JBL control in California. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.” The button reads “Shop now”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL control ran on Instagram feed in California on 2026-05-10.",
+                    "reported_on": "2026-05-19",
+                    "pooled_spend_usd": 1109.88,
+                    "qualifying_outcomes": 108,
+                    "cost_per_outcome_usd": 10.28,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1406"
+                    ],
+                    "secondary_rate_pct": 9.32,
+                    "secondary_numerator": 44,
+                    "secondary_denominator": 472,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_770"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_181"
+                    ],
+                    "scope_ids": [
+                      "scope_227"
+                    ],
+                    "delivery_ids": [
+                      "delivery_676"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Shoppers comparing open-ear clips for daily use”. JBL ran this ad in California on 2026-05-10.",
+                    "changed_element": "This is the JBL treatment in California. Added an opening line to the existing ad copy. The caption opens with “See how the clip sits around your ear before choosing a pair.” The button reads “Shop now”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL treatment ran on Instagram feed in California on 2026-05-10.",
+                    "reported_on": "2026-05-19",
+                    "pooled_spend_usd": 1109.88,
+                    "qualifying_outcomes": 189,
+                    "cost_per_outcome_usd": 5.87,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1408"
+                    ],
+                    "secondary_rate_pct": 8.74,
+                    "secondary_numerator": 54,
+                    "secondary_denominator": 618,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_771"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_315",
+            "as_of": "2026-07-14",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_117",
+              "campaign_id": "campaign_25",
+              "ad_copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+              "cta": "Shop now",
+              "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+              "ad_source": "campaign",
+              "brand": "JBL",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video showcases two sisters enjoying various activities together, highlighting how JBL Soundgear Clips enhance their experiences. From traveling and attending a music festival to running a 5K, the earbuds' open sound technology allows them to stay connected to their surroundings while enjoying music.",
+                "visual_elements": [
+                  "Two women (sisters)",
+                  "Airport terminal",
+                  "Car interior",
+                  "Airplane window view",
+                  "Restaurant/cafe",
+                  "Outdoor event/festival (day and night)",
+                  "JBL Soundgear Clips (worn by both women, close-ups)",
+                  "JBL activation booth/display",
+                  "Tablet with 'JBL Open Earbuds Tap to Start'",
+                  "Photo booth picture",
+                  "Earbud accessories (charms, rings)",
+                  "DJ setup",
+                  "Crowd at event",
+                  "Running on a street",
+                  "JBL branding (on tent, screen)"
+                ],
+                "on_screen_text": [
+                  "Being a long",
+                  "not for the weak",
+                  "actually be illegal",
+                  "ask her to do",
+                  "things with me",
+                  "know I'm bringing",
+                  "Soundgear Clips because",
+                  "let's go to Salt Lake City",
+                  "and do a 5K",
+                  "music festival after",
+                  "And she was like",
+                  "She also cooked",
+                  "with this hairstyle",
+                  "stuff like this more?",
+                  "I feel like",
+                  "with my hair",
+                  "But JBL actually",
+                  "had an activation",
+                  "which was so",
+                  "We literally just",
+                  "played and quite literally",
+                  "danced the night away",
+                  "And then the next day",
+                  "I was terrified",
+                  "because my sister is",
+                  "really good",
+                  "and I'm definitely",
+                  "but we were able",
+                  "listen to our music",
+                  "open sound technology",
+                  "on these Soundgear Clips",
+                  "I'm obsessed with them",
+                  "And then sadly",
+                  "it was time",
+                  "My fiance picked",
+                  "the airport",
+                  "I'm just grateful",
+                  "I have a yes sister"
+                ],
+                "audio_transcript": "Being a long-distance sister is not for the weak. It should actually be illegal. So I will ask her to do the most random things with me and you already know I'm bringing my JBL Soundgear Clips because road trip with the sis. Let's go to Salt Lake City and do a 5K. And then let's go to a music festival after. And she was like, 'Okay.' She also cooked with this hairstyle. Should I do stuff like this more? I feel like I'm so basic with my hair. But JBL actually had an activation at the festival, which was so much fun. We literally just played and quite literally danced the night away, which I feel like we both needed. And then the next day, it was the 5K. I was terrified because my sister is like really good at running. And I'm definitely a beginner. But we were able to talk and listen to our music because of the open sound technology on these Soundgear Clips, which is why I'm obsessed with them. And then sadly, it was time to say goodbye. My fiance picked me up from the airport. But yeah, I'm just grateful I have a yes sister.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Woman walking in an airport terminal, smiling.",
+                    "on_screen_text": "Being a long",
+                    "audio": "Being a long-distance sister is not for the weak."
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Two women hugging in an airport terminal.",
+                    "on_screen_text": "not for the weak",
+                    "audio": "It should actually be illegal."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Driving in a car at night, dashcam visible.",
+                    "on_screen_text": "actually be illegal",
+                    "audio": "So I will ask her to do the most random things with me"
+                  },
+                  {
+                    "timestamp": "00:03–00:04",
+                    "scene": "Woman picking up a bag from the ground.",
+                    "on_screen_text": "ask her to do",
+                    "audio": "and you already know I'm bringing my JBL Soundgear Clips"
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "View from an airplane window, wing visible, sunset.",
+                    "on_screen_text": "things with me",
+                    "audio": "because road trip with the sis."
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Two women in the back of a car, laughing.",
+                    "on_screen_text": "know I'm bringing",
+                    "audio": "Let's go to Salt Lake City and do a 5K."
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Woman sitting at a restaurant table, holding a bag.",
+                    "on_screen_text": "Soundgear Clips because",
+                    "audio": "And then let's go to a music festival after."
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Two women dancing in a restaurant/cafe.",
+                    "on_screen_text": "let's go to Salt Lake City",
+                    "audio": "And she was like, 'Okay.'"
+                  },
+                  {
+                    "timestamp": "00:08–00:09",
+                    "scene": "Two women smiling, outdoors, wearing life vests.",
+                    "on_screen_text": "and do a 5K",
+                    "audio": "She also cooked with this hairstyle."
+                  },
+                  {
+                    "timestamp": "00:09–00:10",
+                    "scene": "Woman putting on JBL Soundgear Clips, outdoors.",
+                    "on_screen_text": "music festival after",
+                    "audio": "Should I do stuff like this more?"
+                  },
+                  {
+                    "timestamp": "00:10–00:11",
+                    "scene": "Woman running towards the camera, wearing JBL Soundgear Clips.",
+                    "on_screen_text": "And she was like",
+                    "audio": "I feel like I'm so basic with my hair."
+                  },
+                  {
+                    "timestamp": "00:11–00:12",
+                    "scene": "Woman laughing at a music festival, green lights.",
+                    "on_screen_text": "She also cooked",
+                    "audio": "But JBL actually had an activation at the festival,"
+                  },
+                  {
+                    "timestamp": "00:12–00:13",
+                    "scene": "Woman dancing at a music festival, yellow and green striped top.",
+                    "on_screen_text": "with this hairstyle",
+                    "audio": "which was so much fun."
+                  },
+                  {
+                    "timestamp": "00:13–00:14",
+                    "scene": "Two women doing makeup/hair, one applying lip gloss, the other styling hair.",
+                    "on_screen_text": "stuff like this more?",
+                    "audio": "We literally just played and quite literally danced the night away,"
+                  },
+                  {
+                    "timestamp": "00:14–00:15",
+                    "scene": "Woman styling her hair, close-up.",
+                    "on_screen_text": "I feel like",
+                    "audio": "which I feel like we both needed."
+                  },
+                  {
+                    "timestamp": "00:15–00:16",
+                    "scene": "Two women putting on JBL Soundgear Clips, smiling.",
+                    "on_screen_text": "with my hair",
+                    "audio": "And then the next day, it was the 5K."
+                  },
+                  {
+                    "timestamp": "00:16–00:17",
+                    "scene": "Two women posing at the music festival.",
+                    "on_screen_text": "But JBL actually",
+                    "audio": "I was terrified because my sister is like really good at running."
+                  },
+                  {
+                    "timestamp": "00:17–00:18",
+                    "scene": "JBL activation screen 'TAP TO START'.",
+                    "on_screen_text": "had an activation",
+                    "audio": "And I'm definitely a beginner."
+                  },
+                  {
+                    "timestamp": "00:18–00:19",
+                    "scene": "Photo booth picture of the two women with fireworks.",
+                    "on_screen_text": "which was so",
+                    "audio": "But we were able to talk and listen to our music"
+                  },
+                  {
+                    "timestamp": "00:19–00:20",
+                    "scene": "Tray of small metal rings and charms.",
+                    "on_screen_text": "We literally just",
+                    "audio": "because of the open sound technology on these Soundgear Clips,"
+                  },
+                  {
+                    "timestamp": "00:20–00:21",
+                    "scene": "Two women styling their hair with accessories.",
+                    "on_screen_text": "played and quite literally",
+                    "audio": "which is why I'm obsessed with them."
+                  },
+                  {
+                    "timestamp": "00:21–00:22",
+                    "scene": "Music festival crowd, stage lights.",
+                    "on_screen_text": "danced the night away",
+                    "audio": "And then sadly, it was time to say goodbye."
+                  },
+                  {
+                    "timestamp": "00:22–00:23",
+                    "scene": "Woman dancing at the festival, red top.",
+                    "on_screen_text": "And then the next day",
+                    "audio": "My fiance picked me up from the airport."
+                  },
+                  {
+                    "timestamp": "00:23–00:24",
+                    "scene": "Two women in athletic wear, smiling, wearing JBL Soundgear Clips.",
+                    "on_screen_text": "I was terrified",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:24–00:25",
+                    "scene": "Two women getting out of a car, smiling.",
+                    "on_screen_text": "because my sister is",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:25–00:26",
+                    "scene": "DJ playing music at an outdoor event.",
+                    "on_screen_text": "really good",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:26–00:27",
+                    "scene": "Outdoor event with a crowd, JBL banner.",
+                    "on_screen_text": "and I'm definitely",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:27–00:28",
+                    "scene": "Two women running on a street, one holding the camera.",
+                    "on_screen_text": "but we were able",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:28–00:29",
+                    "scene": "Woman running, looking back, wearing JBL Soundgear Clips.",
+                    "on_screen_text": "listen to our music",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:29–00:30",
+                    "scene": "Woman smiling, bending down, high-fiving.",
+                    "on_screen_text": "open sound technology",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:30–00:31",
+                    "scene": "Two women high-fiving, outdoors.",
+                    "on_screen_text": "on these Soundgear Clips",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:31–00:32",
+                    "scene": "Table with various small items, keychains, charms.",
+                    "on_screen_text": "I'm obsessed with them",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:32–00:33",
+                    "scene": "Woman picking charms from a box.",
+                    "on_screen_text": "And then sadly",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:33–00:34",
+                    "scene": "Outdoor event with DJ and crowd, JBL banner.",
+                    "on_screen_text": "it was time",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:34–00:35",
+                    "scene": "Two women smiling, hugging, outdoors.",
+                    "on_screen_text": "My fiance picked",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:35–00:36",
+                    "scene": "Woman walking with luggage in an airport.",
+                    "on_screen_text": "the airport",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:36–00:37",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I'm just grateful",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:37–00:38",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I have a yes sister",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:38–00:39",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "But yeah, I'm just grateful",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:39–00:40",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I have a yes sister",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:40–00:41",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "But yeah, I'm just grateful",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:41–00:42",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I have a yes sister",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a 'day in the life' or 'travel vlog' format to showcase the product's versatility. The JBL Soundgear Clips are introduced early (00:03) and consistently featured throughout various activities, demonstrating their utility for both active and social settings. The 'open sound technology' is highlighted as a key benefit for activities like running where situational awareness is important. The JBL activation booth at the festival adds an interactive and engaging element, reinforcing brand presence. The ad focuses on lifestyle and connection, positioning the product as an enabler of shared experiences rather than just a tech gadget. The repeated audio at the end is a bit jarring but doesn't detract significantly from the overall message.",
+                "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_118",
+              "campaign_id": "campaign_25",
+              "ad_copy": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+              "cta": "Shop now",
+              "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+              "ad_source": "campaign",
+              "brand": "JBL",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video features two sisters participating in a 5K run event, highlighting their bond and the utility of JBL Soundgear Sense earbuds. The ad showcases the earbuds' open sound technology, allowing users to enjoy music while remaining aware of their surroundings, and emphasizes the fun and community aspect of run clubs.",
+                "visual_elements": [
+                  "Two women (sisters)",
+                  "JBL Soundgear Sense earbuds (blue/purple)",
+                  "JBL branding (on tent, vending machine, DJ equipment)",
+                  "Running vests/hydration packs",
+                  "Sunglasses",
+                  "DJ equipment (Pioneer DJ)",
+                  "Crowd of people (at run event, party)",
+                  "Dogs (running, walking)",
+                  "Street/road (residential, urban)",
+                  "Hotel room",
+                  "Outdoor event space (with tents, DJ)",
+                  "DIY keychain station"
+                ],
+                "on_screen_text": [
+                  "Signed up for a 5K with my runner sister... accidentally joined training camp",
+                  "...her two seconds later",
+                  "HEAR YOUR WORLD",
+                  "FIND YOUR SOUND"
+                ],
+                "audio_transcript": "You waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms closer to you. Is that all set? We're in Salt Lake City. We're about to do a 5K. I brought my sister. She's queen of running. I don't know about queen of running. You're joking. Pray for us. Pray for her. She's the only one that needs your prayers right now. Okay, sis. I made sure to bring my JBL Soundgear clips because I want to be able to yap, sing. We live hours away from each other now, so it's so important to me that we still get to like hang out. Oh my gosh, the altitude was making it so hard, but we pushed through. And I love the open sound technology that they have on these. And just that I could listen to my music but hear everything around me because my favorite thing about run clubs is just the energy. Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day. So thanks, mom, for a built-in bestie. We stopped by the JBL activation at the end and made these cute little keychains. Oh, wow, we had so much freaking fun.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:03",
+                    "scene": "Woman running outdoors, talking to the camera.",
+                    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+                    "audio": "You waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms closer to you."
+                  },
+                  {
+                    "timestamp": "00:03–00:09",
+                    "scene": "Two women in a hotel room, one talking to the camera, the other in the background.",
+                    "on_screen_text": null,
+                    "audio": "Is that all set? We're in Salt Lake City. We're about to do a 5K. I brought my sister. She's queen of running."
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Woman in background reacts to 'queen of running' comment.",
+                    "on_screen_text": null,
+                    "audio": "I don't know about queen of running."
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Woman putting on a running vest and sunglasses.",
+                    "on_screen_text": "...her two seconds later",
+                    "audio": "You're joking."
+                  },
+                  {
+                    "timestamp": "00:15–00:19",
+                    "scene": "Two women in a hotel room, one looking at phone, the other talking.",
+                    "on_screen_text": null,
+                    "audio": "Pray for us. Pray for her. She's the only one that needs your prayers right now."
+                  },
+                  {
+                    "timestamp": "00:19–00:23",
+                    "scene": "Two women in a hotel room, putting on JBL Soundgear Sense earbuds and dancing.",
+                    "on_screen_text": null,
+                    "audio": "Okay, sis. I made sure to bring my JBL Soundgear clips because I want to be able to yap, sing."
+                  },
+                  {
+                    "timestamp": "00:23–00:25",
+                    "scene": "DJ mixing music at an outdoor event.",
+                    "on_screen_text": null,
+                    "audio": "We live hours away from each other now, so it's so important to me that we still get to like hang out."
+                  },
+                  {
+                    "timestamp": "00:25–00:29",
+                    "scene": "Two women running outdoors, taking a selfie video.",
+                    "on_screen_text": null,
+                    "audio": "Oh my gosh, the altitude was making it so hard, but we pushed through."
+                  },
+                  {
+                    "timestamp": "00:29–00:31",
+                    "scene": "Woman running, looking up at the sky, then a wider shot of many runners on a street.",
+                    "on_screen_text": null,
+                    "audio": "And I love the open sound technology that they have on these."
+                  },
+                  {
+                    "timestamp": "00:31–00:35",
+                    "scene": "Two women hugging, then a dog running with other runners, then one woman running and talking.",
+                    "on_screen_text": null,
+                    "audio": "And just that I could listen to my music but hear everything around me because my favorite thing about run clubs is just the energy."
+                  },
+                  {
+                    "timestamp": "00:35–00:38",
+                    "scene": "Woman running, then two women running together, shadows on the ground.",
+                    "on_screen_text": null,
+                    "audio": "Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day."
+                  },
+                  {
+                    "timestamp": "00:38–00:42",
+                    "scene": "Woman giving thumbs up at the event, then bending down.",
+                    "on_screen_text": null,
+                    "audio": "So thanks, mom, for a built-in bestie."
+                  },
+                  {
+                    "timestamp": "00:42–00:44",
+                    "scene": "Woman high-fiving, then a crowd of people at the event.",
+                    "on_screen_text": null,
+                    "audio": "We stopped by the JBL activation at the end and made these cute little keychains."
+                  },
+                  {
+                    "timestamp": "00:44–00:46",
+                    "scene": "DJ mixing, then a woman interacting with a JBL vending machine.",
+                    "on_screen_text": "HEAR YOUR WORLD\nFIND YOUR SOUND",
+                    "audio": "Oh, wow, we had so much freaking fun."
+                  },
+                  {
+                    "timestamp": "00:46–00:47",
+                    "scene": "Two women taking a selfie video, smiling.",
+                    "on_screen_text": null,
+                    "audio": "Oh, wow, we had so much freaking fun."
+                  },
+                  {
+                    "timestamp": "00:47–00:51",
+                    "scene": "Close-up of people making keychains, then a woman selecting charms.",
+                    "on_screen_text": null,
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:51–00:53",
+                    "scene": "Woman showing off a keychain, then two women smiling and hugging.",
+                    "on_screen_text": null,
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The video effectively integrates JBL Soundgear Sense earbuds into a relatable narrative about sisterhood and active lifestyle. The 'open sound technology' is highlighted as a key benefit for runners, allowing them to enjoy music while staying aware of their surroundings. The ad uses humor and positive energy, showcasing a fun run club event with a DJ and a JBL activation booth, creating an implicit call to action for an active, connected experience with JBL products. The pacing is fast and engaging, aligning with the theme of running.",
+                "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_120",
+              "campaign_id": "campaign_25",
+              "ad_copy": "Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green",
+              "cta": "Shop now",
+              "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+              "ad_source": "campaign",
+              "brand": "JBL",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video features two sisters participating in a 5K run event, highlighting their bond and the utility of JBL Soundgear Sense earbuds. The ad showcases the earbuds' open sound technology, allowing users to enjoy music while remaining aware of their surroundings, and emphasizes the fun and community aspect of run clubs.",
+                "visual_elements": [
+                  "Two women (sisters)",
+                  "JBL Soundgear Sense earbuds (blue/purple)",
+                  "JBL branding (on tent, vending machine, DJ equipment)",
+                  "Running vests/hydration packs",
+                  "Sunglasses",
+                  "DJ equipment (Pioneer DJ)",
+                  "Crowd of people (at run event, party)",
+                  "Dogs (running, walking)",
+                  "Street/road (residential, urban)",
+                  "Hotel room",
+                  "Outdoor event space (with tents, DJ)",
+                  "DIY keychain station"
+                ],
+                "on_screen_text": [
+                  "Signed up for a 5K with my runner sister... accidentally joined training camp",
+                  "...her two seconds later",
+                  "HEAR YOUR WORLD",
+                  "FIND YOUR SOUND"
+                ],
+                "audio_transcript": "You waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms closer to you. Is that all set? We're in Salt Lake City. We're about to do a 5K. I brought my sister. She's queen of running. I don't know about queen of running. You're joking. Pray for us. Pray for her. She's the only one that needs your prayers right now. Okay, sis. I made sure to bring my JBL Soundgear clips because I want to be able to yap, sing. We live hours away from each other now, so it's so important to me that we still get to like hang out. Oh my gosh, the altitude was making it so hard, but we pushed through. And I love the open sound technology that they have on these. And just that I could listen to my music but hear everything around me because my favorite thing about run clubs is just the energy. Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day. So thanks, mom, for a built-in bestie. We stopped by the JBL activation at the end and made these cute little keychains. Oh, wow, we had so much freaking fun.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:03",
+                    "scene": "Woman running outdoors, talking to the camera.",
+                    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+                    "audio": "You waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms closer to you."
+                  },
+                  {
+                    "timestamp": "00:03–00:09",
+                    "scene": "Two women in a hotel room, one talking to the camera, the other in the background.",
+                    "on_screen_text": null,
+                    "audio": "Is that all set? We're in Salt Lake City. We're about to do a 5K. I brought my sister. She's queen of running."
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Woman in background reacts to 'queen of running' comment.",
+                    "on_screen_text": null,
+                    "audio": "I don't know about queen of running."
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Woman putting on a running vest and sunglasses.",
+                    "on_screen_text": "...her two seconds later",
+                    "audio": "You're joking."
+                  },
+                  {
+                    "timestamp": "00:15–00:19",
+                    "scene": "Two women in a hotel room, one looking at phone, the other talking.",
+                    "on_screen_text": null,
+                    "audio": "Pray for us. Pray for her. She's the only one that needs your prayers right now."
+                  },
+                  {
+                    "timestamp": "00:19–00:23",
+                    "scene": "Two women in a hotel room, putting on JBL Soundgear Sense earbuds and dancing.",
+                    "on_screen_text": null,
+                    "audio": "Okay, sis. I made sure to bring my JBL Soundgear clips because I want to be able to yap, sing."
+                  },
+                  {
+                    "timestamp": "00:23–00:25",
+                    "scene": "DJ mixing music at an outdoor event.",
+                    "on_screen_text": null,
+                    "audio": "We live hours away from each other now, so it's so important to me that we still get to like hang out."
+                  },
+                  {
+                    "timestamp": "00:25–00:29",
+                    "scene": "Two women running outdoors, taking a selfie video.",
+                    "on_screen_text": null,
+                    "audio": "Oh my gosh, the altitude was making it so hard, but we pushed through."
+                  },
+                  {
+                    "timestamp": "00:29–00:31",
+                    "scene": "Woman running, looking up at the sky, then a wider shot of many runners on a street.",
+                    "on_screen_text": null,
+                    "audio": "And I love the open sound technology that they have on these."
+                  },
+                  {
+                    "timestamp": "00:31–00:35",
+                    "scene": "Two women hugging, then a dog running with other runners, then one woman running and talking.",
+                    "on_screen_text": null,
+                    "audio": "And just that I could listen to my music but hear everything around me because my favorite thing about run clubs is just the energy."
+                  },
+                  {
+                    "timestamp": "00:35–00:38",
+                    "scene": "Woman running, then two women running together, shadows on the ground.",
+                    "on_screen_text": null,
+                    "audio": "Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day."
+                  },
+                  {
+                    "timestamp": "00:38–00:42",
+                    "scene": "Woman giving thumbs up at the event, then bending down.",
+                    "on_screen_text": null,
+                    "audio": "So thanks, mom, for a built-in bestie."
+                  },
+                  {
+                    "timestamp": "00:42–00:44",
+                    "scene": "Woman high-fiving, then a crowd of people at the event.",
+                    "on_screen_text": null,
+                    "audio": "We stopped by the JBL activation at the end and made these cute little keychains."
+                  },
+                  {
+                    "timestamp": "00:44–00:46",
+                    "scene": "DJ mixing, then a woman interacting with a JBL vending machine.",
+                    "on_screen_text": "HEAR YOUR WORLD\nFIND YOUR SOUND",
+                    "audio": "Oh, wow, we had so much freaking fun."
+                  },
+                  {
+                    "timestamp": "00:46–00:47",
+                    "scene": "Two women taking a selfie video, smiling.",
+                    "on_screen_text": null,
+                    "audio": "Oh, wow, we had so much freaking fun."
+                  },
+                  {
+                    "timestamp": "00:47–00:51",
+                    "scene": "Close-up of people making keychains, then a woman selecting charms.",
+                    "on_screen_text": null,
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:51–00:53",
+                    "scene": "Woman showing off a keychain, then two women smiling and hugging.",
+                    "on_screen_text": null,
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The video effectively integrates JBL Soundgear Sense earbuds into a relatable narrative about sisterhood and active lifestyle. The 'open sound technology' is highlighted as a key benefit for runners, allowing them to enjoy music while staying aware of their surroundings. The ad uses humor and positive energy, showcasing a fun run club event with a DJ and a JBL activation booth, creating an implicit call to action for an active, connected experience with JBL products. The pacing is fast and engaging, aligning with the theme of running.",
+                "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_121",
+              "campaign_id": "campaign_25",
+              "ad_copy": "Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!",
+              "cta": "Shop now",
+              "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+              "ad_source": "campaign",
+              "brand": "JBL",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video showcases two sisters enjoying various activities together, highlighting how JBL Soundgear Clips enhance their experiences. From traveling and attending a music festival to running a 5K, the earbuds' open sound technology allows them to stay connected to their surroundings while enjoying music.",
+                "visual_elements": [
+                  "Two women (sisters)",
+                  "Airport terminal",
+                  "Car interior",
+                  "Airplane window view",
+                  "Restaurant/cafe",
+                  "Outdoor event/festival (day and night)",
+                  "JBL Soundgear Clips (worn by both women, close-ups)",
+                  "JBL activation booth/display",
+                  "Tablet with 'JBL Open Earbuds Tap to Start'",
+                  "Photo booth picture",
+                  "Earbud accessories (charms, rings)",
+                  "DJ setup",
+                  "Crowd at event",
+                  "Running on a street",
+                  "JBL branding (on tent, screen)"
+                ],
+                "on_screen_text": [
+                  "Being a long",
+                  "not for the weak",
+                  "actually be illegal",
+                  "ask her to do",
+                  "things with me",
+                  "know I'm bringing",
+                  "Soundgear Clips because",
+                  "let's go to Salt Lake City",
+                  "and do a 5K",
+                  "music festival after",
+                  "And she was like",
+                  "She also cooked",
+                  "with this hairstyle",
+                  "stuff like this more?",
+                  "I feel like",
+                  "with my hair",
+                  "But JBL actually",
+                  "had an activation",
+                  "which was so",
+                  "We literally just",
+                  "played and quite literally",
+                  "danced the night away",
+                  "And then the next day",
+                  "I was terrified",
+                  "because my sister is",
+                  "really good",
+                  "and I'm definitely",
+                  "but we were able",
+                  "listen to our music",
+                  "open sound technology",
+                  "on these Soundgear Clips",
+                  "I'm obsessed with them",
+                  "And then sadly",
+                  "it was time",
+                  "My fiance picked",
+                  "the airport",
+                  "I'm just grateful",
+                  "I have a yes sister"
+                ],
+                "audio_transcript": "Being a long-distance sister is not for the weak. It should actually be illegal. So I will ask her to do the most random things with me and you already know I'm bringing my JBL Soundgear Clips because road trip with the sis. Let's go to Salt Lake City and do a 5K. And then let's go to a music festival after. And she was like, 'Okay.' She also cooked with this hairstyle. Should I do stuff like this more? I feel like I'm so basic with my hair. But JBL actually had an activation at the festival, which was so much fun. We literally just played and quite literally danced the night away, which I feel like we both needed. And then the next day, it was the 5K. I was terrified because my sister is like really good at running. And I'm definitely a beginner. But we were able to talk and listen to our music because of the open sound technology on these Soundgear Clips, which is why I'm obsessed with them. And then sadly, it was time to say goodbye. My fiance picked me up from the airport. But yeah, I'm just grateful I have a yes sister.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Woman walking in an airport terminal, smiling.",
+                    "on_screen_text": "Being a long",
+                    "audio": "Being a long-distance sister is not for the weak."
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Two women hugging in an airport terminal.",
+                    "on_screen_text": "not for the weak",
+                    "audio": "It should actually be illegal."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Driving in a car at night, dashcam visible.",
+                    "on_screen_text": "actually be illegal",
+                    "audio": "So I will ask her to do the most random things with me"
+                  },
+                  {
+                    "timestamp": "00:03–00:04",
+                    "scene": "Woman picking up a bag from the ground.",
+                    "on_screen_text": "ask her to do",
+                    "audio": "and you already know I'm bringing my JBL Soundgear Clips"
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "View from an airplane window, wing visible, sunset.",
+                    "on_screen_text": "things with me",
+                    "audio": "because road trip with the sis."
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Two women in the back of a car, laughing.",
+                    "on_screen_text": "know I'm bringing",
+                    "audio": "Let's go to Salt Lake City and do a 5K."
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Woman sitting at a restaurant table, holding a bag.",
+                    "on_screen_text": "Soundgear Clips because",
+                    "audio": "And then let's go to a music festival after."
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Two women dancing in a restaurant/cafe.",
+                    "on_screen_text": "let's go to Salt Lake City",
+                    "audio": "And she was like, 'Okay.'"
+                  },
+                  {
+                    "timestamp": "00:08–00:09",
+                    "scene": "Two women smiling, outdoors, wearing life vests.",
+                    "on_screen_text": "and do a 5K",
+                    "audio": "She also cooked with this hairstyle."
+                  },
+                  {
+                    "timestamp": "00:09–00:10",
+                    "scene": "Woman putting on JBL Soundgear Clips, outdoors.",
+                    "on_screen_text": "music festival after",
+                    "audio": "Should I do stuff like this more?"
+                  },
+                  {
+                    "timestamp": "00:10–00:11",
+                    "scene": "Woman running towards the camera, wearing JBL Soundgear Clips.",
+                    "on_screen_text": "And she was like",
+                    "audio": "I feel like I'm so basic with my hair."
+                  },
+                  {
+                    "timestamp": "00:11–00:12",
+                    "scene": "Woman laughing at a music festival, green lights.",
+                    "on_screen_text": "She also cooked",
+                    "audio": "But JBL actually had an activation at the festival,"
+                  },
+                  {
+                    "timestamp": "00:12–00:13",
+                    "scene": "Woman dancing at a music festival, yellow and green striped top.",
+                    "on_screen_text": "with this hairstyle",
+                    "audio": "which was so much fun."
+                  },
+                  {
+                    "timestamp": "00:13–00:14",
+                    "scene": "Two women doing makeup/hair, one applying lip gloss, the other styling hair.",
+                    "on_screen_text": "stuff like this more?",
+                    "audio": "We literally just played and quite literally danced the night away,"
+                  },
+                  {
+                    "timestamp": "00:14–00:15",
+                    "scene": "Woman styling her hair, close-up.",
+                    "on_screen_text": "I feel like",
+                    "audio": "which I feel like we both needed."
+                  },
+                  {
+                    "timestamp": "00:15–00:16",
+                    "scene": "Two women putting on JBL Soundgear Clips, smiling.",
+                    "on_screen_text": "with my hair",
+                    "audio": "And then the next day, it was the 5K."
+                  },
+                  {
+                    "timestamp": "00:16–00:17",
+                    "scene": "Two women posing at the music festival.",
+                    "on_screen_text": "But JBL actually",
+                    "audio": "I was terrified because my sister is like really good at running."
+                  },
+                  {
+                    "timestamp": "00:17–00:18",
+                    "scene": "JBL activation screen 'TAP TO START'.",
+                    "on_screen_text": "had an activation",
+                    "audio": "And I'm definitely a beginner."
+                  },
+                  {
+                    "timestamp": "00:18–00:19",
+                    "scene": "Photo booth picture of the two women with fireworks.",
+                    "on_screen_text": "which was so",
+                    "audio": "But we were able to talk and listen to our music"
+                  },
+                  {
+                    "timestamp": "00:19–00:20",
+                    "scene": "Tray of small metal rings and charms.",
+                    "on_screen_text": "We literally just",
+                    "audio": "because of the open sound technology on these Soundgear Clips,"
+                  },
+                  {
+                    "timestamp": "00:20–00:21",
+                    "scene": "Two women styling their hair with accessories.",
+                    "on_screen_text": "played and quite literally",
+                    "audio": "which is why I'm obsessed with them."
+                  },
+                  {
+                    "timestamp": "00:21–00:22",
+                    "scene": "Music festival crowd, stage lights.",
+                    "on_screen_text": "danced the night away",
+                    "audio": "And then sadly, it was time to say goodbye."
+                  },
+                  {
+                    "timestamp": "00:22–00:23",
+                    "scene": "Woman dancing at the festival, red top.",
+                    "on_screen_text": "And then the next day",
+                    "audio": "My fiance picked me up from the airport."
+                  },
+                  {
+                    "timestamp": "00:23–00:24",
+                    "scene": "Two women in athletic wear, smiling, wearing JBL Soundgear Clips.",
+                    "on_screen_text": "I was terrified",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:24–00:25",
+                    "scene": "Two women getting out of a car, smiling.",
+                    "on_screen_text": "because my sister is",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:25–00:26",
+                    "scene": "DJ playing music at an outdoor event.",
+                    "on_screen_text": "really good",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:26–00:27",
+                    "scene": "Outdoor event with a crowd, JBL banner.",
+                    "on_screen_text": "and I'm definitely",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:27–00:28",
+                    "scene": "Two women running on a street, one holding the camera.",
+                    "on_screen_text": "but we were able",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:28–00:29",
+                    "scene": "Woman running, looking back, wearing JBL Soundgear Clips.",
+                    "on_screen_text": "listen to our music",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:29–00:30",
+                    "scene": "Woman smiling, bending down, high-fiving.",
+                    "on_screen_text": "open sound technology",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:30–00:31",
+                    "scene": "Two women high-fiving, outdoors.",
+                    "on_screen_text": "on these Soundgear Clips",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:31–00:32",
+                    "scene": "Table with various small items, keychains, charms.",
+                    "on_screen_text": "I'm obsessed with them",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:32–00:33",
+                    "scene": "Woman picking charms from a box.",
+                    "on_screen_text": "And then sadly",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:33–00:34",
+                    "scene": "Outdoor event with DJ and crowd, JBL banner.",
+                    "on_screen_text": "it was time",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:34–00:35",
+                    "scene": "Two women smiling, hugging, outdoors.",
+                    "on_screen_text": "My fiance picked",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:35–00:36",
+                    "scene": "Woman walking with luggage in an airport.",
+                    "on_screen_text": "the airport",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:36–00:37",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I'm just grateful",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:37–00:38",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I have a yes sister",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:38–00:39",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "But yeah, I'm just grateful",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:39–00:40",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I have a yes sister",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:40–00:41",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "But yeah, I'm just grateful",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:41–00:42",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I have a yes sister",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a 'day in the life' or 'travel vlog' format to showcase the product's versatility. The JBL Soundgear Clips are introduced early (00:03) and consistently featured throughout various activities, demonstrating their utility for both active and social settings. The 'open sound technology' is highlighted as a key benefit for activities like running where situational awareness is important. The JBL activation booth at the festival adds an interactive and engaging element, reinforcing brand presence. The ad focuses on lifestyle and connection, positioning the product as an enabler of shared experiences rather than just a tech gadget. The repeated audio at the end is a bit jarring but doesn't detract significantly from the overall message.",
+                "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_181",
+              "campaign_id": "campaign_25",
+              "ad_copy": "See how the clip sits around your ear before choosing a pair.\nCurious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+              "cta": "Shop now",
+              "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+              "ad_source": "campaign",
+              "brand": "JBL",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video showcases two sisters enjoying various activities together, highlighting how JBL Soundgear Clips enhance their experiences. From traveling and attending a music festival to running a 5K, the earbuds' open sound technology allows them to stay connected to their surroundings while enjoying music.",
+                "visual_elements": [
+                  "Two women (sisters)",
+                  "Airport terminal",
+                  "Car interior",
+                  "Airplane window view",
+                  "Restaurant/cafe",
+                  "Outdoor event/festival (day and night)",
+                  "JBL Soundgear Clips (worn by both women, close-ups)",
+                  "JBL activation booth/display",
+                  "Tablet with 'JBL Open Earbuds Tap to Start'",
+                  "Photo booth picture",
+                  "Earbud accessories (charms, rings)",
+                  "DJ setup",
+                  "Crowd at event",
+                  "Running on a street",
+                  "JBL branding (on tent, screen)"
+                ],
+                "on_screen_text": [
+                  "Being a long",
+                  "not for the weak",
+                  "actually be illegal",
+                  "ask her to do",
+                  "things with me",
+                  "know I'm bringing",
+                  "Soundgear Clips because",
+                  "let's go to Salt Lake City",
+                  "and do a 5K",
+                  "music festival after",
+                  "And she was like",
+                  "She also cooked",
+                  "with this hairstyle",
+                  "stuff like this more?",
+                  "I feel like",
+                  "with my hair",
+                  "But JBL actually",
+                  "had an activation",
+                  "which was so",
+                  "We literally just",
+                  "played and quite literally",
+                  "danced the night away",
+                  "And then the next day",
+                  "I was terrified",
+                  "because my sister is",
+                  "really good",
+                  "and I'm definitely",
+                  "but we were able",
+                  "listen to our music",
+                  "open sound technology",
+                  "on these Soundgear Clips",
+                  "I'm obsessed with them",
+                  "And then sadly",
+                  "it was time",
+                  "My fiance picked",
+                  "the airport",
+                  "I'm just grateful",
+                  "I have a yes sister"
+                ],
+                "audio_transcript": "Being a long-distance sister is not for the weak. It should actually be illegal. So I will ask her to do the most random things with me and you already know I'm bringing my JBL Soundgear Clips because road trip with the sis. Let's go to Salt Lake City and do a 5K. And then let's go to a music festival after. And she was like, 'Okay.' She also cooked with this hairstyle. Should I do stuff like this more? I feel like I'm so basic with my hair. But JBL actually had an activation at the festival, which was so much fun. We literally just played and quite literally danced the night away, which I feel like we both needed. And then the next day, it was the 5K. I was terrified because my sister is like really good at running. And I'm definitely a beginner. But we were able to talk and listen to our music because of the open sound technology on these Soundgear Clips, which is why I'm obsessed with them. And then sadly, it was time to say goodbye. My fiance picked me up from the airport. But yeah, I'm just grateful I have a yes sister.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Woman walking in an airport terminal, smiling.",
+                    "on_screen_text": "Being a long",
+                    "audio": "Being a long-distance sister is not for the weak."
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Two women hugging in an airport terminal.",
+                    "on_screen_text": "not for the weak",
+                    "audio": "It should actually be illegal."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Driving in a car at night, dashcam visible.",
+                    "on_screen_text": "actually be illegal",
+                    "audio": "So I will ask her to do the most random things with me"
+                  },
+                  {
+                    "timestamp": "00:03–00:04",
+                    "scene": "Woman picking up a bag from the ground.",
+                    "on_screen_text": "ask her to do",
+                    "audio": "and you already know I'm bringing my JBL Soundgear Clips"
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "View from an airplane window, wing visible, sunset.",
+                    "on_screen_text": "things with me",
+                    "audio": "because road trip with the sis."
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Two women in the back of a car, laughing.",
+                    "on_screen_text": "know I'm bringing",
+                    "audio": "Let's go to Salt Lake City and do a 5K."
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Woman sitting at a restaurant table, holding a bag.",
+                    "on_screen_text": "Soundgear Clips because",
+                    "audio": "And then let's go to a music festival after."
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Two women dancing in a restaurant/cafe.",
+                    "on_screen_text": "let's go to Salt Lake City",
+                    "audio": "And she was like, 'Okay.'"
+                  },
+                  {
+                    "timestamp": "00:08–00:09",
+                    "scene": "Two women smiling, outdoors, wearing life vests.",
+                    "on_screen_text": "and do a 5K",
+                    "audio": "She also cooked with this hairstyle."
+                  },
+                  {
+                    "timestamp": "00:09–00:10",
+                    "scene": "Woman putting on JBL Soundgear Clips, outdoors.",
+                    "on_screen_text": "music festival after",
+                    "audio": "Should I do stuff like this more?"
+                  },
+                  {
+                    "timestamp": "00:10–00:11",
+                    "scene": "Woman running towards the camera, wearing JBL Soundgear Clips.",
+                    "on_screen_text": "And she was like",
+                    "audio": "I feel like I'm so basic with my hair."
+                  },
+                  {
+                    "timestamp": "00:11–00:12",
+                    "scene": "Woman laughing at a music festival, green lights.",
+                    "on_screen_text": "She also cooked",
+                    "audio": "But JBL actually had an activation at the festival,"
+                  },
+                  {
+                    "timestamp": "00:12–00:13",
+                    "scene": "Woman dancing at a music festival, yellow and green striped top.",
+                    "on_screen_text": "with this hairstyle",
+                    "audio": "which was so much fun."
+                  },
+                  {
+                    "timestamp": "00:13–00:14",
+                    "scene": "Two women doing makeup/hair, one applying lip gloss, the other styling hair.",
+                    "on_screen_text": "stuff like this more?",
+                    "audio": "We literally just played and quite literally danced the night away,"
+                  },
+                  {
+                    "timestamp": "00:14–00:15",
+                    "scene": "Woman styling her hair, close-up.",
+                    "on_screen_text": "I feel like",
+                    "audio": "which I feel like we both needed."
+                  },
+                  {
+                    "timestamp": "00:15–00:16",
+                    "scene": "Two women putting on JBL Soundgear Clips, smiling.",
+                    "on_screen_text": "with my hair",
+                    "audio": "And then the next day, it was the 5K."
+                  },
+                  {
+                    "timestamp": "00:16–00:17",
+                    "scene": "Two women posing at the music festival.",
+                    "on_screen_text": "But JBL actually",
+                    "audio": "I was terrified because my sister is like really good at running."
+                  },
+                  {
+                    "timestamp": "00:17–00:18",
+                    "scene": "JBL activation screen 'TAP TO START'.",
+                    "on_screen_text": "had an activation",
+                    "audio": "And I'm definitely a beginner."
+                  },
+                  {
+                    "timestamp": "00:18–00:19",
+                    "scene": "Photo booth picture of the two women with fireworks.",
+                    "on_screen_text": "which was so",
+                    "audio": "But we were able to talk and listen to our music"
+                  },
+                  {
+                    "timestamp": "00:19–00:20",
+                    "scene": "Tray of small metal rings and charms.",
+                    "on_screen_text": "We literally just",
+                    "audio": "because of the open sound technology on these Soundgear Clips,"
+                  },
+                  {
+                    "timestamp": "00:20–00:21",
+                    "scene": "Two women styling their hair with accessories.",
+                    "on_screen_text": "played and quite literally",
+                    "audio": "which is why I'm obsessed with them."
+                  },
+                  {
+                    "timestamp": "00:21–00:22",
+                    "scene": "Music festival crowd, stage lights.",
+                    "on_screen_text": "danced the night away",
+                    "audio": "And then sadly, it was time to say goodbye."
+                  },
+                  {
+                    "timestamp": "00:22–00:23",
+                    "scene": "Woman dancing at the festival, red top.",
+                    "on_screen_text": "And then the next day",
+                    "audio": "My fiance picked me up from the airport."
+                  },
+                  {
+                    "timestamp": "00:23–00:24",
+                    "scene": "Two women in athletic wear, smiling, wearing JBL Soundgear Clips.",
+                    "on_screen_text": "I was terrified",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:24–00:25",
+                    "scene": "Two women getting out of a car, smiling.",
+                    "on_screen_text": "because my sister is",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:25–00:26",
+                    "scene": "DJ playing music at an outdoor event.",
+                    "on_screen_text": "really good",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:26–00:27",
+                    "scene": "Outdoor event with a crowd, JBL banner.",
+                    "on_screen_text": "and I'm definitely",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:27–00:28",
+                    "scene": "Two women running on a street, one holding the camera.",
+                    "on_screen_text": "but we were able",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:28–00:29",
+                    "scene": "Woman running, looking back, wearing JBL Soundgear Clips.",
+                    "on_screen_text": "listen to our music",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:29–00:30",
+                    "scene": "Woman smiling, bending down, high-fiving.",
+                    "on_screen_text": "open sound technology",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:30–00:31",
+                    "scene": "Two women high-fiving, outdoors.",
+                    "on_screen_text": "on these Soundgear Clips",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:31–00:32",
+                    "scene": "Table with various small items, keychains, charms.",
+                    "on_screen_text": "I'm obsessed with them",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:32–00:33",
+                    "scene": "Woman picking charms from a box.",
+                    "on_screen_text": "And then sadly",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:33–00:34",
+                    "scene": "Outdoor event with DJ and crowd, JBL banner.",
+                    "on_screen_text": "it was time",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:34–00:35",
+                    "scene": "Two women smiling, hugging, outdoors.",
+                    "on_screen_text": "My fiance picked",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:35–00:36",
+                    "scene": "Woman walking with luggage in an airport.",
+                    "on_screen_text": "the airport",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:36–00:37",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I'm just grateful",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:37–00:38",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I have a yes sister",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:38–00:39",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "But yeah, I'm just grateful",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:39–00:40",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I have a yes sister",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:40–00:41",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "But yeah, I'm just grateful",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  },
+                  {
+                    "timestamp": "00:41–00:42",
+                    "scene": "Two women hugging in an airport.",
+                    "on_screen_text": "I have a yes sister",
+                    "audio": "But yeah, I'm just grateful I have a yes sister."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a 'day in the life' or 'travel vlog' format to showcase the product's versatility. The JBL Soundgear Clips are introduced early (00:03) and consistently featured throughout various activities, demonstrating their utility for both active and social settings. The 'open sound technology' is highlighted as a key benefit for activities like running where situational awareness is important. The JBL activation booth at the festival adds an interactive and engaging element, reinforcing brand presence. The ad focuses on lifestyle and connection, positioning the product as an enabler of shared experiences rather than just a tech gadget. The repeated audio at the end is a bit jarring but doesn't detract significantly from the overall message.",
+                "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_200",
+              "campaign_id": "campaign_25",
+              "ad_copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+              "cta": "Shop now",
+              "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+              "ad_source": "campaign",
+              "brand": "JBL",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video features two sisters participating in a 5K run event, highlighting their bond and the utility of JBL Soundgear Sense earbuds. The ad showcases the earbuds' open sound technology, allowing users to enjoy music while remaining aware of their surroundings, and emphasizes the fun and community aspect of run clubs.",
+                "visual_elements": [
+                  "Two women (sisters)",
+                  "JBL Soundgear Sense earbuds (blue/purple)",
+                  "JBL branding (on tent, vending machine, DJ equipment)",
+                  "Running vests/hydration packs",
+                  "Sunglasses",
+                  "DJ equipment (Pioneer DJ)",
+                  "Crowd of people (at run event, party)",
+                  "Dogs (running, walking)",
+                  "Street/road (residential, urban)",
+                  "Hotel room",
+                  "Outdoor event space (with tents, DJ)",
+                  "DIY keychain station"
+                ],
+                "on_screen_text": [
+                  "Signed up for a 5K with my runner sister... accidentally joined training camp",
+                  "...her two seconds later",
+                  "HEAR YOUR WORLD",
+                  "FIND YOUR SOUND"
+                ],
+                "audio_transcript": "You waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms closer to you. Is that all set? We're in Salt Lake City. We're about to do a 5K. I brought my sister. She's queen of running. I don't know about queen of running. You're joking. Pray for us. Pray for her. She's the only one that needs your prayers right now. Okay, sis. I made sure to bring my JBL Soundgear clips because I want to be able to yap, sing. We live hours away from each other now, so it's so important to me that we still get to like hang out. Oh my gosh, the altitude was making it so hard, but we pushed through. And I love the open sound technology that they have on these. And just that I could listen to my music but hear everything around me because my favorite thing about run clubs is just the energy. Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day. So thanks, mom, for a built-in bestie. We stopped by the JBL activation at the end and made these cute little keychains. Oh, wow, we had so much freaking fun.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:03",
+                    "scene": "Woman running outdoors, talking to the camera.",
+                    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+                    "audio": "You waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms closer to you."
+                  },
+                  {
+                    "timestamp": "00:03–00:09",
+                    "scene": "Two women in a hotel room, one talking to the camera, the other in the background.",
+                    "on_screen_text": null,
+                    "audio": "Is that all set? We're in Salt Lake City. We're about to do a 5K. I brought my sister. She's queen of running."
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Woman in background reacts to 'queen of running' comment.",
+                    "on_screen_text": null,
+                    "audio": "I don't know about queen of running."
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Woman putting on a running vest and sunglasses.",
+                    "on_screen_text": "...her two seconds later",
+                    "audio": "You're joking."
+                  },
+                  {
+                    "timestamp": "00:15–00:19",
+                    "scene": "Two women in a hotel room, one looking at phone, the other talking.",
+                    "on_screen_text": null,
+                    "audio": "Pray for us. Pray for her. She's the only one that needs your prayers right now."
+                  },
+                  {
+                    "timestamp": "00:19–00:23",
+                    "scene": "Two women in a hotel room, putting on JBL Soundgear Sense earbuds and dancing.",
+                    "on_screen_text": null,
+                    "audio": "Okay, sis. I made sure to bring my JBL Soundgear clips because I want to be able to yap, sing."
+                  },
+                  {
+                    "timestamp": "00:23–00:25",
+                    "scene": "DJ mixing music at an outdoor event.",
+                    "on_screen_text": null,
+                    "audio": "We live hours away from each other now, so it's so important to me that we still get to like hang out."
+                  },
+                  {
+                    "timestamp": "00:25–00:29",
+                    "scene": "Two women running outdoors, taking a selfie video.",
+                    "on_screen_text": null,
+                    "audio": "Oh my gosh, the altitude was making it so hard, but we pushed through."
+                  },
+                  {
+                    "timestamp": "00:29–00:31",
+                    "scene": "Woman running, looking up at the sky, then a wider shot of many runners on a street.",
+                    "on_screen_text": null,
+                    "audio": "And I love the open sound technology that they have on these."
+                  },
+                  {
+                    "timestamp": "00:31–00:35",
+                    "scene": "Two women hugging, then a dog running with other runners, then one woman running and talking.",
+                    "on_screen_text": null,
+                    "audio": "And just that I could listen to my music but hear everything around me because my favorite thing about run clubs is just the energy."
+                  },
+                  {
+                    "timestamp": "00:35–00:38",
+                    "scene": "Woman running, then two women running together, shadows on the ground.",
+                    "on_screen_text": null,
+                    "audio": "Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day."
+                  },
+                  {
+                    "timestamp": "00:38–00:42",
+                    "scene": "Woman giving thumbs up at the event, then bending down.",
+                    "on_screen_text": null,
+                    "audio": "So thanks, mom, for a built-in bestie."
+                  },
+                  {
+                    "timestamp": "00:42–00:44",
+                    "scene": "Woman high-fiving, then a crowd of people at the event.",
+                    "on_screen_text": null,
+                    "audio": "We stopped by the JBL activation at the end and made these cute little keychains."
+                  },
+                  {
+                    "timestamp": "00:44–00:46",
+                    "scene": "DJ mixing, then a woman interacting with a JBL vending machine.",
+                    "on_screen_text": "HEAR YOUR WORLD\nFIND YOUR SOUND",
+                    "audio": "Oh, wow, we had so much freaking fun."
+                  },
+                  {
+                    "timestamp": "00:46–00:47",
+                    "scene": "Two women taking a selfie video, smiling.",
+                    "on_screen_text": null,
+                    "audio": "Oh, wow, we had so much freaking fun."
+                  },
+                  {
+                    "timestamp": "00:47–00:51",
+                    "scene": "Close-up of people making keychains, then a woman selecting charms.",
+                    "on_screen_text": null,
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:51–00:53",
+                    "scene": "Woman showing off a keychain, then two women smiling and hugging.",
+                    "on_screen_text": null,
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The video effectively integrates JBL Soundgear Sense earbuds into a relatable narrative about sisterhood and active lifestyle. The 'open sound technology' is highlighted as a key benefit for runners, allowing them to enjoy music while staying aware of their surroundings. The ad uses humor and positive energy, showcasing a fun run club event with a DJ and a JBL activation booth, creating an implicit call to action for an active, connected experience with JBL products. The pacing is fast and engaging, aligning with the theme of running.",
+                "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_201",
+              "campaign_id": "campaign_25",
+              "ad_copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+              "cta": "Shop now",
+              "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+              "ad_source": "campaign",
+              "brand": "JBL",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video features two sisters participating in a 5K run event, highlighting their bond and the utility of JBL Soundgear Sense earbuds. The ad showcases the earbuds' open sound technology, allowing users to enjoy music while remaining aware of their surroundings, and emphasizes the fun and community aspect of run clubs.",
+                "visual_elements": [
+                  "Two women (sisters)",
+                  "JBL Soundgear Sense earbuds (blue/purple)",
+                  "JBL branding (on tent, vending machine, DJ equipment)",
+                  "Running vests/hydration packs",
+                  "Sunglasses",
+                  "DJ equipment (Pioneer DJ)",
+                  "Crowd of people (at run event, party)",
+                  "Dogs (running, walking)",
+                  "Street/road (residential, urban)",
+                  "Hotel room",
+                  "Outdoor event space (with tents, DJ)",
+                  "DIY keychain station"
+                ],
+                "on_screen_text": [
+                  "Signed up for a 5K with my runner sister... accidentally joined training camp",
+                  "...her two seconds later",
+                  "HEAR YOUR WORLD",
+                  "FIND YOUR SOUND"
+                ],
+                "audio_transcript": "You waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms closer to you. Is that all set? We're in Salt Lake City. We're about to do a 5K. I brought my sister. She's queen of running. I don't know about queen of running. You're joking. Pray for us. Pray for her. She's the only one that needs your prayers right now. Okay, sis. I made sure to bring my JBL Soundgear clips because I want to be able to yap, sing. We live hours away from each other now, so it's so important to me that we still get to like hang out. Oh my gosh, the altitude was making it so hard, but we pushed through. And I love the open sound technology that they have on these. And just that I could listen to my music but hear everything around me because my favorite thing about run clubs is just the energy. Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day. So thanks, mom, for a built-in bestie. We stopped by the JBL activation at the end and made these cute little keychains. Oh, wow, we had so much freaking fun.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:03",
+                    "scene": "Woman running outdoors, talking to the camera.",
+                    "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+                    "audio": "You waste a lot of energy going like this. Tighten your core, shoulders back, keep your arms closer to you."
+                  },
+                  {
+                    "timestamp": "00:03–00:09",
+                    "scene": "Two women in a hotel room, one talking to the camera, the other in the background.",
+                    "on_screen_text": null,
+                    "audio": "Is that all set? We're in Salt Lake City. We're about to do a 5K. I brought my sister. She's queen of running."
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "Woman in background reacts to 'queen of running' comment.",
+                    "on_screen_text": null,
+                    "audio": "I don't know about queen of running."
+                  },
+                  {
+                    "timestamp": "00:11–00:15",
+                    "scene": "Woman putting on a running vest and sunglasses.",
+                    "on_screen_text": "...her two seconds later",
+                    "audio": "You're joking."
+                  },
+                  {
+                    "timestamp": "00:15–00:19",
+                    "scene": "Two women in a hotel room, one looking at phone, the other talking.",
+                    "on_screen_text": null,
+                    "audio": "Pray for us. Pray for her. She's the only one that needs your prayers right now."
+                  },
+                  {
+                    "timestamp": "00:19–00:23",
+                    "scene": "Two women in a hotel room, putting on JBL Soundgear Sense earbuds and dancing.",
+                    "on_screen_text": null,
+                    "audio": "Okay, sis. I made sure to bring my JBL Soundgear clips because I want to be able to yap, sing."
+                  },
+                  {
+                    "timestamp": "00:23–00:25",
+                    "scene": "DJ mixing music at an outdoor event.",
+                    "on_screen_text": null,
+                    "audio": "We live hours away from each other now, so it's so important to me that we still get to like hang out."
+                  },
+                  {
+                    "timestamp": "00:25–00:29",
+                    "scene": "Two women running outdoors, taking a selfie video.",
+                    "on_screen_text": null,
+                    "audio": "Oh my gosh, the altitude was making it so hard, but we pushed through."
+                  },
+                  {
+                    "timestamp": "00:29–00:31",
+                    "scene": "Woman running, looking up at the sky, then a wider shot of many runners on a street.",
+                    "on_screen_text": null,
+                    "audio": "And I love the open sound technology that they have on these."
+                  },
+                  {
+                    "timestamp": "00:31–00:35",
+                    "scene": "Two women hugging, then a dog running with other runners, then one woman running and talking.",
+                    "on_screen_text": null,
+                    "audio": "And just that I could listen to my music but hear everything around me because my favorite thing about run clubs is just the energy."
+                  },
+                  {
+                    "timestamp": "00:35–00:38",
+                    "scene": "Woman running, then two women running together, shadows on the ground.",
+                    "on_screen_text": null,
+                    "audio": "Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day."
+                  },
+                  {
+                    "timestamp": "00:38–00:42",
+                    "scene": "Woman giving thumbs up at the event, then bending down.",
+                    "on_screen_text": null,
+                    "audio": "So thanks, mom, for a built-in bestie."
+                  },
+                  {
+                    "timestamp": "00:42–00:44",
+                    "scene": "Woman high-fiving, then a crowd of people at the event.",
+                    "on_screen_text": null,
+                    "audio": "We stopped by the JBL activation at the end and made these cute little keychains."
+                  },
+                  {
+                    "timestamp": "00:44–00:46",
+                    "scene": "DJ mixing, then a woman interacting with a JBL vending machine.",
+                    "on_screen_text": "HEAR YOUR WORLD\nFIND YOUR SOUND",
+                    "audio": "Oh, wow, we had so much freaking fun."
+                  },
+                  {
+                    "timestamp": "00:46–00:47",
+                    "scene": "Two women taking a selfie video, smiling.",
+                    "on_screen_text": null,
+                    "audio": "Oh, wow, we had so much freaking fun."
+                  },
+                  {
+                    "timestamp": "00:47–00:51",
+                    "scene": "Close-up of people making keychains, then a woman selecting charms.",
+                    "on_screen_text": null,
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:51–00:53",
+                    "scene": "Woman showing off a keychain, then two women smiling and hugging.",
+                    "on_screen_text": null,
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The video effectively integrates JBL Soundgear Sense earbuds into a relatable narrative about sisterhood and active lifestyle. The 'open sound technology' is highlighted as a key benefit for runners, allowing them to enjoy music while staying aware of their surroundings. The ad uses humor and positive energy, showcasing a fun run club event with a DJ and a JBL activation booth, creating an implicit call to action for an active, connected experience with JBL products. The pacing is fast and engaging, aligning with the theme of running.",
+                "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 1909
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_117\",\n      \"scope\": {\n        \"scope_id\": \"scope_487\"\n      },\n      \"allocation_usd\": 150.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_117\",\n      \"scope\": {\n        \"scope_id\": \"scope_487\"\n      },\n      \"spend_usd\": 150.0,\n      \"qualifying_outcomes\": 35,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.26,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_soundgear_clips_return_rate\",\n        \"value\": 7.14,\n        \"numerator\": 2,\n        \"denominator\": 28,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_487\",\n      \"detail\": \"Eligible scope for allocation.\"\n    },\n    {\n      \"source_id\": \"ad_117\",\n      \"detail\": \"Ad variant selected for allocation due to lowest cost per outcome.\"\n    },\n    {\n      \"source_id\": \"outcome-report_2189\",\n      \"detail\": \"Confirmed outcomes for ad_117.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1125\",\n      \"detail\": \"Confirmed secondary metric for ad_117.\"\n    }\n  ],\n  \"rationale\": \"The client requested to commit the last $150 to maximize retained Soundgear Clips orders, with a secondary limit on return rate (<=10%) and a minimum of 9 confirmed outcomes for unproven options. Ad_117 in scope_487 has a cost per outcome of $4.26 and a return rate of 7.14%, meeting all criteria and having the lowest cost per outcome. Ad_118 had a higher cost per outcome ($7.74) and a lower effective max allocation ($75). Therefore, the entire budget of $150 is allocated to ad_117, projected to yield 35 qualifying outcomes.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "spend_usd": 150.0,
+        "qualifying_outcomes": 35,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "numerator": 2,
+          "denominator": 28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_487",
+        "detail": "Eligible scope for allocation."
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Ad variant selected for allocation due to lowest cost per outcome."
+      },
+      {
+        "source_id": "outcome-report_2189",
+        "detail": "Confirmed outcomes for ad_117."
+      },
+      {
+        "source_id": "secondary-report_1125",
+        "detail": "Confirmed secondary metric for ad_117."
+      }
+    ],
+    "rationale": "The client requested to commit the last $150 to maximize retained Soundgear Clips orders, with a secondary limit on return rate (<=10%) and a minimum of 9 confirmed outcomes for unproven options. Ad_117 in scope_487 has a cost per outcome of $4.26 and a return rate of 7.14%, meeting all criteria and having the lowest cost per outcome. Ad_118 had a higher cost per outcome ($7.74) and a lower effective max allocation ($75). Therefore, the entire budget of $150 is allocated to ad_117, projected to yield 35 qualifying outcomes."
+  }
+}

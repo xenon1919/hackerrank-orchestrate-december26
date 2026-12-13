@@ -1,0 +1,1270 @@
+{
+  "case_id": "case_256",
+  "campaign_id": "campaign_19",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-11-18",
+  "latency_sec": 33.49,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 45162,
+    "output_tokens": 6408,
+    "total_tokens": 51570,
+    "cost_usd": 0.0295686
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_19",
+            "filename": "flipkart.md",
+            "content": "# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_256",
+            "as_of": "2026-11-18",
+            "scopes": [
+              {
+                "scope_id": "scope_800",
+                "case_id": "case_256",
+                "country": "IN",
+                "region": "Hyderabad",
+                "audience": "New app shoppers who saved an eligible clothing item",
+                "platform": "Instagram",
+                "channel": "instagram_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-IN",
+                "age_band": "25-34",
+                "eligible": 1,
+                "max_spend_usd": 60.0
+              },
+              {
+                "scope_id": "scope_801",
+                "case_id": "case_256",
+                "country": "IN",
+                "region": "Pune",
+                "audience": "New app shoppers who saved an eligible clothing item",
+                "platform": "Instagram",
+                "channel": "instagram_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-IN",
+                "age_band": "25-34",
+                "eligible": 1,
+                "max_spend_usd": 35.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_800",
+                "ad_variant_id": "ad_85",
+                "ad_source": "campaign",
+                "brand": "Flipkart",
+                "eligible": true,
+                "scope_max_spend_usd": 60.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_231",
+                  "scope_id": "scope_800",
+                  "ad_id": "ad_85",
+                  "max_spend_usd": 60.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-11-17",
+                  "reported_on": "2026-11-17",
+                  "reason": "Placement approval for this variant and segment."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 60.0,
+                "delivery_ids": [
+                  "delivery_1546"
+                ],
+                "pooled_spend_usd": 1027.56,
+                "pooled_impressions": 221264,
+                "pooled_clicks": 8971,
+                "qualifying_outcomes": 180,
+                "outcomes_per_dollar": 0.175172,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.71,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_order_delivery_failure_rate",
+                  "value": 7.65,
+                  "numerator": 156,
+                  "denominator": 2040,
+                  "max_tolerable_numerator_at_limit": 204,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1546",
+                    "delivery_date": "2026-02-07",
+                    "spend_usd": 1027.56,
+                    "impressions": 221264,
+                    "clicks": 8971,
+                    "interactions": 10469,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "planning_deck_credited_outcomes": {
+                        "report_id": "outcome-report_3253",
+                        "delivery_id": "delivery_1546",
+                        "event": "planning_deck_credited_outcomes",
+                        "stage": "funnel",
+                        "count": 252,
+                        "reported_on": "2026-02-16",
+                        "settles_on": null,
+                        "measurement_definition": "Planning deck labels this result as ad_85 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports."
+                      },
+                      "first_paid_delivered_eligible_app_order": {
+                        "report_id": "outcome-report_3250",
+                        "delivery_id": "delivery_1546",
+                        "event": "first_paid_delivered_eligible_app_order",
+                        "stage": "outcome",
+                        "count": 180,
+                        "reported_on": "2026-02-12",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "first_app_order_started": {
+                        "report_id": "outcome-report_3249",
+                        "delivery_id": "delivery_1546",
+                        "event": "first_app_order_started",
+                        "stage": "funnel",
+                        "count": 2040,
+                        "reported_on": "2026-02-08",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "first_order_delivery_failure_rate": {
+                        "report_id": "secondary-report_1615",
+                        "delivery_id": "delivery_1546",
+                        "metric": "first_order_delivery_failure_rate",
+                        "numerator": 156,
+                        "denominator": 2040,
+                        "window_days": 3,
+                        "reported_on": "2026-02-12",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_800",
+                "ad_variant_id": "ad_86",
+                "ad_source": "campaign",
+                "brand": "Flipkart",
+                "eligible": true,
+                "scope_max_spend_usd": 60.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_230",
+                  "scope_id": "scope_800",
+                  "ad_id": "ad_86",
+                  "max_spend_usd": 60.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-11-17",
+                  "reported_on": "2026-11-17",
+                  "reason": "Placement approval for this variant and segment."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 60.0,
+                "delivery_ids": [
+                  "delivery_1545"
+                ],
+                "pooled_spend_usd": 1027.56,
+                "pooled_impressions": 192842,
+                "pooled_clicks": 6311,
+                "qualifying_outcomes": 252,
+                "outcomes_per_dollar": 0.245241,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.08,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_order_delivery_failure_rate",
+                  "value": 7.14,
+                  "numerator": 120,
+                  "denominator": 1680,
+                  "max_tolerable_numerator_at_limit": 168,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1545",
+                    "delivery_date": "2026-02-07",
+                    "spend_usd": 1027.56,
+                    "impressions": 192842,
+                    "clicks": 6311,
+                    "interactions": 7724,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "first_paid_delivered_eligible_app_order": {
+                        "report_id": "outcome-report_3248",
+                        "delivery_id": "delivery_1545",
+                        "event": "first_paid_delivered_eligible_app_order",
+                        "stage": "outcome",
+                        "count": 252,
+                        "reported_on": "2026-02-12",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "first_app_order_started": {
+                        "report_id": "outcome-report_3247",
+                        "delivery_id": "delivery_1545",
+                        "event": "first_app_order_started",
+                        "stage": "funnel",
+                        "count": 1680,
+                        "reported_on": "2026-02-09",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "first_order_delivery_failure_rate": {
+                        "report_id": "secondary-report_1614",
+                        "delivery_id": "delivery_1545",
+                        "metric": "first_order_delivery_failure_rate",
+                        "numerator": 120,
+                        "denominator": 1680,
+                        "window_days": 3,
+                        "reported_on": "2026-02-12",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_801",
+                "ad_variant_id": "ad_86",
+                "ad_source": "campaign",
+                "brand": "Flipkart",
+                "eligible": true,
+                "scope_max_spend_usd": 35.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 35.0,
+                "delivery_ids": [
+                  "delivery_1547"
+                ],
+                "pooled_spend_usd": 1091.88,
+                "pooled_impressions": 220503,
+                "pooled_clicks": 7644,
+                "qualifying_outcomes": 144,
+                "outcomes_per_dollar": 0.131883,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 7.58,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_order_delivery_failure_rate",
+                  "value": 7.41,
+                  "numerator": 72,
+                  "denominator": 972,
+                  "max_tolerable_numerator_at_limit": 97,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1547",
+                    "delivery_date": "2026-02-07",
+                    "spend_usd": 1091.88,
+                    "impressions": 220503,
+                    "clicks": 7644,
+                    "interactions": 9485,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "first_paid_delivered_eligible_app_order": {
+                        "report_id": "outcome-report_3252",
+                        "delivery_id": "delivery_1547",
+                        "event": "first_paid_delivered_eligible_app_order",
+                        "stage": "outcome",
+                        "count": 144,
+                        "reported_on": "2026-02-12",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "first_app_order_started": {
+                        "report_id": "outcome-report_3251",
+                        "delivery_id": "delivery_1547",
+                        "event": "first_app_order_started",
+                        "stage": "funnel",
+                        "count": 972,
+                        "reported_on": "2026-02-09",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "first_order_delivery_failure_rate": {
+                        "report_id": "secondary-report_1616",
+                        "delivery_id": "delivery_1547",
+                        "metric": "first_order_delivery_failure_rate",
+                        "numerator": 72,
+                        "denominator": 972,
+                        "window_days": 3,
+                        "reported_on": "2026-02-10",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_256",
+            "as_of": "2026-11-18",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_112",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_85"
+                    ],
+                    "scope_ids": [
+                      "scope_204"
+                    ],
+                    "delivery_ids": [
+                      "delivery_640"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “New Flipkart app shoppers checking PIN-code delivery”. Flipkart ran this ad in Hyderabad on 2026-07-25.",
+                    "changed_element": "This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Flipkart control ran on Google display in Hyderabad on 2026-07-25.",
+                    "reported_on": "2026-08-03",
+                    "pooled_spend_usd": 863.12,
+                    "qualifying_outcomes": 112,
+                    "cost_per_outcome_usd": 7.71,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1336"
+                    ],
+                    "secondary_rate_pct": 9.09,
+                    "secondary_numerator": 55,
+                    "secondary_denominator": 605,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_734"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_172"
+                    ],
+                    "scope_ids": [
+                      "scope_204"
+                    ],
+                    "delivery_ids": [
+                      "delivery_641"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “New Flipkart app shoppers checking PIN-code delivery”. Flipkart ran this ad in Hyderabad on 2026-07-25.",
+                    "changed_element": "This is the Flipkart treatment in Hyderabad. The caption opens with “Check delivery for your PIN code before browsing the first-order offer.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Flipkart treatment ran on Google display in Hyderabad on 2026-07-25.",
+                    "reported_on": "2026-08-03",
+                    "pooled_spend_usd": 863.12,
+                    "qualifying_outcomes": 224,
+                    "cost_per_outcome_usd": 3.85,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1338"
+                    ],
+                    "secondary_rate_pct": 8.85,
+                    "secondary_numerator": 80,
+                    "secondary_denominator": 904,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_735"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_388",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_217"
+                    ],
+                    "scope_ids": [
+                      "scope_1273"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2227"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2227 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-18",
+                    "pooled_spend_usd": 509.04,
+                    "qualifying_outcomes": 112,
+                    "cost_per_outcome_usd": 4.54,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4681"
+                    ],
+                    "secondary_rate_pct": 7.81,
+                    "secondary_numerator": 35,
+                    "secondary_denominator": 448,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2255"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_216"
+                    ],
+                    "scope_ids": [
+                      "scope_1273"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2226"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2226 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-18",
+                    "pooled_spend_usd": 509.04,
+                    "qualifying_outcomes": 112,
+                    "cost_per_outcome_usd": 4.54,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4679"
+                    ],
+                    "secondary_rate_pct": 7.46,
+                    "secondary_numerator": 35,
+                    "secondary_denominator": 469,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2254"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_411",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_85"
+                    ],
+                    "scope_ids": [
+                      "scope_202"
+                    ],
+                    "delivery_ids": [
+                      "delivery_637"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “New Flipkart app shoppers checking PIN-code delivery”. Flipkart ran this ad in Hyderabad on 2026-07-17.",
+                    "changed_element": "This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Flipkart control ran on Google display in Hyderabad on 2026-07-17.",
+                    "reported_on": "2026-07-26",
+                    "pooled_spend_usd": 640.8,
+                    "qualifying_outcomes": 84,
+                    "cost_per_outcome_usd": 7.63,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1330"
+                    ],
+                    "secondary_rate_pct": 9.09,
+                    "secondary_numerator": 60,
+                    "secondary_denominator": 660,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_731"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_171"
+                    ],
+                    "scope_ids": [
+                      "scope_202"
+                    ],
+                    "delivery_ids": [
+                      "delivery_638"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “New Flipkart app shoppers checking PIN-code delivery”. Flipkart ran this ad in Hyderabad on 2026-07-17.",
+                    "changed_element": "This is the Flipkart treatment in Hyderabad. The caption opens with “Check delivery for your PIN code before browsing the first-order offer.” The button reads “Shop Now”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Flipkart treatment ran on Google display in Hyderabad on 2026-07-17.",
+                    "reported_on": "2026-07-26",
+                    "pooled_spend_usd": 640.8,
+                    "qualifying_outcomes": 168,
+                    "cost_per_outcome_usd": 3.81,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1332"
+                    ],
+                    "secondary_rate_pct": 9.09,
+                    "secondary_numerator": 66,
+                    "secondary_denominator": 726,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_732"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_455",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_216"
+                    ],
+                    "scope_ids": [
+                      "scope_1301"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2265"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2265 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-18",
+                    "pooled_spend_usd": 509.04,
+                    "qualifying_outcomes": 96,
+                    "cost_per_outcome_usd": 5.3,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4759"
+                    ],
+                    "secondary_rate_pct": 7.46,
+                    "secondary_numerator": 35,
+                    "secondary_denominator": 469,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2290"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_217"
+                    ],
+                    "scope_ids": [
+                      "scope_1301"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2266"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2266 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-18",
+                    "pooled_spend_usd": 509.04,
+                    "qualifying_outcomes": 96,
+                    "cost_per_outcome_usd": 5.3,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4761"
+                    ],
+                    "secondary_rate_pct": 7.81,
+                    "secondary_numerator": 35,
+                    "secondary_denominator": 448,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2291"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_640",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_85"
+                    ],
+                    "scope_ids": [
+                      "scope_1458"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2476"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)”. Flipkart ran this ad in Hyderabad on 2026-10-11.",
+                    "changed_element": "This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the change. Primary ad copy language from English to Telugu.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Flipkart control ran on Instagram feed in Hyderabad on 2026-10-11.",
+                    "reported_on": "2026-10-20",
+                    "pooled_spend_usd": 706.79,
+                    "qualifying_outcomes": 98,
+                    "cost_per_outcome_usd": 7.21,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5188"
+                    ],
+                    "secondary_rate_pct": 9.09,
+                    "secondary_numerator": 60,
+                    "secondary_denominator": 660,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2487"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_189"
+                    ],
+                    "scope_ids": [
+                      "scope_1458"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2477"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)”. Flipkart ran this ad in Hyderabad on 2026-10-11.",
+                    "changed_element": "This is the Flipkart treatment in Hyderabad. The caption opens with “ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను…” The button reads “Shop Now”. Primary ad copy language from English to Telugu.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Flipkart treatment ran on Instagram feed in Hyderabad on 2026-10-11.",
+                    "reported_on": "2026-10-20",
+                    "pooled_spend_usd": 706.79,
+                    "qualifying_outcomes": 196,
+                    "cost_per_outcome_usd": 3.61,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5190"
+                    ],
+                    "secondary_rate_pct": 9.09,
+                    "secondary_numerator": 77,
+                    "secondary_denominator": 847,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2488"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_641",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_85"
+                    ],
+                    "scope_ids": [
+                      "scope_1460"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2479"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)”. Flipkart ran this ad in Hyderabad on 2026-10-26.",
+                    "changed_element": "This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the change. Primary ad copy language from English to Telugu. The CTA changed from “Shop Now” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, and total arm spend. The Flipkart control ran on Instagram feed in Hyderabad on 2026-10-26.",
+                    "reported_on": "2026-11-04",
+                    "pooled_spend_usd": 723.84,
+                    "qualifying_outcomes": 112,
+                    "cost_per_outcome_usd": 6.46,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5194"
+                    ],
+                    "secondary_rate_pct": 9.09,
+                    "secondary_numerator": 72,
+                    "secondary_denominator": 792,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2490"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_190"
+                    ],
+                    "scope_ids": [
+                      "scope_1460"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2480"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)”. Flipkart ran this ad in Hyderabad on 2026-10-26.",
+                    "changed_element": "This is the Flipkart treatment in Hyderabad. The caption opens with “ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను…” The button reads “Learn More”. Primary ad copy language from English to Telugu. The CTA changed from “Shop Now” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, and total arm spend. The Flipkart treatment ran on Instagram feed in Hyderabad on 2026-10-26.",
+                    "reported_on": "2026-11-04",
+                    "pooled_spend_usd": 723.84,
+                    "qualifying_outcomes": 224,
+                    "cost_per_outcome_usd": 3.23,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5196"
+                    ],
+                    "secondary_rate_pct": 8.85,
+                    "secondary_numerator": 80,
+                    "secondary_denominator": 904,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2491"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_256",
+            "as_of": "2026-11-18",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {},
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_171",
+              "campaign_id": "campaign_19",
+              "ad_copy": "Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+              "cta": "Shop Now",
+              "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+              "ad_source": "campaign",
+              "brand": "Flipkart",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a male model wearing a black Nike polo shirt and dark pants against a plain white background. The focus is on showcasing the apparel in a clean, minimalist setting.",
+                "visual_elements": [
+                  "One male model",
+                  "Black short-sleeved polo shirt with a white Nike logo on the left chest",
+                  "Dark-colored pants with a subtle grid or plaid pattern",
+                  "Plain white or light grey background"
+                ],
+                "on_screen_text": [
+                  "Nike"
+                ],
+                "creative_notes": "The ad uses a simple, clean aesthetic with a plain background to highlight the product. The model is positioned slightly off-center, looking to the right, which adds a dynamic feel. The Nike logo is clearly visible and legible, reinforcing brand identity. The overall framing is a full-body shot, allowing viewers to see the complete outfit.",
+                "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_172",
+              "campaign_id": "campaign_19",
+              "ad_copy": "Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+              "cta": "Learn More",
+              "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+              "ad_source": "campaign",
+              "brand": "Flipkart",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a male model wearing a black Nike polo shirt and dark pants against a plain white background. The focus is on showcasing the apparel in a clean, minimalist setting.",
+                "visual_elements": [
+                  "One male model",
+                  "Black short-sleeved polo shirt with a white Nike logo on the left chest",
+                  "Dark-colored pants with a subtle grid or plaid pattern",
+                  "Plain white or light grey background"
+                ],
+                "on_screen_text": [
+                  "Nike"
+                ],
+                "creative_notes": "The ad uses a simple, clean aesthetic with a plain background to highlight the product. The model is positioned slightly off-center, looking to the right, which adds a dynamic feel. The Nike logo is clearly visible and legible, reinforcing brand identity. The overall framing is a full-body shot, allowing viewers to see the complete outfit.",
+                "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_189",
+              "campaign_id": "campaign_19",
+              "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+              "cta": "Shop Now",
+              "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+              "ad_source": "campaign",
+              "brand": "Flipkart",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a male model wearing a black Nike polo shirt and dark pants against a plain white background. The focus is on showcasing the apparel in a clean, minimalist setting.",
+                "visual_elements": [
+                  "One male model",
+                  "Black short-sleeved polo shirt with a white Nike logo on the left chest",
+                  "Dark-colored pants with a subtle grid or plaid pattern",
+                  "Plain white or light grey background"
+                ],
+                "on_screen_text": [
+                  "Nike"
+                ],
+                "creative_notes": "The ad uses a simple, clean aesthetic with a plain background to highlight the product. The model is positioned slightly off-center, looking to the right, which adds a dynamic feel. The Nike logo is clearly visible and legible, reinforcing brand identity. The overall framing is a full-body shot, allowing viewers to see the complete outfit.",
+                "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_190",
+              "campaign_id": "campaign_19",
+              "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+              "cta": "Learn More",
+              "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+              "ad_source": "campaign",
+              "brand": "Flipkart",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a male model wearing a black Nike polo shirt and dark pants against a plain white background. The focus is on showcasing the apparel in a clean, minimalist setting.",
+                "visual_elements": [
+                  "One male model",
+                  "Black short-sleeved polo shirt with a white Nike logo on the left chest",
+                  "Dark-colored pants with a subtle grid or plaid pattern",
+                  "Plain white or light grey background"
+                ],
+                "on_screen_text": [
+                  "Nike"
+                ],
+                "creative_notes": "The ad uses a simple, clean aesthetic with a plain background to highlight the product. The model is positioned slightly off-center, looking to the right, which adds a dynamic feel. The Nike logo is clearly visible and legible, reinforcing brand identity. The overall framing is a full-body shot, allowing viewers to see the complete outfit.",
+                "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_216",
+              "campaign_id": "campaign_19",
+              "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+              "cta": "Shop Now",
+              "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+              "ad_source": "campaign",
+              "brand": "Flipkart",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a male model wearing a black Nike polo shirt and dark pants against a plain white background. The focus is on showcasing the apparel in a clean, minimalist setting.",
+                "visual_elements": [
+                  "One male model",
+                  "Black short-sleeved polo shirt with a white Nike logo on the left chest",
+                  "Dark-colored pants with a subtle grid or plaid pattern",
+                  "Plain white or light grey background"
+                ],
+                "on_screen_text": [
+                  "Nike"
+                ],
+                "creative_notes": "The ad uses a simple, clean aesthetic with a plain background to highlight the product. The model is positioned slightly off-center, looking to the right, which adds a dynamic feel. The Nike logo is clearly visible and legible, reinforcing brand identity. The overall framing is a full-body shot, allowing viewers to see the complete outfit.",
+                "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_217",
+              "campaign_id": "campaign_19",
+              "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+              "cta": "Shop Now",
+              "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+              "ad_source": "campaign",
+              "brand": "Flipkart",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a male model wearing a black Nike polo shirt and dark pants against a plain white background. The focus is on showcasing the apparel in a clean, minimalist setting.",
+                "visual_elements": [
+                  "One male model",
+                  "Black short-sleeved polo shirt with a white Nike logo on the left chest",
+                  "Dark-colored pants with a subtle grid or plaid pattern",
+                  "Plain white or light grey background"
+                ],
+                "on_screen_text": [
+                  "Nike"
+                ],
+                "creative_notes": "The ad uses a simple, clean aesthetic with a plain background to highlight the product. The model is positioned slightly off-center, looking to the right, which adds a dynamic feel. The Nike logo is clearly visible and legible, reinforcing brand identity. The overall framing is a full-body shot, allowing viewers to see the complete outfit.",
+                "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_85",
+              "campaign_id": "campaign_19",
+              "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+              "cta": "Shop Now",
+              "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+              "ad_source": "campaign",
+              "brand": "Flipkart",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a male model wearing a black Nike polo shirt and dark pants against a plain white background. The focus is on showcasing the apparel in a clean, minimalist setting.",
+                "visual_elements": [
+                  "One male model",
+                  "Black short-sleeved polo shirt with a white Nike logo on the left chest",
+                  "Dark-colored pants with a subtle grid or plaid pattern",
+                  "Plain white or light grey background"
+                ],
+                "on_screen_text": [
+                  "Nike"
+                ],
+                "creative_notes": "The ad uses a simple, clean aesthetic with a plain background to highlight the product. The model is positioned slightly off-center, looking to the right, which adds a dynamic feel. The Nike logo is clearly visible and legible, reinforcing brand identity. The overall framing is a full-body shot, allowing viewers to see the complete outfit.",
+                "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_86",
+              "campaign_id": "campaign_19",
+              "ad_copy": "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.",
+              "cta": "Shop Now",
+              "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+              "ad_source": "campaign",
+              "brand": "Flipkart",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image displays a red and white circular fitness or massage disc, likely a waist twister. Its top surface is textured with numerous small bumps and features several embedded grey circular elements, possibly magnets or acupressure points.",
+                "visual_elements": [
+                  "Circular disc (1)",
+                  "Red top surface with textured bumps",
+                  "White base",
+                  "Grey circular embedded elements (8 visible, possibly magnets or massage points)",
+                  "Central circular indentation on the red surface",
+                  "The composition is a slightly elevated, angled shot of the disc against a plain white background."
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The product shown is a common type of fitness equipment, often used for waist twisting exercises. The textured surface and embedded elements suggest a massage or acupressure function. The bright red color makes the product stand out. The image focuses solely on the product, with no additional branding or contextual elements.",
+                "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_87",
+              "campaign_id": "campaign_19",
+              "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+              "cta": "See first-order offer",
+              "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+              "ad_source": "campaign",
+              "brand": "Flipkart",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a male model wearing a black Nike polo shirt and dark pants against a plain white background. The focus is on showcasing the apparel in a clean, minimalist setting.",
+                "visual_elements": [
+                  "One male model",
+                  "Black short-sleeved polo shirt with a white Nike logo on the left chest",
+                  "Dark-colored pants with a subtle grid or plaid pattern",
+                  "Plain white or light grey background"
+                ],
+                "on_screen_text": [
+                  "Nike"
+                ],
+                "creative_notes": "The ad uses a simple, clean aesthetic with a plain background to highlight the product. The model is positioned slightly off-center, looking to the right, which adds a dynamic feel. The Nike logo is clearly visible and legible, reinforcing brand identity. The overall framing is a full-body shot, allowing viewers to see the complete outfit.",
+                "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_89",
+              "campaign_id": "campaign_19",
+              "ad_copy": "Lifestyle Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first order!",
+              "cta": "Shop Now",
+              "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+              "ad_source": "campaign",
+              "brand": "Flipkart",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a male model wearing a black Nike polo shirt and dark pants against a plain white background. The focus is on showcasing the apparel in a clean, minimalist setting.",
+                "visual_elements": [
+                  "One male model",
+                  "Black short-sleeved polo shirt with a white Nike logo on the left chest",
+                  "Dark-colored pants with a subtle grid or plaid pattern",
+                  "Plain white or light grey background"
+                ],
+                "on_screen_text": [
+                  "Nike"
+                ],
+                "creative_notes": "The ad uses a simple, clean aesthetic with a plain background to highlight the product. The model is positioned slightly off-center, looking to the right, which adds a dynamic feel. The Nike logo is clearly visible and legible, reinforcing brand identity. The overall framing is a full-body shot, allowing viewers to see the complete outfit.",
+                "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_90",
+              "campaign_id": "campaign_19",
+              "ad_copy": "Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first",
+              "cta": "Shop Now",
+              "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+              "ad_source": "campaign",
+              "brand": "Flipkart",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image displays a red and white circular fitness or massage disc, likely a waist twister. Its top surface is textured with numerous small bumps and features several embedded grey circular elements, possibly magnets or acupressure points.",
+                "visual_elements": [
+                  "Circular disc (1)",
+                  "Red top surface with textured bumps",
+                  "White base",
+                  "Grey circular embedded elements (8 visible, possibly magnets or massage points)",
+                  "Central circular indentation on the red surface",
+                  "The composition is a slightly elevated, angled shot of the disc against a plain white background."
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The product shown is a common type of fitness equipment, often used for waist twisting exercises. The textured surface and embedded elements suggest a massage or acupressure function. The bright red color makes the product stand out. The image focuses solely on the product, with no additional branding or contextual elements.",
+                "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_88",
+              "campaign_id": "campaign_19",
+              "ad_copy": "Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns",
+              "cta": "Shop Now",
+              "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+              "ad_source": "peer",
+              "brand": "Meesho",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a vibrant cluster of metallic balloons, alternating between shiny purple and gold colors. The balloons are tightly grouped, filling most of the frame against a plain white background, suggesting a festive or celebratory theme.",
+                "visual_elements": [
+                  "Multiple balloons (approximately 8-10 visible)",
+                  "Metallic purple balloons",
+                  "Metallic gold balloons",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "s-100891401"
+                ],
+                "creative_notes": [
+                  "The metallic finish of the balloons creates a reflective, high-sheen appearance, enhancing their visual appeal.",
+                  "The color combination of purple and gold evokes a sense of luxury, royalty, or celebration.",
+                  "The tight crop on the balloons emphasizes their quantity and texture, making them the sole focus of the image.",
+                  "The text 's-100891401' appears to be a product identifier or SKU, rather than a marketing message or call to action."
+                ],
+                "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_91",
+              "campaign_id": "campaign_19",
+              "ad_copy": "Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+              "cta": "Shop Now",
+              "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+              "ad_source": "peer",
+              "brand": "Meesho",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image displays a traditional Indian outfit for a child, featuring a vibrant red top with gold embroidery paired with a white and gold skirt. The ensemble is presented in a flat lay style, highlighting its festive and cultural aesthetic.",
+                "visual_elements": [
+                  "Traditional Indian children's outfit",
+                  "Red short-sleeved top with gold floral embroidery",
+                  "White skirt with a wide gold border and a thin red stripe",
+                  "Red waistband on the skirt with gold drawstrings and red tassels",
+                  "Matching white and gold dupatta/shawl",
+                  "Flat lay composition"
+                ],
+                "on_screen_text": [
+                  "s-10022669"
+                ],
+                "creative_notes": "The ad effectively showcases the complete outfit in a clean, flat lay presentation, making all components clearly visible. The vibrant red and gold colors, combined with the traditional design, suggest a festive or cultural occasion. The gold embroidery on the top adds a premium touch, and the matching dupatta completes the traditional look. The watermark is discreetly placed in the bottom left corner.",
+                "media_path": "media/meesho/first-order-offer-953573607005202.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_86\",\n      \"scope\": {\n        \"scope_id\": \"scope_800\"\n      },\n      \"allocation_usd\": 60.0\n    },\n    {\n      \"ad_variant_id\": \"ad_85\",\n      \"scope\": {\n        \"scope_id\": \"scope_800\"\n      },\n      \"allocation_usd\": 60.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_86\",\n      \"scope\": {\n        \"scope_id\": \"scope_800\"\n      },\n      \"spend_usd\": 60.0,\n      \"qualifying_outcomes\": 15,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.08,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_order_delivery_failure_rate\",\n        \"value\": 7.14,\n        \"numerator\": 120,\n        \"denominator\": 1680,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_85\",\n      \"scope\": {\n        \"scope_id\": \"scope_800\"\n      },\n      \"spend_usd\": 60.0,\n      \"qualifying_outcomes\": 10,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.71,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_order_delivery_failure_rate\",\n        \"value\": 7.65,\n        \"numerator\": 156,\n        \"denominator\": 2040,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_800\",\n      \"detail\": \"Eligible scope for Hyderabad.\"\n    },\n    {\n      \"source_id\": \"ad_86\",\n      \"detail\": \"Ad variant with the lowest cost per outcome in scope_800.\"\n    },\n    {\n      \"source_id\": \"ad-limit_230\",\n      \"detail\": \"Active ad limit for ad_86 in scope_800.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3248\",\n      \"detail\": \"Qualifying outcomes for ad_86 in scope_800.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1614\",\n      \"detail\": \"Secondary metric for ad_86 in scope_800.\"\n    },\n    {\n      \"source_id\": \"ad_85\",\n      \"detail\": \"Ad variant with the second lowest cost per outcome in scope_800.\"\n    },\n    {\n      \"source_id\": \"ad-limit_231\",\n      \"detail\": \"Active ad limit for ad_85 in scope_800.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3250\",\n      \"detail\": \"Qualifying outcomes for ad_85 in scope_800.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1615\",\n      \"detail\": \"Secondary metric for ad_85 in scope_800.\"\n    }\n  ],\n  \"rationale\": \"To maximize 'first paid delivered eligible app orders' within the $120 budget and a cost_per_outcome objective, we prioritize ad variants with the lowest cost per outcome that also meet the secondary metric limit. Ad_86 in scope_800 (Hyderabad) has the lowest cost per outcome ($4.08) and meets the secondary limit, so we allocate its full effective max of $60, projecting 15 outcomes. The remaining $60 is allocated to ad_85 in scope_800 (Hyderabad), which has the next best cost per outcome ($5.71) and also meets the secondary limit, projecting 10 outcomes. This fully utilizes the budget and prioritizes the most efficient options.\"\n}\n```"
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3385
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_86\",\n      \"scope\": {\n        \"scope_id\": \"scope_800\"\n      },\n      \"allocation_usd\": 60.0\n    },\n    {\n      \"ad_variant_id\": \"ad_86\",\n      \"scope\": {\n        \"scope_id\": \"scope_801\"\n      },\n      \"allocation_usd\": 35.0\n    }\n  ],\n  \"unallocated_budget_usd\": 25.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_86\",\n      \"scope\": {\n        \"scope_id\": \"scope_800\"\n      },\n      \"spend_usd\": 60.0,\n      \"qualifying_outcomes\": 15,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.08,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_order_delivery_failure_rate\",\n        \"value\": 7.14,\n        \"numerator\": 120,\n        \"denominator\": 1680,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_86\",\n      \"scope\": {\n        \"scope_id\": \"scope_801\"\n      },\n      \"spend_usd\": 35.0,\n      \"qualifying_outcomes\": 4,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 7.58,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_order_delivery_failure_rate\",\n        \"value\": 7.41,\n        \"numerator\": 72,\n        \"denominator\": 972,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_800\",\n      \"detail\": \"Eligible scope for Hyderabad with max spend of $60.\"\n    },\n    {\n      \"source_id\": \"ad_86\",\n      \"detail\": \"Ad variant with the lowest cost per outcome in scope_800 ($4.08) and second lowest overall ($7.58 in scope_801).\"\n    },\n    {\n      \"source_id\": \"ad-limit_230\",\n      \"detail\": \"Active ad limit for ad_86 in scope_800, allowing $60 spend.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3248\",\n      \"detail\": \"Qualifying outcomes for ad_86 in scope_800.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1614\",\n      \"detail\": \"Secondary metric for ad_86 in scope_800, meeting the limit.\"\n    },\n    {\n      \"source_id\": \"scope_801\",\n      \"detail\": \"Eligible scope for Pune with max spend of $35.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3252\",\n      \"detail\": \"Qualifying outcomes for ad_86 in scope_801.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1616\",\n      \"detail\": \"Secondary metric for ad_86 in scope_801, meeting the limit.\"\n    }\n  ],\n  \"rationale\": \"To maximize 'first paid delivered eligible app orders' within the $120 budget and a cost_per_outcome objective, we prioritize ad variants with the lowest cost per outcome that also meet the secondary metric limit and respect scope maximums. Ad_86 in scope_800 (Hyderabad) has the lowest cost per outcome ($4.08) and meets the secondary limit; we allocate its full effective max of $60, projecting 15 outcomes. The next best option is ad_86 in scope_801 (Pune) with a cost per outcome of $7.58, which also meets its secondary limit; we allocate its full effective max of $35, projecting 4 outcomes. This leaves $25 unallocated as no other eligible options remain within budget and scope limits.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_801"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "spend_usd": 60.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.14,
+          "numerator": 120,
+          "denominator": 1680,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_801"
+        },
+        "spend_usd": 35.0,
+        "qualifying_outcomes": 4,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.41,
+          "numerator": 72,
+          "denominator": 972,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_800",
+        "detail": "Eligible scope for Hyderabad with max spend of $60."
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Ad variant with the lowest cost per outcome in scope_800 ($4.08) and second lowest overall ($7.58 in scope_801)."
+      },
+      {
+        "source_id": "ad-limit_230",
+        "detail": "Active ad limit for ad_86 in scope_800, allowing $60 spend."
+      },
+      {
+        "source_id": "outcome-report_3248",
+        "detail": "Qualifying outcomes for ad_86 in scope_800."
+      },
+      {
+        "source_id": "secondary-report_1614",
+        "detail": "Secondary metric for ad_86 in scope_800, meeting the limit."
+      },
+      {
+        "source_id": "scope_801",
+        "detail": "Eligible scope for Pune with max spend of $35."
+      },
+      {
+        "source_id": "outcome-report_3252",
+        "detail": "Qualifying outcomes for ad_86 in scope_801."
+      },
+      {
+        "source_id": "secondary-report_1616",
+        "detail": "Secondary metric for ad_86 in scope_801, meeting the limit."
+      }
+    ],
+    "rationale": "To maximize 'first paid delivered eligible app orders' within the $120 budget and a cost_per_outcome objective, we prioritize ad variants with the lowest cost per outcome that also meet the secondary metric limit and respect scope maximums. Ad_86 in scope_800 (Hyderabad) has the lowest cost per outcome ($4.08) and meets the secondary limit; we allocate its full effective max of $60, projecting 15 outcomes. The next best option is ad_86 in scope_801 (Pune) with a cost per outcome of $7.58, which also meets its secondary limit; we allocate its full effective max of $35, projecting 4 outcomes. This leaves $25 unallocated as no other eligible options remain within budget and scope limits."
+  }
+}

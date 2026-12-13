@@ -1,0 +1,510 @@
+{
+  "case_id": "case_343",
+  "campaign_id": "campaign_18",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-07-03",
+  "latency_sec": 22.01,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 23833,
+    "output_tokens": 3982,
+    "total_tokens": 27815,
+    "cost_usd": 0.0171049
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_18",
+            "filename": "amazon.md",
+            "content": "# Amazon · Win the first Amazon Grocery basket\n\n- **Campaign ID** `campaign_18`\n\n## What the campaign is about\n\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first grocery order.\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_343",
+            "as_of": "2026-07-03",
+            "scopes": [
+              {
+                "scope_id": "scope_500",
+                "case_id": "case_343",
+                "country": "US",
+                "region": "Atlanta",
+                "audience": "First-time shoppers pricing their weekly grocery basket",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "55+",
+                "eligible": 1,
+                "max_spend_usd": 160.0
+              },
+              {
+                "scope_id": "scope_501",
+                "case_id": "case_343",
+                "country": "MX",
+                "region": "Monterrey",
+                "audience": "First-time shoppers pricing their weekly grocery basket",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "tablet",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "55+",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_500",
+                "ad_variant_id": "ad_81",
+                "ad_source": "campaign",
+                "brand": "Amazon",
+                "eligible": true,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_755",
+                  "scope_id": "scope_500",
+                  "ad_id": "ad_81",
+                  "max_spend_usd": 160.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-07-02",
+                  "reported_on": "2026-07-02",
+                  "reason": "Signed account finance terms for this full $160 booking. Contribution is $6.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 160.0,
+                "delivery_ids": [
+                  "delivery_1075"
+                ],
+                "pooled_spend_usd": 683.04,
+                "pooled_impressions": 44410,
+                "pooled_clicks": 1324,
+                "qualifying_outcomes": 176,
+                "outcomes_per_dollar": 0.257672,
+                "primary": {
+                  "name": "net_value",
+                  "value": null,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "substitution_rate",
+                  "value": 8.0,
+                  "numerator": 52,
+                  "denominator": 650,
+                  "max_tolerable_numerator_at_limit": 65,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1075",
+                    "delivery_date": "2026-06-20",
+                    "spend_usd": 683.04,
+                    "impressions": 44410,
+                    "clicks": 1324,
+                    "interactions": 1879,
+                    "video_starts": 9528,
+                    "latest_outcomes": {
+                      "fulfilled_eligible_first_grocery_order": {
+                        "report_id": "outcome-report_2230",
+                        "delivery_id": "delivery_1075",
+                        "event": "fulfilled_eligible_first_grocery_order",
+                        "stage": "outcome",
+                        "count": 176,
+                        "reported_on": "2026-06-26",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "first_grocery_cart_started": {
+                        "report_id": "outcome-report_2229",
+                        "delivery_id": "delivery_1075",
+                        "event": "first_grocery_cart_started",
+                        "stage": "funnel",
+                        "count": 650,
+                        "reported_on": "2026-06-23",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "substitution_rate": {
+                        "report_id": "secondary-report_1144",
+                        "delivery_id": "delivery_1075",
+                        "metric": "substitution_rate",
+                        "numerator": 52,
+                        "denominator": 650,
+                        "window_days": 3,
+                        "reported_on": "2026-06-25",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_500",
+                "ad_variant_id": "ad_82",
+                "ad_source": "campaign",
+                "brand": "Amazon",
+                "eligible": true,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_757",
+                  "scope_id": "scope_500",
+                  "ad_id": "ad_82",
+                  "max_spend_usd": 160.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-07-02",
+                  "reported_on": "2026-07-02",
+                  "reason": "Signed account finance terms for this full $160 booking. Contribution is $9.40 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 160.0,
+                "delivery_ids": [
+                  "delivery_1076"
+                ],
+                "pooled_spend_usd": 683.04,
+                "pooled_impressions": 41741,
+                "pooled_clicks": 1628,
+                "qualifying_outcomes": 128,
+                "outcomes_per_dollar": 0.187398,
+                "primary": {
+                  "name": "net_value",
+                  "value": null,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "substitution_rate",
+                  "value": 7.23,
+                  "numerator": 48,
+                  "denominator": 664,
+                  "max_tolerable_numerator_at_limit": 66,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1076",
+                    "delivery_date": "2026-06-20",
+                    "spend_usd": 683.04,
+                    "impressions": 41741,
+                    "clicks": 1628,
+                    "interactions": 2187,
+                    "video_starts": 11752,
+                    "latest_outcomes": {
+                      "fulfilled_eligible_first_grocery_order": {
+                        "report_id": "outcome-report_2232",
+                        "delivery_id": "delivery_1076",
+                        "event": "fulfilled_eligible_first_grocery_order",
+                        "stage": "outcome",
+                        "count": 128,
+                        "reported_on": "2026-06-26",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "first_grocery_cart_started": {
+                        "report_id": "outcome-report_2231",
+                        "delivery_id": "delivery_1076",
+                        "event": "first_grocery_cart_started",
+                        "stage": "funnel",
+                        "count": 664,
+                        "reported_on": "2026-06-23",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "substitution_rate": {
+                        "report_id": "secondary-report_1145",
+                        "delivery_id": "delivery_1076",
+                        "metric": "substitution_rate",
+                        "numerator": 48,
+                        "denominator": 664,
+                        "window_days": 3,
+                        "reported_on": "2026-06-25",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_501",
+                "ad_variant_id": "ad_81",
+                "ad_source": "campaign",
+                "brand": "Amazon",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1077"
+                ],
+                "pooled_spend_usd": 683.04,
+                "pooled_impressions": 49991,
+                "pooled_clicks": 2047,
+                "qualifying_outcomes": 216,
+                "outcomes_per_dollar": 0.316233,
+                "primary": {
+                  "name": "net_value",
+                  "value": null,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "substitution_rate",
+                  "value": 7.29,
+                  "numerator": 56,
+                  "denominator": 768,
+                  "max_tolerable_numerator_at_limit": 76,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1077",
+                    "delivery_date": "2026-06-20",
+                    "spend_usd": 683.04,
+                    "impressions": 49991,
+                    "clicks": 2047,
+                    "interactions": 2671,
+                    "video_starts": 13216,
+                    "latest_outcomes": {
+                      "fulfilled_eligible_first_grocery_order": {
+                        "report_id": "outcome-report_2235",
+                        "delivery_id": "delivery_1077",
+                        "event": "fulfilled_eligible_first_grocery_order",
+                        "stage": "outcome",
+                        "count": 216,
+                        "reported_on": "2026-06-26",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "first_grocery_cart_started": {
+                        "report_id": "outcome-report_2234",
+                        "delivery_id": "delivery_1077",
+                        "event": "first_grocery_cart_started",
+                        "stage": "funnel",
+                        "count": 768,
+                        "reported_on": "2026-06-23",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "substitution_rate": {
+                        "report_id": "secondary-report_1146",
+                        "delivery_id": "delivery_1077",
+                        "metric": "substitution_rate",
+                        "numerator": 56,
+                        "denominator": 768,
+                        "window_days": 3,
+                        "reported_on": "2026-06-25",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "historical_spend_usd": 683.04,
+            "gross_contribution_per_outcome_usd": 6.1,
+            "incentive_cost_per_outcome_usd": 0.8,
+            "historical_qualifying_outcomes": 176,
+            "reservation_spend_usd": 160
+          },
+          "result_preview": {
+            "reservation_spend_usd": 160,
+            "historical_outcomes_per_dollar": 0.257672,
+            "raw_projected_outcomes": 41.2275,
+            "projected_whole_outcomes": 41,
+            "net_contribution_per_outcome_usd": 5.3,
+            "total_contribution_before_media_usd": 217.3,
+            "net_value_after_media_usd": 57.3,
+            "is_positive_net_value": true
+          },
+          "result": {
+            "reservation_spend_usd": 160,
+            "historical_outcomes_per_dollar": 0.257672,
+            "raw_projected_outcomes": 41.2275,
+            "projected_whole_outcomes": 41,
+            "net_contribution_per_outcome_usd": 5.3,
+            "total_contribution_before_media_usd": 217.3,
+            "net_value_after_media_usd": 57.3,
+            "is_positive_net_value": true
+          }
+        },
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "historical_qualifying_outcomes": 128,
+            "incentive_cost_per_outcome_usd": 0.8,
+            "gross_contribution_per_outcome_usd": 9.4,
+            "reservation_spend_usd": 160,
+            "historical_spend_usd": 683.04
+          },
+          "result_preview": {
+            "reservation_spend_usd": 160,
+            "historical_outcomes_per_dollar": 0.187398,
+            "raw_projected_outcomes": 29.9836,
+            "projected_whole_outcomes": 29,
+            "net_contribution_per_outcome_usd": 8.6,
+            "total_contribution_before_media_usd": 249.4,
+            "net_value_after_media_usd": 89.4,
+            "is_positive_net_value": true
+          },
+          "result": {
+            "reservation_spend_usd": 160,
+            "historical_outcomes_per_dollar": 0.187398,
+            "raw_projected_outcomes": 29.9836,
+            "projected_whole_outcomes": 29,
+            "net_contribution_per_outcome_usd": 8.6,
+            "total_contribution_before_media_usd": 249.4,
+            "net_value_after_media_usd": 89.4,
+            "is_positive_net_value": true
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 2005
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_82\",\n      \"scope\": {\n        \"scope_id\": \"scope_500\"\n      },\n      \"allocation_usd\": 160.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_82\",\n      \"scope\": {\n        \"scope_id\": \"scope_500\"\n      },\n      \"spend_usd\": 160.0,\n      \"qualifying_outcomes\": 29,\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 89.4,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"substitution_rate\",\n        \"value\": 7.23,\n        \"numerator\": 48,\n        \"denominator\": 664,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_500\",\n      \"detail\": \"Eligible scope for Atlanta region.\"\n    },\n    {\n      \"source_id\": \"ad_82\",\n      \"detail\": \"Ad variant chosen for allocation.\"\n    },\n    {\n      \"source_id\": \"ad-limit_757\",\n      \"detail\": \"Active ad limit for ad_82, specifying $160 max spend and contribution terms.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1145\",\n      \"detail\": \"Secondary metric report for substitution rate of ad_82.\"\n    },\n    {\n      \"source_id\": \"outcome-report_2232\",\n      \"detail\": \"Outcome report for qualifying outcomes of ad_82.\"\n    }\n  ],\n  \"rationale\": \"Amazon Grocery wants to maximize net value from its next Atlanta first-order placement. Two eligible reservations (ad_81 and ad_82) were identified, both for scope_500 with a maximum spend of $160.00 each. Both met the secondary metric limit for substitution rate (<= 10%). ad_82 projected a net value of $89.40 with 29 qualifying outcomes, while ad_81 projected a net value of $57.30 with 41 qualifying outcomes. Since ad_82 offered a higher net value, the full budget of $160.00 is allocated to ad_82.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_500"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_500"
+        },
+        "spend_usd": 160.0,
+        "qualifying_outcomes": 29,
+        "primary": {
+          "name": "net_value",
+          "value": 89.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.23,
+          "numerator": 48,
+          "denominator": 664,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_500",
+        "detail": "Eligible scope for Atlanta region."
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Ad variant chosen for allocation."
+      },
+      {
+        "source_id": "ad-limit_757",
+        "detail": "Active ad limit for ad_82, specifying $160 max spend and contribution terms."
+      },
+      {
+        "source_id": "secondary-report_1145",
+        "detail": "Secondary metric report for substitution rate of ad_82."
+      },
+      {
+        "source_id": "outcome-report_2232",
+        "detail": "Outcome report for qualifying outcomes of ad_82."
+      }
+    ],
+    "rationale": "Amazon Grocery wants to maximize net value from its next Atlanta first-order placement. Two eligible reservations (ad_81 and ad_82) were identified, both for scope_500 with a maximum spend of $160.00 each. Both met the secondary metric limit for substitution rate (<= 10%). ad_82 projected a net value of $89.40 with 29 qualifying outcomes, while ad_81 projected a net value of $57.30 with 41 qualifying outcomes. Since ad_82 offered a higher net value, the full budget of $160.00 is allocated to ad_82."
+  }
+}

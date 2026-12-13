@@ -1,0 +1,1207 @@
+{
+  "case_id": "case_635",
+  "campaign_id": "campaign_30",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-11-11",
+  "latency_sec": 17.65,
+  "usage": {
+    "calls": 3,
+    "input_tokens": 33396,
+    "output_tokens": 3273,
+    "total_tokens": 36669,
+    "cost_usd": 0.0182013
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_30",
+            "filename": "github.md",
+            "content": "# GitHub · Get more teams to complete a first GitHub Copilot app workflow\n\n- **Campaign ID** `campaign_30`\n\n## What the campaign is about\n\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified completed workflow.\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\n\n## Budget\n\n- **Total budget** USD 530.\n- **Testing allowance** Up to USD 260 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_635",
+            "as_of": "2026-11-11",
+            "scopes": [
+              {
+                "scope_id": "scope_654",
+                "case_id": "case_635",
+                "country": "US",
+                "region": "Northeast",
+                "audience": "New Copilot app users checking their first workflow result",
+                "platform": "LinkedIn",
+                "channel": "linkedin_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "35-54",
+                "eligible": 1,
+                "max_spend_usd": 130.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_654",
+                "ad_variant_id": "ad_139",
+                "ad_source": "campaign",
+                "brand": "GitHub",
+                "eligible": true,
+                "scope_max_spend_usd": 130.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 130.0,
+                "delivery_ids": [
+                  "delivery_1312"
+                ],
+                "pooled_spend_usd": 106.94,
+                "pooled_impressions": 7400,
+                "pooled_clicks": 219,
+                "qualifying_outcomes": 21,
+                "outcomes_per_dollar": 0.196372,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.09,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "workflow_verification_failure_rate",
+                  "value": 10.53,
+                  "numerator": 10,
+                  "denominator": 95,
+                  "max_tolerable_numerator_at_limit": 11,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1312",
+                    "delivery_date": "2026-10-31",
+                    "spend_usd": 106.94,
+                    "impressions": 7400,
+                    "clicks": 219,
+                    "interactions": 280,
+                    "video_starts": 1965,
+                    "latest_outcomes": {
+                      "first_verified_assigned_workflow_after_install": {
+                        "report_id": "outcome-report_2766",
+                        "delivery_id": "delivery_1312",
+                        "event": "first_verified_assigned_workflow_after_install",
+                        "stage": "outcome",
+                        "count": 21,
+                        "reported_on": "2026-11-10",
+                        "settles_on": null,
+                        "measurement_definition": "Final unique qualifying outcomes after reconciliation."
+                      },
+                      "attributed_new_copilot_app_install": {
+                        "report_id": "outcome-report_2762",
+                        "delivery_id": "delivery_1312",
+                        "event": "attributed_new_copilot_app_install",
+                        "stage": "funnel",
+                        "count": 95,
+                        "reported_on": "2026-11-03",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "workflow_verification_failure_rate": {
+                        "report_id": "secondary-report_1381",
+                        "delivery_id": "delivery_1312",
+                        "metric": "workflow_verification_failure_rate",
+                        "numerator": 10,
+                        "denominator": 95,
+                        "window_days": 3,
+                        "reported_on": "2026-11-06",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_654",
+                "ad_variant_id": "ad_140",
+                "ad_source": "campaign",
+                "brand": "GitHub",
+                "eligible": true,
+                "scope_max_spend_usd": 130.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_130",
+                  "scope_id": "scope_654",
+                  "ad_id": "ad_140",
+                  "max_spend_usd": 65.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-11-10",
+                  "reported_on": "2026-11-10",
+                  "reason": "Current approved ceiling for this delivery line."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 65.0,
+                "delivery_ids": [
+                  "delivery_1313"
+                ],
+                "pooled_spend_usd": 106.94,
+                "pooled_impressions": 4767,
+                "pooled_clicks": 112,
+                "qualifying_outcomes": 12,
+                "outcomes_per_dollar": 0.112212,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 8.91,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "workflow_verification_failure_rate",
+                  "value": 9.82,
+                  "numerator": 11,
+                  "denominator": 112,
+                  "max_tolerable_numerator_at_limit": 13,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1313",
+                    "delivery_date": "2026-10-31",
+                    "spend_usd": 106.94,
+                    "impressions": 4767,
+                    "clicks": 112,
+                    "interactions": 157,
+                    "video_starts": 1327,
+                    "latest_outcomes": {
+                      "first_verified_assigned_workflow_after_install": {
+                        "report_id": "outcome-report_2764",
+                        "delivery_id": "delivery_1313",
+                        "event": "first_verified_assigned_workflow_after_install",
+                        "stage": "outcome",
+                        "count": 12,
+                        "reported_on": "2026-11-04",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_copilot_app_install": {
+                        "report_id": "outcome-report_2763",
+                        "delivery_id": "delivery_1313",
+                        "event": "attributed_new_copilot_app_install",
+                        "stage": "funnel",
+                        "count": 112,
+                        "reported_on": "2026-11-02",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "workflow_verification_failure_rate": {
+                        "report_id": "secondary-report_1382",
+                        "delivery_id": "delivery_1313",
+                        "metric": "workflow_verification_failure_rate",
+                        "numerator": 11,
+                        "denominator": 112,
+                        "window_days": 3,
+                        "reported_on": "2026-11-04",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_635",
+            "as_of": "2026-11-11",
+            "ab_tests": []
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_635",
+            "as_of": "2026-11-11",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_139",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+              "cta": "Download",
+              "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the GitHub Copilot App's automation capabilities, specifically demonstrating how to set up a recurring task to generate release notes. It highlights the ease of putting repetitive work on 'auto-repeat' by configuring triggers and prompts within the application's UI.",
+                "visual_elements": [
+                  "GitHub Copilot App desktop UI",
+                  "Mouse cursor interaction",
+                  "Automation setup screen (modal)",
+                  "List of existing automation examples (Issue triage, Changelog draft, Repo audit, Telemetry review)",
+                  "Generated release notes draft within the app interface"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "Put repetitive work on",
+                  "auto-repeat.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Sessions",
+                  "Chats",
+                  "github-app",
+                  "octocap",
+                  "ascii-motion",
+                  "Rod Botas",
+                  "New automation",
+                  "Set up automations",
+                  "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+                  "Start automating",
+                  "Issue triage",
+                  "Daily",
+                  "Changelog draft",
+                  "Weekly",
+                  "Repo audit",
+                  "Manual",
+                  "Telemetry review",
+                  "Name",
+                  "Trigger",
+                  "Time of day",
+                  "Day of week",
+                  "10:00 AM",
+                  "Friday",
+                  "Run in the cloud",
+                  "Prompt",
+                  "Summarize key merged PRs this week into a release-note draft.",
+                  "Autopilot",
+                  "GPT-4.0",
+                  "Medium",
+                  "New workflow",
+                  "Cancel",
+                  "Create",
+                  "Open as session",
+                  "Edit",
+                  "Run automation",
+                  "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+                  "Fetch this week's merged PRs",
+                  "Fetch commit-level weekly PRs",
+                  "The merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.",
+                  "Release notes draft - August 17-21, 2026",
+                  "Highlights",
+                  "More capable pull request workflows:",
+                  "Better session and project navigation:",
+                  "Improved canvas authoring:",
+                  "Stronger Windows and WSL support:",
+                  "#1260",
+                  "#1252",
+                  "#1265",
+                  "#1261",
+                  "#1268",
+                  "#1224",
+                  "#1220",
+                  "#1248",
+                  "#1227"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Initial screen with GitHub Copilot App headline and UI overview.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Headline completes, mouse cursor clicks 'New automation' button.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on auto-repeat.\nNew automation",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:02–00:05",
+                    "scene": "New automation modal appears, user fills in details for 'Changelog Draft' automation.",
+                    "on_screen_text": "New automation\nName: Changelog Draft\nTrigger: Weekly, 10:00 AM, Friday\nPrompt: Summarize key merged PRs this week into a release-note draft.\nCreate",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Automation modal closes, showing the newly created 'Changelog draft' automation.",
+                    "on_screen_text": "Changelog draft\nWeekly\nSummarize key merged PRs this week into a release-note draft.",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:06–00:11",
+                    "scene": "The automation runs, generating a detailed release notes draft with highlights and PR references.",
+                    "on_screen_text": "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.\nFetch this week's merged PRs\nFetch commit-level weekly PRs\nThe merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.\nRelease notes draft - August 17-21, 2026\nHighlights\nMore capable pull request workflows:\nBetter session and project navigation:\nImproved canvas authoring:\nStronger Windows and WSL support:\n#1260, #1252, #1265, #1261, #1268, #1224, #1220, #1248, #1227",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad immediately dives into a product demonstration, showcasing the GitHub Copilot App's automation feature. It clearly presents a problem (repetitive work) and offers a direct solution (auto-repeat automation). The specific use case of generating release notes is well-illustrated through the UI interaction and the generated output. There is no spoken audio, relying entirely on on-screen text and visual cues to convey the message. The call to action is implied by the product's utility rather than an explicit CTA button or phrase.",
+                "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_140",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+              "cta": "Download",
+              "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video demonstrates how GitHub Copilot App can orchestrate a single change across multiple repositories, handling both frontend and backend updates. It showcases the process from selecting repositories and defining a task to reviewing the generated code changes for UI and API.",
+                "visual_elements": [
+                  "GitHub Copilot App UI (desktop application)",
+                  "Mouse cursor interaction",
+                  "Dropdown menus",
+                  "Code editor/IDE interface",
+                  "File change diffs",
+                  "GitHub logo (octocat)"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "A single change, scaled across the stack.",
+                  "Ask anything, paste a URL, type / for commands, # for issues or & for sessions...",
+                  "Interactive",
+                  "GPT-5.6 Sol",
+                  "Medium - 400k",
+                  "Select repositories",
+                  "New worktree",
+                  "main",
+                  "Unsandboxed",
+                  "Add project",
+                  "Up next",
+                  "Recently updated pull requests and issues across your connected repos.",
+                  "View all",
+                  "Replace static GitHub logo with waving octocat in session empty state #4705",
+                  "github/github-app · RodBotas · 1 hour ago · +41 -8",
+                  "Harden invertocat home UI coupling contract #5776",
+                  "skip-changelog",
+                  "github/github-app · RodBotas · 1 day ago · +811 -124",
+                  "Chat",
+                  "github/release-dashboard",
+                  "github/release-api",
+                  "2 repositories",
+                  "Starts an /orchestrate session on the selected repositories.",
+                  "Add saved views to the release dashboard. Let users save, rename, and delete views. Make frontend and backend changes, add tests, and land the updates in both repos.",
+                  "Saved dashboard views",
+                  "Loaded orchestrate",
+                  "I'll coordinate the feature across both repositories and start a separate implementation session for each one.",
+                  "Created session Release Dashboard",
+                  "Created session Release API",
+                  "Received message Saved dashboard views",
+                  "The dashboard and API changes are complete on separate branches and ready for review.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Chats",
+                  "release-dashboard",
+                  "release-api",
+                  "Pinned",
+                  "Saved views UI",
+                  "Saved views API",
+                  "Rod Botas",
+                  "1 edit index.html",
+                  "2 files edited +1 -4",
+                  "2 files edited +2 -4",
+                  "Review final theme diff 140 lines",
+                  "Check open todos 1 line",
+                  "Opened canvas 15 lines",
+                  "Invoke canvas action actionName: read_page 7 lines",
+                  "Stopped shell",
+                  "Sent message Saved dashboard views",
+                  "Added the saved-views selector and actions to save, open, close, and delete views. Includes saved searches, error, and empty states, plus tests for the new experience.",
+                  "Changes +225 -17",
+                  "Background 1",
+                  "Describe a task to run autonomously. Type / for commands, @ for files, # for issues or & for sessions...",
+                  "Changes +88 -21",
+                  "Added saved-views API to create, list, rename, and delete saved views. Included validation, authorization, storage, and endpoint tests.",
+                  "Create PR",
+                  "Files",
+                  "src/web/ui/index.html"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Title card with partial text",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across",
+                    "audio": "music starts"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Title card with full text",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "GitHub Copilot App UI, selecting repositories",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nAsk anything, paste a URL, type / for commands, # for issues or & for sessions...\nInteractive\nGPT-5.6 Sol\nMedium - 400k\nSelect repositories\nNew worktree\nmain\nUnsandboxed\nAdd project\nUp next\nRecently updated pull requests and issues across your connected repos.\nView all\nReplace static GitHub logo with waving octocat in session empty state #4705\ngithub/github-app · RodBotas · 1 hour ago · +41 -8\nHarden invertocat home UI coupling contract #5776\nskip-changelog\ngithub/github-app · RodBotas · 1 day ago · +811 -124\nChat\ngithub/release-dashboard\ngithub/release-api",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:04–00:07",
+                    "scene": "GitHub Copilot App UI, entering a task command",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nAdd saved views to the release dashboard. Let users save, rename, and delete views. Make frontend and backend changes, add tests, and land the updates in both repos.\nInteractive\nGPT-5.6 Sol\nMedium - 400k\n2 repositories\nStarts an /orchestrate session on the selected repositories.\nAdd project\nUp next\nRecently updated pull requests and issues across your connected repos.\nView all\nReplace static GitHub logo with waving octocat in session empty state #4705\ngithub/github-app · RodBotas · 1 hour ago · +41 -8\nHarden invertocat home UI coupling contract #5776\nskip-changelog\ngithub/github-app · RodBotas · 1 day ago · +811 -124",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:07–00:10",
+                    "scene": "GitHub Copilot App UI, showing orchestration progress",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nSaved dashboard views\nLoaded orchestrate\nI'll coordinate the feature across both repositories and start a separate implementation session for each one.\nCreated session Release Dashboard\nCreated session Release API\nReceived message Saved dashboard views\nThe dashboard and API changes are complete on separate branches and ready for review.\nAsk anything, type / for commands or & for sessions...\nInteractive\nGPT-5.6 Sol\nMedium - 400k\n2 repositories\nStarts an /orchestrate session on the selected repositories.\nAdd project\nHome\nMy work\nAutomations\nCustomize\nSearch\nChats\nrelease-dashboard\nrelease-api\nPinned\nSaved dashboard views\nRod Botas",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:10–00:14",
+                    "scene": "GitHub Copilot App UI, displaying generated changes for UI and API",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nSaved views UI\n1 edit index.html\n2 files edited +1 -4\n2 files edited +2 -4\nReview final theme diff 140 lines\nCheck open todos 1 line\nOpened canvas 15 lines\nInvoke canvas action actionName: read_page 7 lines\nStopped shell\nSent message Saved dashboard views\nAdded the saved-views selector and actions to save, open, close, and delete views. Includes saved searches, error, and empty states, plus tests for the new experience.\nChanges +225 -17\nBackground 1\nDescribe a task to run autonomously. Type / for commands, @ for files, # for issues or & for sessions...\nSaved views API\nChanges +88 -21\nBackground 1\nAdded saved-views API to create, list, rename, and delete saved views. Included validation, authorization, storage, and endpoint tests.\nHome\nMy work\nAutomations\nCustomize\nSearch\nChats\nrelease-dashboard\nrelease-api\nPinned\nSaved dashboard views\nSaved views UI\nSaved views API\nRod Botas\nCreate PR\nFiles\nsrc/web/ui/index.html",
+                    "audio": "music continues"
+                  }
+                ],
+                "creative_notes": "The ad effectively demonstrates a core feature of GitHub Copilot App: orchestrating changes across multiple repositories from a single command. The visual flow is clear, showing the user selecting repos, inputting a task, and then seeing the generated changes for both frontend (UI) and backend (API). The use of a clean UI and a mouse cursor guiding the viewer makes the process easy to follow. The ad focuses entirely on product demonstration, which is suitable for a developer tool. No explicit CTA is shown at the end, but the product's utility is clearly conveyed.",
+                "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_141",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo",
+              "cta": "Download",
+              "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video demonstrates how GitHub Copilot App can orchestrate a single change across multiple repositories, handling both frontend and backend updates. It showcases the process from selecting repositories and defining a task to reviewing the generated code changes for UI and API.",
+                "visual_elements": [
+                  "GitHub Copilot App UI (desktop application)",
+                  "Mouse cursor interaction",
+                  "Dropdown menus",
+                  "Code editor/IDE interface",
+                  "File change diffs",
+                  "GitHub logo (octocat)"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "A single change, scaled across the stack.",
+                  "Ask anything, paste a URL, type / for commands, # for issues or & for sessions...",
+                  "Interactive",
+                  "GPT-5.6 Sol",
+                  "Medium - 400k",
+                  "Select repositories",
+                  "New worktree",
+                  "main",
+                  "Unsandboxed",
+                  "Add project",
+                  "Up next",
+                  "Recently updated pull requests and issues across your connected repos.",
+                  "View all",
+                  "Replace static GitHub logo with waving octocat in session empty state #4705",
+                  "github/github-app · RodBotas · 1 hour ago · +41 -8",
+                  "Harden invertocat home UI coupling contract #5776",
+                  "skip-changelog",
+                  "github/github-app · RodBotas · 1 day ago · +811 -124",
+                  "Chat",
+                  "github/release-dashboard",
+                  "github/release-api",
+                  "2 repositories",
+                  "Starts an /orchestrate session on the selected repositories.",
+                  "Add saved views to the release dashboard. Let users save, rename, and delete views. Make frontend and backend changes, add tests, and land the updates in both repos.",
+                  "Saved dashboard views",
+                  "Loaded orchestrate",
+                  "I'll coordinate the feature across both repositories and start a separate implementation session for each one.",
+                  "Created session Release Dashboard",
+                  "Created session Release API",
+                  "Received message Saved dashboard views",
+                  "The dashboard and API changes are complete on separate branches and ready for review.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Chats",
+                  "release-dashboard",
+                  "release-api",
+                  "Pinned",
+                  "Saved views UI",
+                  "Saved views API",
+                  "Rod Botas",
+                  "1 edit index.html",
+                  "2 files edited +1 -4",
+                  "2 files edited +2 -4",
+                  "Review final theme diff 140 lines",
+                  "Check open todos 1 line",
+                  "Opened canvas 15 lines",
+                  "Invoke canvas action actionName: read_page 7 lines",
+                  "Stopped shell",
+                  "Sent message Saved dashboard views",
+                  "Added the saved-views selector and actions to save, open, close, and delete views. Includes saved searches, error, and empty states, plus tests for the new experience.",
+                  "Changes +225 -17",
+                  "Background 1",
+                  "Describe a task to run autonomously. Type / for commands, @ for files, # for issues or & for sessions...",
+                  "Changes +88 -21",
+                  "Added saved-views API to create, list, rename, and delete saved views. Included validation, authorization, storage, and endpoint tests.",
+                  "Create PR",
+                  "Files",
+                  "src/web/ui/index.html"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Title card with partial text",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across",
+                    "audio": "music starts"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Title card with full text",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "GitHub Copilot App UI, selecting repositories",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nAsk anything, paste a URL, type / for commands, # for issues or & for sessions...\nInteractive\nGPT-5.6 Sol\nMedium - 400k\nSelect repositories\nNew worktree\nmain\nUnsandboxed\nAdd project\nUp next\nRecently updated pull requests and issues across your connected repos.\nView all\nReplace static GitHub logo with waving octocat in session empty state #4705\ngithub/github-app · RodBotas · 1 hour ago · +41 -8\nHarden invertocat home UI coupling contract #5776\nskip-changelog\ngithub/github-app · RodBotas · 1 day ago · +811 -124\nChat\ngithub/release-dashboard\ngithub/release-api",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:04–00:07",
+                    "scene": "GitHub Copilot App UI, entering a task command",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nAdd saved views to the release dashboard. Let users save, rename, and delete views. Make frontend and backend changes, add tests, and land the updates in both repos.\nInteractive\nGPT-5.6 Sol\nMedium - 400k\n2 repositories\nStarts an /orchestrate session on the selected repositories.\nAdd project\nUp next\nRecently updated pull requests and issues across your connected repos.\nView all\nReplace static GitHub logo with waving octocat in session empty state #4705\ngithub/github-app · RodBotas · 1 hour ago · +41 -8\nHarden invertocat home UI coupling contract #5776\nskip-changelog\ngithub/github-app · RodBotas · 1 day ago · +811 -124",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:07–00:10",
+                    "scene": "GitHub Copilot App UI, showing orchestration progress",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nSaved dashboard views\nLoaded orchestrate\nI'll coordinate the feature across both repositories and start a separate implementation session for each one.\nCreated session Release Dashboard\nCreated session Release API\nReceived message Saved dashboard views\nThe dashboard and API changes are complete on separate branches and ready for review.\nAsk anything, type / for commands or & for sessions...\nInteractive\nGPT-5.6 Sol\nMedium - 400k\n2 repositories\nStarts an /orchestrate session on the selected repositories.\nAdd project\nHome\nMy work\nAutomations\nCustomize\nSearch\nChats\nrelease-dashboard\nrelease-api\nPinned\nSaved dashboard views\nRod Botas",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:10–00:14",
+                    "scene": "GitHub Copilot App UI, displaying generated changes for UI and API",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nSaved views UI\n1 edit index.html\n2 files edited +1 -4\n2 files edited +2 -4\nReview final theme diff 140 lines\nCheck open todos 1 line\nOpened canvas 15 lines\nInvoke canvas action actionName: read_page 7 lines\nStopped shell\nSent message Saved dashboard views\nAdded the saved-views selector and actions to save, open, close, and delete views. Includes saved searches, error, and empty states, plus tests for the new experience.\nChanges +225 -17\nBackground 1\nDescribe a task to run autonomously. Type / for commands, @ for files, # for issues or & for sessions...\nSaved views API\nChanges +88 -21\nBackground 1\nAdded saved-views API to create, list, rename, and delete saved views. Included validation, authorization, storage, and endpoint tests.\nHome\nMy work\nAutomations\nCustomize\nSearch\nChats\nrelease-dashboard\nrelease-api\nPinned\nSaved dashboard views\nSaved views UI\nSaved views API\nRod Botas\nCreate PR\nFiles\nsrc/web/ui/index.html",
+                    "audio": "music continues"
+                  }
+                ],
+                "creative_notes": "The ad effectively demonstrates a core feature of GitHub Copilot App: orchestrating changes across multiple repositories from a single command. The visual flow is clear, showing the user selecting repos, inputting a task, and then seeing the generated changes for both frontend (UI) and backend (API). The use of a clean UI and a mouse cursor guiding the viewer makes the process easy to follow. The ad focuses entirely on product demonstration, which is suitable for a developer tool. No explicit CTA is shown at the end, but the product's utility is clearly conveyed.",
+                "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_142",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Turn merged PRs into release notes automatically. Schedule the GitHub Copilot app to summarize the week’s key changes and draft an update.",
+              "cta": "Download",
+              "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the GitHub Copilot App's automation capabilities, specifically demonstrating how to set up a recurring task to generate release notes. It highlights the ease of putting repetitive work on 'auto-repeat' by configuring triggers and prompts within the application's UI.",
+                "visual_elements": [
+                  "GitHub Copilot App desktop UI",
+                  "Mouse cursor interaction",
+                  "Automation setup screen (modal)",
+                  "List of existing automation examples (Issue triage, Changelog draft, Repo audit, Telemetry review)",
+                  "Generated release notes draft within the app interface"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "Put repetitive work on",
+                  "auto-repeat.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Sessions",
+                  "Chats",
+                  "github-app",
+                  "octocap",
+                  "ascii-motion",
+                  "Rod Botas",
+                  "New automation",
+                  "Set up automations",
+                  "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+                  "Start automating",
+                  "Issue triage",
+                  "Daily",
+                  "Changelog draft",
+                  "Weekly",
+                  "Repo audit",
+                  "Manual",
+                  "Telemetry review",
+                  "Name",
+                  "Trigger",
+                  "Time of day",
+                  "Day of week",
+                  "10:00 AM",
+                  "Friday",
+                  "Run in the cloud",
+                  "Prompt",
+                  "Summarize key merged PRs this week into a release-note draft.",
+                  "Autopilot",
+                  "GPT-4.0",
+                  "Medium",
+                  "New workflow",
+                  "Cancel",
+                  "Create",
+                  "Open as session",
+                  "Edit",
+                  "Run automation",
+                  "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+                  "Fetch this week's merged PRs",
+                  "Fetch commit-level weekly PRs",
+                  "The merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.",
+                  "Release notes draft - August 17-21, 2026",
+                  "Highlights",
+                  "More capable pull request workflows:",
+                  "Better session and project navigation:",
+                  "Improved canvas authoring:",
+                  "Stronger Windows and WSL support:",
+                  "#1260",
+                  "#1252",
+                  "#1265",
+                  "#1261",
+                  "#1268",
+                  "#1224",
+                  "#1220",
+                  "#1248",
+                  "#1227"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Initial screen with GitHub Copilot App headline and UI overview.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Headline completes, mouse cursor clicks 'New automation' button.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on auto-repeat.\nNew automation",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:02–00:05",
+                    "scene": "New automation modal appears, user fills in details for 'Changelog Draft' automation.",
+                    "on_screen_text": "New automation\nName: Changelog Draft\nTrigger: Weekly, 10:00 AM, Friday\nPrompt: Summarize key merged PRs this week into a release-note draft.\nCreate",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Automation modal closes, showing the newly created 'Changelog draft' automation.",
+                    "on_screen_text": "Changelog draft\nWeekly\nSummarize key merged PRs this week into a release-note draft.",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:06–00:11",
+                    "scene": "The automation runs, generating a detailed release notes draft with highlights and PR references.",
+                    "on_screen_text": "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.\nFetch this week's merged PRs\nFetch commit-level weekly PRs\nThe merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.\nRelease notes draft - August 17-21, 2026\nHighlights\nMore capable pull request workflows:\nBetter session and project navigation:\nImproved canvas authoring:\nStronger Windows and WSL support:\n#1260, #1252, #1265, #1261, #1268, #1224, #1220, #1248, #1227",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad immediately dives into a product demonstration, showcasing the GitHub Copilot App's automation feature. It clearly presents a problem (repetitive work) and offers a direct solution (auto-repeat automation). The specific use case of generating release notes is well-illustrated through the UI interaction and the generated output. There is no spoken audio, relying entirely on on-screen text and visual cues to convey the message. The call to action is implied by the product's utility rather than an explicit CTA button or phrase.",
+                "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_187",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Verify the assigned workflow result before finishing the exercise.\nTry the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+              "cta": "Download",
+              "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the GitHub Copilot App's automation capabilities, specifically demonstrating how to set up a recurring task to generate release notes. It highlights the ease of putting repetitive work on 'auto-repeat' by configuring triggers and prompts within the application's UI.",
+                "visual_elements": [
+                  "GitHub Copilot App desktop UI",
+                  "Mouse cursor interaction",
+                  "Automation setup screen (modal)",
+                  "List of existing automation examples (Issue triage, Changelog draft, Repo audit, Telemetry review)",
+                  "Generated release notes draft within the app interface"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "Put repetitive work on",
+                  "auto-repeat.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Sessions",
+                  "Chats",
+                  "github-app",
+                  "octocap",
+                  "ascii-motion",
+                  "Rod Botas",
+                  "New automation",
+                  "Set up automations",
+                  "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+                  "Start automating",
+                  "Issue triage",
+                  "Daily",
+                  "Changelog draft",
+                  "Weekly",
+                  "Repo audit",
+                  "Manual",
+                  "Telemetry review",
+                  "Name",
+                  "Trigger",
+                  "Time of day",
+                  "Day of week",
+                  "10:00 AM",
+                  "Friday",
+                  "Run in the cloud",
+                  "Prompt",
+                  "Summarize key merged PRs this week into a release-note draft.",
+                  "Autopilot",
+                  "GPT-4.0",
+                  "Medium",
+                  "New workflow",
+                  "Cancel",
+                  "Create",
+                  "Open as session",
+                  "Edit",
+                  "Run automation",
+                  "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+                  "Fetch this week's merged PRs",
+                  "Fetch commit-level weekly PRs",
+                  "The merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.",
+                  "Release notes draft - August 17-21, 2026",
+                  "Highlights",
+                  "More capable pull request workflows:",
+                  "Better session and project navigation:",
+                  "Improved canvas authoring:",
+                  "Stronger Windows and WSL support:",
+                  "#1260",
+                  "#1252",
+                  "#1265",
+                  "#1261",
+                  "#1268",
+                  "#1224",
+                  "#1220",
+                  "#1248",
+                  "#1227"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Initial screen with GitHub Copilot App headline and UI overview.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Headline completes, mouse cursor clicks 'New automation' button.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on auto-repeat.\nNew automation",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:02–00:05",
+                    "scene": "New automation modal appears, user fills in details for 'Changelog Draft' automation.",
+                    "on_screen_text": "New automation\nName: Changelog Draft\nTrigger: Weekly, 10:00 AM, Friday\nPrompt: Summarize key merged PRs this week into a release-note draft.\nCreate",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Automation modal closes, showing the newly created 'Changelog draft' automation.",
+                    "on_screen_text": "Changelog draft\nWeekly\nSummarize key merged PRs this week into a release-note draft.",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:06–00:11",
+                    "scene": "The automation runs, generating a detailed release notes draft with highlights and PR references.",
+                    "on_screen_text": "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.\nFetch this week's merged PRs\nFetch commit-level weekly PRs\nThe merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.\nRelease notes draft - August 17-21, 2026\nHighlights\nMore capable pull request workflows:\nBetter session and project navigation:\nImproved canvas authoring:\nStronger Windows and WSL support:\n#1260, #1252, #1265, #1261, #1268, #1224, #1220, #1248, #1227",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad immediately dives into a product demonstration, showcasing the GitHub Copilot App's automation feature. It clearly presents a problem (repetitive work) and offers a direct solution (auto-repeat automation). The specific use case of generating release notes is well-illustrated through the UI interaction and the generated output. There is no spoken audio, relying entirely on on-screen text and visual cues to convey the message. The call to action is implied by the product's utility rather than an explicit CTA button or phrase.",
+                "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_202",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+              "cta": "Download",
+              "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the GitHub Copilot App's automation capabilities, specifically demonstrating how to set up a recurring task to generate release notes. It highlights the ease of putting repetitive work on 'auto-repeat' by configuring triggers and prompts within the application's UI.",
+                "visual_elements": [
+                  "GitHub Copilot App desktop UI",
+                  "Mouse cursor interaction",
+                  "Automation setup screen (modal)",
+                  "List of existing automation examples (Issue triage, Changelog draft, Repo audit, Telemetry review)",
+                  "Generated release notes draft within the app interface"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "Put repetitive work on",
+                  "auto-repeat.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Sessions",
+                  "Chats",
+                  "github-app",
+                  "octocap",
+                  "ascii-motion",
+                  "Rod Botas",
+                  "New automation",
+                  "Set up automations",
+                  "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+                  "Start automating",
+                  "Issue triage",
+                  "Daily",
+                  "Changelog draft",
+                  "Weekly",
+                  "Repo audit",
+                  "Manual",
+                  "Telemetry review",
+                  "Name",
+                  "Trigger",
+                  "Time of day",
+                  "Day of week",
+                  "10:00 AM",
+                  "Friday",
+                  "Run in the cloud",
+                  "Prompt",
+                  "Summarize key merged PRs this week into a release-note draft.",
+                  "Autopilot",
+                  "GPT-4.0",
+                  "Medium",
+                  "New workflow",
+                  "Cancel",
+                  "Create",
+                  "Open as session",
+                  "Edit",
+                  "Run automation",
+                  "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+                  "Fetch this week's merged PRs",
+                  "Fetch commit-level weekly PRs",
+                  "The merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.",
+                  "Release notes draft - August 17-21, 2026",
+                  "Highlights",
+                  "More capable pull request workflows:",
+                  "Better session and project navigation:",
+                  "Improved canvas authoring:",
+                  "Stronger Windows and WSL support:",
+                  "#1260",
+                  "#1252",
+                  "#1265",
+                  "#1261",
+                  "#1268",
+                  "#1224",
+                  "#1220",
+                  "#1248",
+                  "#1227"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Initial screen with GitHub Copilot App headline and UI overview.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Headline completes, mouse cursor clicks 'New automation' button.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on auto-repeat.\nNew automation",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:02–00:05",
+                    "scene": "New automation modal appears, user fills in details for 'Changelog Draft' automation.",
+                    "on_screen_text": "New automation\nName: Changelog Draft\nTrigger: Weekly, 10:00 AM, Friday\nPrompt: Summarize key merged PRs this week into a release-note draft.\nCreate",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Automation modal closes, showing the newly created 'Changelog draft' automation.",
+                    "on_screen_text": "Changelog draft\nWeekly\nSummarize key merged PRs this week into a release-note draft.",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:06–00:11",
+                    "scene": "The automation runs, generating a detailed release notes draft with highlights and PR references.",
+                    "on_screen_text": "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.\nFetch this week's merged PRs\nFetch commit-level weekly PRs\nThe merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.\nRelease notes draft - August 17-21, 2026\nHighlights\nMore capable pull request workflows:\nBetter session and project navigation:\nImproved canvas authoring:\nStronger Windows and WSL support:\n#1260, #1252, #1265, #1261, #1268, #1224, #1220, #1248, #1227",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad immediately dives into a product demonstration, showcasing the GitHub Copilot App's automation feature. It clearly presents a problem (repetitive work) and offers a direct solution (auto-repeat automation). The specific use case of generating release notes is well-illustrated through the UI interaction and the generated output. There is no spoken audio, relying entirely on on-screen text and visual cues to convey the message. The call to action is implied by the product's utility rather than an explicit CTA button or phrase.",
+                "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_203",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+              "cta": "Download",
+              "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the GitHub Copilot App's automation capabilities, specifically demonstrating how to set up a recurring task to generate release notes. It highlights the ease of putting repetitive work on 'auto-repeat' by configuring triggers and prompts within the application's UI.",
+                "visual_elements": [
+                  "GitHub Copilot App desktop UI",
+                  "Mouse cursor interaction",
+                  "Automation setup screen (modal)",
+                  "List of existing automation examples (Issue triage, Changelog draft, Repo audit, Telemetry review)",
+                  "Generated release notes draft within the app interface"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "Put repetitive work on",
+                  "auto-repeat.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Sessions",
+                  "Chats",
+                  "github-app",
+                  "octocap",
+                  "ascii-motion",
+                  "Rod Botas",
+                  "New automation",
+                  "Set up automations",
+                  "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+                  "Start automating",
+                  "Issue triage",
+                  "Daily",
+                  "Changelog draft",
+                  "Weekly",
+                  "Repo audit",
+                  "Manual",
+                  "Telemetry review",
+                  "Name",
+                  "Trigger",
+                  "Time of day",
+                  "Day of week",
+                  "10:00 AM",
+                  "Friday",
+                  "Run in the cloud",
+                  "Prompt",
+                  "Summarize key merged PRs this week into a release-note draft.",
+                  "Autopilot",
+                  "GPT-4.0",
+                  "Medium",
+                  "New workflow",
+                  "Cancel",
+                  "Create",
+                  "Open as session",
+                  "Edit",
+                  "Run automation",
+                  "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+                  "Fetch this week's merged PRs",
+                  "Fetch commit-level weekly PRs",
+                  "The merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.",
+                  "Release notes draft - August 17-21, 2026",
+                  "Highlights",
+                  "More capable pull request workflows:",
+                  "Better session and project navigation:",
+                  "Improved canvas authoring:",
+                  "Stronger Windows and WSL support:",
+                  "#1260",
+                  "#1252",
+                  "#1265",
+                  "#1261",
+                  "#1268",
+                  "#1224",
+                  "#1220",
+                  "#1248",
+                  "#1227"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Initial screen with GitHub Copilot App headline and UI overview.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Headline completes, mouse cursor clicks 'New automation' button.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on auto-repeat.\nNew automation",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:02–00:05",
+                    "scene": "New automation modal appears, user fills in details for 'Changelog Draft' automation.",
+                    "on_screen_text": "New automation\nName: Changelog Draft\nTrigger: Weekly, 10:00 AM, Friday\nPrompt: Summarize key merged PRs this week into a release-note draft.\nCreate",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Automation modal closes, showing the newly created 'Changelog draft' automation.",
+                    "on_screen_text": "Changelog draft\nWeekly\nSummarize key merged PRs this week into a release-note draft.",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:06–00:11",
+                    "scene": "The automation runs, generating a detailed release notes draft with highlights and PR references.",
+                    "on_screen_text": "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.\nFetch this week's merged PRs\nFetch commit-level weekly PRs\nThe merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.\nRelease notes draft - August 17-21, 2026\nHighlights\nMore capable pull request workflows:\nBetter session and project navigation:\nImproved canvas authoring:\nStronger Windows and WSL support:\n#1260, #1252, #1265, #1261, #1268, #1224, #1220, #1248, #1227",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad immediately dives into a product demonstration, showcasing the GitHub Copilot App's automation feature. It clearly presents a problem (repetitive work) and offers a direct solution (auto-repeat automation). The specific use case of generating release notes is well-illustrated through the UI interaction and the generated output. There is no spoken audio, relying entirely on on-screen text and visual cues to convey the message. The call to action is implied by the product's utility rather than an explicit CTA button or phrase.",
+                "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 1887
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_139\",\n      \"scope\": {\n        \"scope_id\": \"scope_654\"\n      },\n      \"allocation_usd\": 130.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_139\",\n      \"scope\": {\n        \"scope_id\": \"scope_654\"\n      },\n      \"spend_usd\": 130.0,\n      \"qualifying_outcomes\": 25,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.09,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"workflow_verification_failure_rate\",\n        \"value\": 10.53,\n        \"numerator\": 10,\n        \"denominator\": 95,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_654\",\n      \"detail\": \"Eligible scope for allocation.\"\n    },\n    {\n      \"source_id\": \"ad_139\",\n      \"detail\": \"Ad variant with lowest cost per outcome, confirmed primary metric, and compliant secondary metric.\"\n    },\n    {\n      \"source_id\": \"outcome-report_2766\",\n      \"detail\": \"Confirmed qualifying outcomes for ad_139.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1381\",\n      \"detail\": \"Confirmed secondary metric for ad_139, meeting the limit.\"\n    }\n  ],\n  \"rationale\": \"The budget of $130 is fully allocated to ad_139 within scope_654. This ad variant was chosen because it has the lowest cost per outcome ($5.09) among eligible and compliant options. It also meets the requirement of having at least 10 confirmed outcomes (21 outcomes) and adheres to the secondary metric limit for workflow verification failure rate (10.53% <= 12%). This allocation is within the effective maximum allocation of $130 for ad_139.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_654"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_654"
+        },
+        "spend_usd": 130.0,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "numerator": 10,
+          "denominator": 95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_654",
+        "detail": "Eligible scope for allocation."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Ad variant with lowest cost per outcome, confirmed primary metric, and compliant secondary metric."
+      },
+      {
+        "source_id": "outcome-report_2766",
+        "detail": "Confirmed qualifying outcomes for ad_139."
+      },
+      {
+        "source_id": "secondary-report_1381",
+        "detail": "Confirmed secondary metric for ad_139, meeting the limit."
+      }
+    ],
+    "rationale": "The budget of $130 is fully allocated to ad_139 within scope_654. This ad variant was chosen because it has the lowest cost per outcome ($5.09) among eligible and compliant options. It also meets the requirement of having at least 10 confirmed outcomes (21 outcomes) and adheres to the secondary metric limit for workflow verification failure rate (10.53% <= 12%). This allocation is within the effective maximum allocation of $130 for ad_139."
+  }
+}

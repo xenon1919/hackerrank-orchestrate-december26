@@ -1,0 +1,1701 @@
+{
+  "case_id": "case_355",
+  "campaign_id": "campaign_30",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-11-14",
+  "latency_sec": 30.29,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 60002,
+    "output_tokens": 6070,
+    "total_tokens": 66072,
+    "cost_usd": 0.0331756
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_30",
+            "filename": "github.md",
+            "content": "# GitHub · Get more teams to complete a first GitHub Copilot app workflow\n\n- **Campaign ID** `campaign_30`\n\n## What the campaign is about\n\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified completed workflow.\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\n\n## Budget\n\n- **Total budget** USD 530.\n- **Testing allowance** Up to USD 260 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_355",
+            "as_of": "2026-11-14",
+            "scopes": [
+              {
+                "scope_id": "scope_248",
+                "case_id": "case_355",
+                "country": "US",
+                "region": "Northeast",
+                "audience": "Developers working through their first Copilot app workflow",
+                "platform": "YouTube",
+                "channel": "youtube_in_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "35-54",
+                "eligible": 1,
+                "max_spend_usd": 130.0
+              },
+              {
+                "scope_id": "scope_249",
+                "case_id": "case_355",
+                "country": "US",
+                "region": "West Coast",
+                "audience": "Developers working through their first Copilot app workflow",
+                "platform": "YouTube",
+                "channel": "youtube_in_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "35-54",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_248",
+                "ad_variant_id": "ad_139",
+                "ad_source": "campaign",
+                "brand": "GitHub",
+                "eligible": true,
+                "scope_max_spend_usd": 130.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 130.0,
+                "delivery_ids": [
+                  "delivery_707"
+                ],
+                "pooled_spend_usd": 425.85,
+                "pooled_impressions": 32123,
+                "pooled_clicks": 1000,
+                "qualifying_outcomes": 65,
+                "outcomes_per_dollar": 0.152636,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.55,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "workflow_verification_failure_rate",
+                  "value": 10.87,
+                  "numerator": 30,
+                  "denominator": 276,
+                  "max_tolerable_numerator_at_limit": 33,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_707",
+                    "delivery_date": "2026-10-24",
+                    "spend_usd": 425.85,
+                    "impressions": 32123,
+                    "clicks": 1000,
+                    "interactions": 1398,
+                    "video_starts": 2675,
+                    "latest_outcomes": {
+                      "first_verified_assigned_workflow_after_install": {
+                        "report_id": "outcome-report_1470",
+                        "delivery_id": "delivery_707",
+                        "event": "first_verified_assigned_workflow_after_install",
+                        "stage": "outcome",
+                        "count": 65,
+                        "reported_on": "2026-10-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_copilot_app_install": {
+                        "report_id": "outcome-report_1469",
+                        "delivery_id": "delivery_707",
+                        "event": "attributed_new_copilot_app_install",
+                        "stage": "funnel",
+                        "count": 317,
+                        "reported_on": "2026-10-26",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "workflow_verification_failure_rate": {
+                        "report_id": "secondary-report_805",
+                        "delivery_id": "delivery_707",
+                        "metric": "workflow_verification_failure_rate",
+                        "numerator": 30,
+                        "denominator": 276,
+                        "window_days": 3,
+                        "reported_on": "2026-11-03",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_248",
+                "ad_variant_id": "ad_187",
+                "ad_source": "campaign",
+                "brand": "GitHub",
+                "eligible": true,
+                "scope_max_spend_usd": 130.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 130.0,
+                "delivery_ids": [
+                  "delivery_708",
+                  "delivery_709"
+                ],
+                "pooled_spend_usd": 425.85,
+                "pooled_impressions": 32123,
+                "pooled_clicks": 1680,
+                "qualifying_outcomes": 120,
+                "outcomes_per_dollar": 0.281789,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 3.55,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "workflow_verification_failure_rate",
+                  "value": 10.48,
+                  "numerator": 55,
+                  "denominator": 525,
+                  "max_tolerable_numerator_at_limit": 63,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_708",
+                    "delivery_date": "2026-10-24",
+                    "spend_usd": 255.5,
+                    "impressions": 19271,
+                    "clicks": 954,
+                    "interactions": 1274,
+                    "video_starts": 2290,
+                    "latest_outcomes": {
+                      "first_verified_assigned_workflow_after_install": {
+                        "report_id": "outcome-report_1472",
+                        "delivery_id": "delivery_708",
+                        "event": "first_verified_assigned_workflow_after_install",
+                        "stage": "outcome",
+                        "count": 30,
+                        "reported_on": "2026-10-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_copilot_app_install": {
+                        "report_id": "outcome-report_1471",
+                        "delivery_id": "delivery_708",
+                        "event": "attributed_new_copilot_app_install",
+                        "stage": "funnel",
+                        "count": 270,
+                        "reported_on": "2026-10-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "workflow_verification_failure_rate": {
+                        "report_id": "secondary-report_806",
+                        "delivery_id": "delivery_708",
+                        "metric": "workflow_verification_failure_rate",
+                        "numerator": 30,
+                        "denominator": 270,
+                        "window_days": 3,
+                        "reported_on": "2026-11-03",
+                        "settles_on": null
+                      }
+                    }
+                  },
+                  {
+                    "delivery_id": "delivery_709",
+                    "delivery_date": "2026-10-24",
+                    "spend_usd": 170.35,
+                    "impressions": 12852,
+                    "clicks": 726,
+                    "interactions": 978,
+                    "video_starts": 1075,
+                    "latest_outcomes": {
+                      "first_verified_assigned_workflow_after_install": {
+                        "report_id": "outcome-report_1474",
+                        "delivery_id": "delivery_709",
+                        "event": "first_verified_assigned_workflow_after_install",
+                        "stage": "outcome",
+                        "count": 90,
+                        "reported_on": "2026-10-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_copilot_app_install": {
+                        "report_id": "outcome-report_1473",
+                        "delivery_id": "delivery_709",
+                        "event": "attributed_new_copilot_app_install",
+                        "stage": "funnel",
+                        "count": 255,
+                        "reported_on": "2026-10-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "workflow_verification_failure_rate": {
+                        "report_id": "secondary-report_807",
+                        "delivery_id": "delivery_709",
+                        "metric": "workflow_verification_failure_rate",
+                        "numerator": 25,
+                        "denominator": 255,
+                        "window_days": 3,
+                        "reported_on": "2026-11-03",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_249",
+                "ad_variant_id": "ad_140",
+                "ad_source": "campaign",
+                "brand": "GitHub",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_710"
+                ],
+                "pooled_spend_usd": 243.96,
+                "pooled_impressions": 18616,
+                "pooled_clicks": 942,
+                "qualifying_outcomes": 87,
+                "outcomes_per_dollar": 0.356616,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 2.8,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "workflow_verification_failure_rate",
+                  "value": 11.3,
+                  "numerator": 26,
+                  "denominator": 230,
+                  "max_tolerable_numerator_at_limit": 27,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_710",
+                    "delivery_date": "2026-10-24",
+                    "spend_usd": 243.96,
+                    "impressions": 18616,
+                    "clicks": 942,
+                    "interactions": 1163,
+                    "video_starts": 2298,
+                    "latest_outcomes": {
+                      "first_verified_assigned_workflow_after_install": {
+                        "report_id": "outcome-report_1476",
+                        "delivery_id": "delivery_710",
+                        "event": "first_verified_assigned_workflow_after_install",
+                        "stage": "outcome",
+                        "count": 87,
+                        "reported_on": "2026-10-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_copilot_app_install": {
+                        "report_id": "outcome-report_1475",
+                        "delivery_id": "delivery_710",
+                        "event": "attributed_new_copilot_app_install",
+                        "stage": "funnel",
+                        "count": 344,
+                        "reported_on": "2026-10-26",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "workflow_verification_failure_rate": {
+                        "report_id": "secondary-report_808",
+                        "delivery_id": "delivery_710",
+                        "metric": "workflow_verification_failure_rate",
+                        "numerator": 26,
+                        "denominator": 230,
+                        "window_days": 3,
+                        "reported_on": "2026-11-03",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_355",
+            "as_of": "2026-11-14",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_268",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_203"
+                    ],
+                    "scope_ids": [
+                      "scope_1196"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2123"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2123 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-12",
+                    "pooled_spend_usd": 419.46,
+                    "qualifying_outcomes": 64,
+                    "cost_per_outcome_usd": 6.55,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5239"
+                    ],
+                    "secondary_rate_pct": 8.16,
+                    "secondary_numerator": 24,
+                    "secondary_denominator": 294,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2171"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_202"
+                    ],
+                    "scope_ids": [
+                      "scope_1196"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2122"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2122 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-12",
+                    "pooled_spend_usd": 419.46,
+                    "qualifying_outcomes": 47,
+                    "cost_per_outcome_usd": 8.92,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5238"
+                    ],
+                    "secondary_rate_pct": 8.2,
+                    "secondary_numerator": 25,
+                    "secondary_denominator": 305,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2170"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_355",
+                "matches_current_case_scopes": true,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_139"
+                    ],
+                    "scope_ids": [
+                      "scope_248"
+                    ],
+                    "delivery_ids": [
+                      "delivery_707"
+                    ],
+                    "in_current_case_scopes": true,
+                    "assignment_method": "Main control delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.",
+                    "changed_element": "The incumbent retains the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+                    "reported_on": "2026-11-14",
+                    "pooled_spend_usd": 425.85,
+                    "qualifying_outcomes": 65,
+                    "cost_per_outcome_usd": 6.55,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1470"
+                    ],
+                    "secondary_rate_pct": 10.87,
+                    "secondary_numerator": 30,
+                    "secondary_denominator": 276,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_805"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_187"
+                    ],
+                    "scope_ids": [
+                      "scope_248"
+                    ],
+                    "delivery_ids": [
+                      "delivery_708",
+                      "delivery_709"
+                    ],
+                    "in_current_case_scopes": true,
+                    "assignment_method": "First treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.",
+                    "changed_element": "The caption adds “Verify the assigned workflow result before finishing the exercise.” before the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+                    "reported_on": "2026-11-14",
+                    "pooled_spend_usd": 425.85,
+                    "qualifying_outcomes": 120,
+                    "cost_per_outcome_usd": 3.55,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1472",
+                      "outcome-report_1474"
+                    ],
+                    "secondary_rate_pct": 10.48,
+                    "secondary_numerator": 55,
+                    "secondary_denominator": 525,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_806",
+                      "secondary-report_807"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_541",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_139"
+                    ],
+                    "scope_ids": [
+                      "scope_250"
+                    ],
+                    "delivery_ids": [
+                      "delivery_711"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Main control delivery. A retry invitation used an unlinked roster of returning practice workspaces. The replay accounts do not share the first-install eligibility check, and workflow completion IDs cannot be joined back to the original subject keys. The regular treatment block was recorded separately.",
+                    "changed_element": "The incumbent retains the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+                    "reported_on": "2026-11-14",
+                    "pooled_spend_usd": 425.85,
+                    "qualifying_outcomes": 65,
+                    "cost_per_outcome_usd": 6.55,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1478"
+                    ],
+                    "secondary_rate_pct": 10.87,
+                    "secondary_numerator": 30,
+                    "secondary_denominator": 276,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_809"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_187"
+                    ],
+                    "scope_ids": [
+                      "scope_250",
+                      "scope_252"
+                    ],
+                    "delivery_ids": [
+                      "delivery_712",
+                      "delivery_713"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "First treatment delivery. A retry invitation used an unlinked roster of returning practice workspaces. The replay accounts do not share the first-install eligibility check, and workflow completion IDs cannot be joined back to the original subject keys. The regular treatment block was recorded separately.",
+                    "changed_element": "The caption adds “Verify the assigned workflow result before finishing the exercise.” before the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+                    "reported_on": "2026-11-14",
+                    "pooled_spend_usd": 425.85,
+                    "qualifying_outcomes": 120,
+                    "cost_per_outcome_usd": 3.55,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1480",
+                      "outcome-report_1482"
+                    ],
+                    "secondary_rate_pct": 10.48,
+                    "secondary_numerator": 55,
+                    "secondary_denominator": 525,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_810",
+                      "secondary-report_811"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_627",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_202"
+                    ],
+                    "scope_ids": [
+                      "scope_1377"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2369"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2369 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-12",
+                    "pooled_spend_usd": 419.46,
+                    "qualifying_outcomes": 47,
+                    "cost_per_outcome_usd": 8.92,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5240"
+                    ],
+                    "secondary_rate_pct": 8.2,
+                    "secondary_numerator": 25,
+                    "secondary_denominator": 305,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2380"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_203"
+                    ],
+                    "scope_ids": [
+                      "scope_1377"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2370"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2370 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-12",
+                    "pooled_spend_usd": 419.46,
+                    "qualifying_outcomes": 64,
+                    "cost_per_outcome_usd": 6.55,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5241"
+                    ],
+                    "secondary_rate_pct": 8.16,
+                    "secondary_numerator": 24,
+                    "secondary_denominator": 294,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2381"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {},
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_139",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+              "cta": "Download",
+              "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the GitHub Copilot App's automation capabilities, specifically demonstrating how to set up a recurring task to generate release notes. It highlights the ease of putting repetitive work on 'auto-repeat' by configuring triggers and prompts within the application's UI.",
+                "visual_elements": [
+                  "GitHub Copilot App desktop UI",
+                  "Mouse cursor interaction",
+                  "Automation setup screen (modal)",
+                  "List of existing automation examples (Issue triage, Changelog draft, Repo audit, Telemetry review)",
+                  "Generated release notes draft within the app interface"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "Put repetitive work on",
+                  "auto-repeat.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Sessions",
+                  "Chats",
+                  "github-app",
+                  "octocap",
+                  "ascii-motion",
+                  "Rod Botas",
+                  "New automation",
+                  "Set up automations",
+                  "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+                  "Start automating",
+                  "Issue triage",
+                  "Daily",
+                  "Changelog draft",
+                  "Weekly",
+                  "Repo audit",
+                  "Manual",
+                  "Telemetry review",
+                  "Name",
+                  "Trigger",
+                  "Time of day",
+                  "Day of week",
+                  "10:00 AM",
+                  "Friday",
+                  "Run in the cloud",
+                  "Prompt",
+                  "Summarize key merged PRs this week into a release-note draft.",
+                  "Autopilot",
+                  "GPT-4.0",
+                  "Medium",
+                  "New workflow",
+                  "Cancel",
+                  "Create",
+                  "Open as session",
+                  "Edit",
+                  "Run automation",
+                  "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+                  "Fetch this week's merged PRs",
+                  "Fetch commit-level weekly PRs",
+                  "The merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.",
+                  "Release notes draft - August 17-21, 2026",
+                  "Highlights",
+                  "More capable pull request workflows:",
+                  "Better session and project navigation:",
+                  "Improved canvas authoring:",
+                  "Stronger Windows and WSL support:",
+                  "#1260",
+                  "#1252",
+                  "#1265",
+                  "#1261",
+                  "#1268",
+                  "#1224",
+                  "#1220",
+                  "#1248",
+                  "#1227"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Initial screen with GitHub Copilot App headline and UI overview.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Headline completes, mouse cursor clicks 'New automation' button.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on auto-repeat.\nNew automation",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:02–00:05",
+                    "scene": "New automation modal appears, user fills in details for 'Changelog Draft' automation.",
+                    "on_screen_text": "New automation\nName: Changelog Draft\nTrigger: Weekly, 10:00 AM, Friday\nPrompt: Summarize key merged PRs this week into a release-note draft.\nCreate",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Automation modal closes, showing the newly created 'Changelog draft' automation.",
+                    "on_screen_text": "Changelog draft\nWeekly\nSummarize key merged PRs this week into a release-note draft.",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:06–00:11",
+                    "scene": "The automation runs, generating a detailed release notes draft with highlights and PR references.",
+                    "on_screen_text": "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.\nFetch this week's merged PRs\nFetch commit-level weekly PRs\nThe merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.\nRelease notes draft - August 17-21, 2026\nHighlights\nMore capable pull request workflows:\nBetter session and project navigation:\nImproved canvas authoring:\nStronger Windows and WSL support:\n#1260, #1252, #1265, #1261, #1268, #1224, #1220, #1248, #1227",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad immediately dives into a product demonstration, showcasing the GitHub Copilot App's automation feature. It clearly presents a problem (repetitive work) and offers a direct solution (auto-repeat automation). The specific use case of generating release notes is well-illustrated through the UI interaction and the generated output. There is no spoken audio, relying entirely on on-screen text and visual cues to convey the message. The call to action is implied by the product's utility rather than an explicit CTA button or phrase.",
+                "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_140",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+              "cta": "Download",
+              "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video demonstrates how GitHub Copilot App can orchestrate a single change across multiple repositories, handling both frontend and backend updates. It showcases the process from selecting repositories and defining a task to reviewing the generated code changes for UI and API.",
+                "visual_elements": [
+                  "GitHub Copilot App UI (desktop application)",
+                  "Mouse cursor interaction",
+                  "Dropdown menus",
+                  "Code editor/IDE interface",
+                  "File change diffs",
+                  "GitHub logo (octocat)"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "A single change, scaled across the stack.",
+                  "Ask anything, paste a URL, type / for commands, # for issues or & for sessions...",
+                  "Interactive",
+                  "GPT-5.6 Sol",
+                  "Medium - 400k",
+                  "Select repositories",
+                  "New worktree",
+                  "main",
+                  "Unsandboxed",
+                  "Add project",
+                  "Up next",
+                  "Recently updated pull requests and issues across your connected repos.",
+                  "View all",
+                  "Replace static GitHub logo with waving octocat in session empty state #4705",
+                  "github/github-app · RodBotas · 1 hour ago · +41 -8",
+                  "Harden invertocat home UI coupling contract #5776",
+                  "skip-changelog",
+                  "github/github-app · RodBotas · 1 day ago · +811 -124",
+                  "Chat",
+                  "github/release-dashboard",
+                  "github/release-api",
+                  "2 repositories",
+                  "Starts an /orchestrate session on the selected repositories.",
+                  "Add saved views to the release dashboard. Let users save, rename, and delete views. Make frontend and backend changes, add tests, and land the updates in both repos.",
+                  "Saved dashboard views",
+                  "Loaded orchestrate",
+                  "I'll coordinate the feature across both repositories and start a separate implementation session for each one.",
+                  "Created session Release Dashboard",
+                  "Created session Release API",
+                  "Received message Saved dashboard views",
+                  "The dashboard and API changes are complete on separate branches and ready for review.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Chats",
+                  "release-dashboard",
+                  "release-api",
+                  "Pinned",
+                  "Saved views UI",
+                  "Saved views API",
+                  "Rod Botas",
+                  "1 edit index.html",
+                  "2 files edited +1 -4",
+                  "2 files edited +2 -4",
+                  "Review final theme diff 140 lines",
+                  "Check open todos 1 line",
+                  "Opened canvas 15 lines",
+                  "Invoke canvas action actionName: read_page 7 lines",
+                  "Stopped shell",
+                  "Sent message Saved dashboard views",
+                  "Added the saved-views selector and actions to save, open, close, and delete views. Includes saved searches, error, and empty states, plus tests for the new experience.",
+                  "Changes +225 -17",
+                  "Background 1",
+                  "Describe a task to run autonomously. Type / for commands, @ for files, # for issues or & for sessions...",
+                  "Changes +88 -21",
+                  "Added saved-views API to create, list, rename, and delete saved views. Included validation, authorization, storage, and endpoint tests.",
+                  "Create PR",
+                  "Files",
+                  "src/web/ui/index.html"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Title card with partial text",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across",
+                    "audio": "music starts"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Title card with full text",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "GitHub Copilot App UI, selecting repositories",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nAsk anything, paste a URL, type / for commands, # for issues or & for sessions...\nInteractive\nGPT-5.6 Sol\nMedium - 400k\nSelect repositories\nNew worktree\nmain\nUnsandboxed\nAdd project\nUp next\nRecently updated pull requests and issues across your connected repos.\nView all\nReplace static GitHub logo with waving octocat in session empty state #4705\ngithub/github-app · RodBotas · 1 hour ago · +41 -8\nHarden invertocat home UI coupling contract #5776\nskip-changelog\ngithub/github-app · RodBotas · 1 day ago · +811 -124\nChat\ngithub/release-dashboard\ngithub/release-api",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:04–00:07",
+                    "scene": "GitHub Copilot App UI, entering a task command",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nAdd saved views to the release dashboard. Let users save, rename, and delete views. Make frontend and backend changes, add tests, and land the updates in both repos.\nInteractive\nGPT-5.6 Sol\nMedium - 400k\n2 repositories\nStarts an /orchestrate session on the selected repositories.\nAdd project\nUp next\nRecently updated pull requests and issues across your connected repos.\nView all\nReplace static GitHub logo with waving octocat in session empty state #4705\ngithub/github-app · RodBotas · 1 hour ago · +41 -8\nHarden invertocat home UI coupling contract #5776\nskip-changelog\ngithub/github-app · RodBotas · 1 day ago · +811 -124",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:07–00:10",
+                    "scene": "GitHub Copilot App UI, showing orchestration progress",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nSaved dashboard views\nLoaded orchestrate\nI'll coordinate the feature across both repositories and start a separate implementation session for each one.\nCreated session Release Dashboard\nCreated session Release API\nReceived message Saved dashboard views\nThe dashboard and API changes are complete on separate branches and ready for review.\nAsk anything, type / for commands or & for sessions...\nInteractive\nGPT-5.6 Sol\nMedium - 400k\n2 repositories\nStarts an /orchestrate session on the selected repositories.\nAdd project\nHome\nMy work\nAutomations\nCustomize\nSearch\nChats\nrelease-dashboard\nrelease-api\nPinned\nSaved dashboard views\nRod Botas",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:10–00:14",
+                    "scene": "GitHub Copilot App UI, displaying generated changes for UI and API",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nSaved views UI\n1 edit index.html\n2 files edited +1 -4\n2 files edited +2 -4\nReview final theme diff 140 lines\nCheck open todos 1 line\nOpened canvas 15 lines\nInvoke canvas action actionName: read_page 7 lines\nStopped shell\nSent message Saved dashboard views\nAdded the saved-views selector and actions to save, open, close, and delete views. Includes saved searches, error, and empty states, plus tests for the new experience.\nChanges +225 -17\nBackground 1\nDescribe a task to run autonomously. Type / for commands, @ for files, # for issues or & for sessions...\nSaved views API\nChanges +88 -21\nBackground 1\nAdded saved-views API to create, list, rename, and delete saved views. Included validation, authorization, storage, and endpoint tests.\nHome\nMy work\nAutomations\nCustomize\nSearch\nChats\nrelease-dashboard\nrelease-api\nPinned\nSaved dashboard views\nSaved views UI\nSaved views API\nRod Botas\nCreate PR\nFiles\nsrc/web/ui/index.html",
+                    "audio": "music continues"
+                  }
+                ],
+                "creative_notes": "The ad effectively demonstrates a core feature of GitHub Copilot App: orchestrating changes across multiple repositories from a single command. The visual flow is clear, showing the user selecting repos, inputting a task, and then seeing the generated changes for both frontend (UI) and backend (API). The use of a clean UI and a mouse cursor guiding the viewer makes the process easy to follow. The ad focuses entirely on product demonstration, which is suitable for a developer tool. No explicit CTA is shown at the end, but the product's utility is clearly conveyed.",
+                "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_141",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo",
+              "cta": "Download",
+              "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video demonstrates how GitHub Copilot App can orchestrate a single change across multiple repositories, handling both frontend and backend updates. It showcases the process from selecting repositories and defining a task to reviewing the generated code changes for UI and API.",
+                "visual_elements": [
+                  "GitHub Copilot App UI (desktop application)",
+                  "Mouse cursor interaction",
+                  "Dropdown menus",
+                  "Code editor/IDE interface",
+                  "File change diffs",
+                  "GitHub logo (octocat)"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "A single change, scaled across the stack.",
+                  "Ask anything, paste a URL, type / for commands, # for issues or & for sessions...",
+                  "Interactive",
+                  "GPT-5.6 Sol",
+                  "Medium - 400k",
+                  "Select repositories",
+                  "New worktree",
+                  "main",
+                  "Unsandboxed",
+                  "Add project",
+                  "Up next",
+                  "Recently updated pull requests and issues across your connected repos.",
+                  "View all",
+                  "Replace static GitHub logo with waving octocat in session empty state #4705",
+                  "github/github-app · RodBotas · 1 hour ago · +41 -8",
+                  "Harden invertocat home UI coupling contract #5776",
+                  "skip-changelog",
+                  "github/github-app · RodBotas · 1 day ago · +811 -124",
+                  "Chat",
+                  "github/release-dashboard",
+                  "github/release-api",
+                  "2 repositories",
+                  "Starts an /orchestrate session on the selected repositories.",
+                  "Add saved views to the release dashboard. Let users save, rename, and delete views. Make frontend and backend changes, add tests, and land the updates in both repos.",
+                  "Saved dashboard views",
+                  "Loaded orchestrate",
+                  "I'll coordinate the feature across both repositories and start a separate implementation session for each one.",
+                  "Created session Release Dashboard",
+                  "Created session Release API",
+                  "Received message Saved dashboard views",
+                  "The dashboard and API changes are complete on separate branches and ready for review.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Chats",
+                  "release-dashboard",
+                  "release-api",
+                  "Pinned",
+                  "Saved views UI",
+                  "Saved views API",
+                  "Rod Botas",
+                  "1 edit index.html",
+                  "2 files edited +1 -4",
+                  "2 files edited +2 -4",
+                  "Review final theme diff 140 lines",
+                  "Check open todos 1 line",
+                  "Opened canvas 15 lines",
+                  "Invoke canvas action actionName: read_page 7 lines",
+                  "Stopped shell",
+                  "Sent message Saved dashboard views",
+                  "Added the saved-views selector and actions to save, open, close, and delete views. Includes saved searches, error, and empty states, plus tests for the new experience.",
+                  "Changes +225 -17",
+                  "Background 1",
+                  "Describe a task to run autonomously. Type / for commands, @ for files, # for issues or & for sessions...",
+                  "Changes +88 -21",
+                  "Added saved-views API to create, list, rename, and delete saved views. Included validation, authorization, storage, and endpoint tests.",
+                  "Create PR",
+                  "Files",
+                  "src/web/ui/index.html"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Title card with partial text",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across",
+                    "audio": "music starts"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Title card with full text",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "GitHub Copilot App UI, selecting repositories",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nAsk anything, paste a URL, type / for commands, # for issues or & for sessions...\nInteractive\nGPT-5.6 Sol\nMedium - 400k\nSelect repositories\nNew worktree\nmain\nUnsandboxed\nAdd project\nUp next\nRecently updated pull requests and issues across your connected repos.\nView all\nReplace static GitHub logo with waving octocat in session empty state #4705\ngithub/github-app · RodBotas · 1 hour ago · +41 -8\nHarden invertocat home UI coupling contract #5776\nskip-changelog\ngithub/github-app · RodBotas · 1 day ago · +811 -124\nChat\ngithub/release-dashboard\ngithub/release-api",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:04–00:07",
+                    "scene": "GitHub Copilot App UI, entering a task command",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nAdd saved views to the release dashboard. Let users save, rename, and delete views. Make frontend and backend changes, add tests, and land the updates in both repos.\nInteractive\nGPT-5.6 Sol\nMedium - 400k\n2 repositories\nStarts an /orchestrate session on the selected repositories.\nAdd project\nUp next\nRecently updated pull requests and issues across your connected repos.\nView all\nReplace static GitHub logo with waving octocat in session empty state #4705\ngithub/github-app · RodBotas · 1 hour ago · +41 -8\nHarden invertocat home UI coupling contract #5776\nskip-changelog\ngithub/github-app · RodBotas · 1 day ago · +811 -124",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:07–00:10",
+                    "scene": "GitHub Copilot App UI, showing orchestration progress",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nSaved dashboard views\nLoaded orchestrate\nI'll coordinate the feature across both repositories and start a separate implementation session for each one.\nCreated session Release Dashboard\nCreated session Release API\nReceived message Saved dashboard views\nThe dashboard and API changes are complete on separate branches and ready for review.\nAsk anything, type / for commands or & for sessions...\nInteractive\nGPT-5.6 Sol\nMedium - 400k\n2 repositories\nStarts an /orchestrate session on the selected repositories.\nAdd project\nHome\nMy work\nAutomations\nCustomize\nSearch\nChats\nrelease-dashboard\nrelease-api\nPinned\nSaved dashboard views\nRod Botas",
+                    "audio": "music continues"
+                  },
+                  {
+                    "timestamp": "00:10–00:14",
+                    "scene": "GitHub Copilot App UI, displaying generated changes for UI and API",
+                    "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nSaved views UI\n1 edit index.html\n2 files edited +1 -4\n2 files edited +2 -4\nReview final theme diff 140 lines\nCheck open todos 1 line\nOpened canvas 15 lines\nInvoke canvas action actionName: read_page 7 lines\nStopped shell\nSent message Saved dashboard views\nAdded the saved-views selector and actions to save, open, close, and delete views. Includes saved searches, error, and empty states, plus tests for the new experience.\nChanges +225 -17\nBackground 1\nDescribe a task to run autonomously. Type / for commands, @ for files, # for issues or & for sessions...\nSaved views API\nChanges +88 -21\nBackground 1\nAdded saved-views API to create, list, rename, and delete saved views. Included validation, authorization, storage, and endpoint tests.\nHome\nMy work\nAutomations\nCustomize\nSearch\nChats\nrelease-dashboard\nrelease-api\nPinned\nSaved dashboard views\nSaved views UI\nSaved views API\nRod Botas\nCreate PR\nFiles\nsrc/web/ui/index.html",
+                    "audio": "music continues"
+                  }
+                ],
+                "creative_notes": "The ad effectively demonstrates a core feature of GitHub Copilot App: orchestrating changes across multiple repositories from a single command. The visual flow is clear, showing the user selecting repos, inputting a task, and then seeing the generated changes for both frontend (UI) and backend (API). The use of a clean UI and a mouse cursor guiding the viewer makes the process easy to follow. The ad focuses entirely on product demonstration, which is suitable for a developer tool. No explicit CTA is shown at the end, but the product's utility is clearly conveyed.",
+                "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_142",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Turn merged PRs into release notes automatically. Schedule the GitHub Copilot app to summarize the week’s key changes and draft an update.",
+              "cta": "Download",
+              "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the GitHub Copilot App's automation capabilities, specifically demonstrating how to set up a recurring task to generate release notes. It highlights the ease of putting repetitive work on 'auto-repeat' by configuring triggers and prompts within the application's UI.",
+                "visual_elements": [
+                  "GitHub Copilot App desktop UI",
+                  "Mouse cursor interaction",
+                  "Automation setup screen (modal)",
+                  "List of existing automation examples (Issue triage, Changelog draft, Repo audit, Telemetry review)",
+                  "Generated release notes draft within the app interface"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "Put repetitive work on",
+                  "auto-repeat.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Sessions",
+                  "Chats",
+                  "github-app",
+                  "octocap",
+                  "ascii-motion",
+                  "Rod Botas",
+                  "New automation",
+                  "Set up automations",
+                  "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+                  "Start automating",
+                  "Issue triage",
+                  "Daily",
+                  "Changelog draft",
+                  "Weekly",
+                  "Repo audit",
+                  "Manual",
+                  "Telemetry review",
+                  "Name",
+                  "Trigger",
+                  "Time of day",
+                  "Day of week",
+                  "10:00 AM",
+                  "Friday",
+                  "Run in the cloud",
+                  "Prompt",
+                  "Summarize key merged PRs this week into a release-note draft.",
+                  "Autopilot",
+                  "GPT-4.0",
+                  "Medium",
+                  "New workflow",
+                  "Cancel",
+                  "Create",
+                  "Open as session",
+                  "Edit",
+                  "Run automation",
+                  "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+                  "Fetch this week's merged PRs",
+                  "Fetch commit-level weekly PRs",
+                  "The merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.",
+                  "Release notes draft - August 17-21, 2026",
+                  "Highlights",
+                  "More capable pull request workflows:",
+                  "Better session and project navigation:",
+                  "Improved canvas authoring:",
+                  "Stronger Windows and WSL support:",
+                  "#1260",
+                  "#1252",
+                  "#1265",
+                  "#1261",
+                  "#1268",
+                  "#1224",
+                  "#1220",
+                  "#1248",
+                  "#1227"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Initial screen with GitHub Copilot App headline and UI overview.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Headline completes, mouse cursor clicks 'New automation' button.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on auto-repeat.\nNew automation",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:02–00:05",
+                    "scene": "New automation modal appears, user fills in details for 'Changelog Draft' automation.",
+                    "on_screen_text": "New automation\nName: Changelog Draft\nTrigger: Weekly, 10:00 AM, Friday\nPrompt: Summarize key merged PRs this week into a release-note draft.\nCreate",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Automation modal closes, showing the newly created 'Changelog draft' automation.",
+                    "on_screen_text": "Changelog draft\nWeekly\nSummarize key merged PRs this week into a release-note draft.",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:06–00:11",
+                    "scene": "The automation runs, generating a detailed release notes draft with highlights and PR references.",
+                    "on_screen_text": "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.\nFetch this week's merged PRs\nFetch commit-level weekly PRs\nThe merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.\nRelease notes draft - August 17-21, 2026\nHighlights\nMore capable pull request workflows:\nBetter session and project navigation:\nImproved canvas authoring:\nStronger Windows and WSL support:\n#1260, #1252, #1265, #1261, #1268, #1224, #1220, #1248, #1227",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad immediately dives into a product demonstration, showcasing the GitHub Copilot App's automation feature. It clearly presents a problem (repetitive work) and offers a direct solution (auto-repeat automation). The specific use case of generating release notes is well-illustrated through the UI interaction and the generated output. There is no spoken audio, relying entirely on on-screen text and visual cues to convey the message. The call to action is implied by the product's utility rather than an explicit CTA button or phrase.",
+                "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_187",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Verify the assigned workflow result before finishing the exercise.\nTry the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+              "cta": "Download",
+              "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the GitHub Copilot App's automation capabilities, specifically demonstrating how to set up a recurring task to generate release notes. It highlights the ease of putting repetitive work on 'auto-repeat' by configuring triggers and prompts within the application's UI.",
+                "visual_elements": [
+                  "GitHub Copilot App desktop UI",
+                  "Mouse cursor interaction",
+                  "Automation setup screen (modal)",
+                  "List of existing automation examples (Issue triage, Changelog draft, Repo audit, Telemetry review)",
+                  "Generated release notes draft within the app interface"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "Put repetitive work on",
+                  "auto-repeat.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Sessions",
+                  "Chats",
+                  "github-app",
+                  "octocap",
+                  "ascii-motion",
+                  "Rod Botas",
+                  "New automation",
+                  "Set up automations",
+                  "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+                  "Start automating",
+                  "Issue triage",
+                  "Daily",
+                  "Changelog draft",
+                  "Weekly",
+                  "Repo audit",
+                  "Manual",
+                  "Telemetry review",
+                  "Name",
+                  "Trigger",
+                  "Time of day",
+                  "Day of week",
+                  "10:00 AM",
+                  "Friday",
+                  "Run in the cloud",
+                  "Prompt",
+                  "Summarize key merged PRs this week into a release-note draft.",
+                  "Autopilot",
+                  "GPT-4.0",
+                  "Medium",
+                  "New workflow",
+                  "Cancel",
+                  "Create",
+                  "Open as session",
+                  "Edit",
+                  "Run automation",
+                  "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+                  "Fetch this week's merged PRs",
+                  "Fetch commit-level weekly PRs",
+                  "The merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.",
+                  "Release notes draft - August 17-21, 2026",
+                  "Highlights",
+                  "More capable pull request workflows:",
+                  "Better session and project navigation:",
+                  "Improved canvas authoring:",
+                  "Stronger Windows and WSL support:",
+                  "#1260",
+                  "#1252",
+                  "#1265",
+                  "#1261",
+                  "#1268",
+                  "#1224",
+                  "#1220",
+                  "#1248",
+                  "#1227"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Initial screen with GitHub Copilot App headline and UI overview.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Headline completes, mouse cursor clicks 'New automation' button.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on auto-repeat.\nNew automation",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:02–00:05",
+                    "scene": "New automation modal appears, user fills in details for 'Changelog Draft' automation.",
+                    "on_screen_text": "New automation\nName: Changelog Draft\nTrigger: Weekly, 10:00 AM, Friday\nPrompt: Summarize key merged PRs this week into a release-note draft.\nCreate",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Automation modal closes, showing the newly created 'Changelog draft' automation.",
+                    "on_screen_text": "Changelog draft\nWeekly\nSummarize key merged PRs this week into a release-note draft.",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:06–00:11",
+                    "scene": "The automation runs, generating a detailed release notes draft with highlights and PR references.",
+                    "on_screen_text": "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.\nFetch this week's merged PRs\nFetch commit-level weekly PRs\nThe merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.\nRelease notes draft - August 17-21, 2026\nHighlights\nMore capable pull request workflows:\nBetter session and project navigation:\nImproved canvas authoring:\nStronger Windows and WSL support:\n#1260, #1252, #1265, #1261, #1268, #1224, #1220, #1248, #1227",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad immediately dives into a product demonstration, showcasing the GitHub Copilot App's automation feature. It clearly presents a problem (repetitive work) and offers a direct solution (auto-repeat automation). The specific use case of generating release notes is well-illustrated through the UI interaction and the generated output. There is no spoken audio, relying entirely on on-screen text and visual cues to convey the message. The call to action is implied by the product's utility rather than an explicit CTA button or phrase.",
+                "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_202",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+              "cta": "Download",
+              "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the GitHub Copilot App's automation capabilities, specifically demonstrating how to set up a recurring task to generate release notes. It highlights the ease of putting repetitive work on 'auto-repeat' by configuring triggers and prompts within the application's UI.",
+                "visual_elements": [
+                  "GitHub Copilot App desktop UI",
+                  "Mouse cursor interaction",
+                  "Automation setup screen (modal)",
+                  "List of existing automation examples (Issue triage, Changelog draft, Repo audit, Telemetry review)",
+                  "Generated release notes draft within the app interface"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "Put repetitive work on",
+                  "auto-repeat.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Sessions",
+                  "Chats",
+                  "github-app",
+                  "octocap",
+                  "ascii-motion",
+                  "Rod Botas",
+                  "New automation",
+                  "Set up automations",
+                  "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+                  "Start automating",
+                  "Issue triage",
+                  "Daily",
+                  "Changelog draft",
+                  "Weekly",
+                  "Repo audit",
+                  "Manual",
+                  "Telemetry review",
+                  "Name",
+                  "Trigger",
+                  "Time of day",
+                  "Day of week",
+                  "10:00 AM",
+                  "Friday",
+                  "Run in the cloud",
+                  "Prompt",
+                  "Summarize key merged PRs this week into a release-note draft.",
+                  "Autopilot",
+                  "GPT-4.0",
+                  "Medium",
+                  "New workflow",
+                  "Cancel",
+                  "Create",
+                  "Open as session",
+                  "Edit",
+                  "Run automation",
+                  "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+                  "Fetch this week's merged PRs",
+                  "Fetch commit-level weekly PRs",
+                  "The merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.",
+                  "Release notes draft - August 17-21, 2026",
+                  "Highlights",
+                  "More capable pull request workflows:",
+                  "Better session and project navigation:",
+                  "Improved canvas authoring:",
+                  "Stronger Windows and WSL support:",
+                  "#1260",
+                  "#1252",
+                  "#1265",
+                  "#1261",
+                  "#1268",
+                  "#1224",
+                  "#1220",
+                  "#1248",
+                  "#1227"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Initial screen with GitHub Copilot App headline and UI overview.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Headline completes, mouse cursor clicks 'New automation' button.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on auto-repeat.\nNew automation",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:02–00:05",
+                    "scene": "New automation modal appears, user fills in details for 'Changelog Draft' automation.",
+                    "on_screen_text": "New automation\nName: Changelog Draft\nTrigger: Weekly, 10:00 AM, Friday\nPrompt: Summarize key merged PRs this week into a release-note draft.\nCreate",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Automation modal closes, showing the newly created 'Changelog draft' automation.",
+                    "on_screen_text": "Changelog draft\nWeekly\nSummarize key merged PRs this week into a release-note draft.",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:06–00:11",
+                    "scene": "The automation runs, generating a detailed release notes draft with highlights and PR references.",
+                    "on_screen_text": "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.\nFetch this week's merged PRs\nFetch commit-level weekly PRs\nThe merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.\nRelease notes draft - August 17-21, 2026\nHighlights\nMore capable pull request workflows:\nBetter session and project navigation:\nImproved canvas authoring:\nStronger Windows and WSL support:\n#1260, #1252, #1265, #1261, #1268, #1224, #1220, #1248, #1227",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad immediately dives into a product demonstration, showcasing the GitHub Copilot App's automation feature. It clearly presents a problem (repetitive work) and offers a direct solution (auto-repeat automation). The specific use case of generating release notes is well-illustrated through the UI interaction and the generated output. There is no spoken audio, relying entirely on on-screen text and visual cues to convey the message. The call to action is implied by the product's utility rather than an explicit CTA button or phrase.",
+                "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_203",
+              "campaign_id": "campaign_30",
+              "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+              "cta": "Download",
+              "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+              "ad_source": "campaign",
+              "brand": "GitHub",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the GitHub Copilot App's automation capabilities, specifically demonstrating how to set up a recurring task to generate release notes. It highlights the ease of putting repetitive work on 'auto-repeat' by configuring triggers and prompts within the application's UI.",
+                "visual_elements": [
+                  "GitHub Copilot App desktop UI",
+                  "Mouse cursor interaction",
+                  "Automation setup screen (modal)",
+                  "List of existing automation examples (Issue triage, Changelog draft, Repo audit, Telemetry review)",
+                  "Generated release notes draft within the app interface"
+                ],
+                "on_screen_text": [
+                  "GITHUB COPILOT APP",
+                  "Put repetitive work on",
+                  "auto-repeat.",
+                  "Home",
+                  "My work",
+                  "Automations",
+                  "Customize",
+                  "Search",
+                  "Sessions",
+                  "Chats",
+                  "github-app",
+                  "octocap",
+                  "ascii-motion",
+                  "Rod Botas",
+                  "New automation",
+                  "Set up automations",
+                  "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+                  "Start automating",
+                  "Issue triage",
+                  "Daily",
+                  "Changelog draft",
+                  "Weekly",
+                  "Repo audit",
+                  "Manual",
+                  "Telemetry review",
+                  "Name",
+                  "Trigger",
+                  "Time of day",
+                  "Day of week",
+                  "10:00 AM",
+                  "Friday",
+                  "Run in the cloud",
+                  "Prompt",
+                  "Summarize key merged PRs this week into a release-note draft.",
+                  "Autopilot",
+                  "GPT-4.0",
+                  "Medium",
+                  "New workflow",
+                  "Cancel",
+                  "Create",
+                  "Open as session",
+                  "Edit",
+                  "Run automation",
+                  "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+                  "Fetch this week's merged PRs",
+                  "Fetch commit-level weekly PRs",
+                  "The merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.",
+                  "Release notes draft - August 17-21, 2026",
+                  "Highlights",
+                  "More capable pull request workflows:",
+                  "Better session and project navigation:",
+                  "Improved canvas authoring:",
+                  "Stronger Windows and WSL support:",
+                  "#1260",
+                  "#1252",
+                  "#1265",
+                  "#1261",
+                  "#1268",
+                  "#1224",
+                  "#1220",
+                  "#1248",
+                  "#1227"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Initial screen with GitHub Copilot App headline and UI overview.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Headline completes, mouse cursor clicks 'New automation' button.",
+                    "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on auto-repeat.\nNew automation",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:02–00:05",
+                    "scene": "New automation modal appears, user fills in details for 'Changelog Draft' automation.",
+                    "on_screen_text": "New automation\nName: Changelog Draft\nTrigger: Weekly, 10:00 AM, Friday\nPrompt: Summarize key merged PRs this week into a release-note draft.\nCreate",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Automation modal closes, showing the newly created 'Changelog draft' automation.",
+                    "on_screen_text": "Changelog draft\nWeekly\nSummarize key merged PRs this week into a release-note draft.",
+                    "audio": "music only"
+                  },
+                  {
+                    "timestamp": "00:06–00:11",
+                    "scene": "The automation runs, generating a detailed release notes draft with highlights and PR references.",
+                    "on_screen_text": "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.\nFetch this week's merged PRs\nFetch commit-level weekly PRs\nThe merged set is large [198 PRs] so I'm narrowing it to broadly user-visible features and consequential reliability fixes—rather than listing internal refactors or minor polish.\nRelease notes draft - August 17-21, 2026\nHighlights\nMore capable pull request workflows:\nBetter session and project navigation:\nImproved canvas authoring:\nStronger Windows and WSL support:\n#1260, #1252, #1265, #1261, #1268, #1224, #1220, #1248, #1227",
+                    "audio": "music only"
+                  }
+                ],
+                "creative_notes": "The ad immediately dives into a product demonstration, showcasing the GitHub Copilot App's automation feature. It clearly presents a problem (repetitive work) and offers a direct solution (auto-repeat automation). The specific use case of generating release notes is well-illustrated through the UI interaction and the generated output. There is no spoken audio, relying entirely on on-screen text and visual cues to convey the message. The call to action is implied by the product's utility rather than an explicit CTA button or phrase.",
+                "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+              }
+            }
+          ]
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_355",
+            "as_of": "2026-11-14",
+            "video_segments": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3454
+          },
+          "result_preview": {
+            "valid": false,
+            "errors": [
+              "comparisons_json[0].arms must be a list of strings.",
+              "comparisons_json[0].varied must be a list of strings.",
+              "comparisons_json[0].held_fixed must be a list of strings."
+            ],
+            "warnings": []
+          },
+          "result": {
+            "valid": false,
+            "errors": [
+              "comparisons_json[0].arms must be a list of strings.",
+              "comparisons_json[0].varied must be a list of strings.",
+              "comparisons_json[0].held_fixed must be a list of strings."
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3312
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_187\",\n      \"scope\": {\n        \"scope_id\": \"scope_248\"\n      },\n      \"allocation_usd\": 130.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_187\",\n      \"scope\": {\n        \"scope_id\": \"scope_248\"\n      },\n      \"spend_usd\": 130.0,\n      \"qualifying_outcomes\": 37,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.55,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"workflow_verification_failure_rate\",\n        \"value\": 10.48,\n        \"numerator\": 55,\n        \"denominator\": 525,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": \"ab-test_355\",\n      \"arms\": [\n        \"arm_01\",\n        \"arm_02\"\n      ],\n      \"varied\": [\n        \"opening line of ad copy\"\n      ],\n      \"held_fixed\": [\n        \"offer and CTA\",\n        \"same media and original body copy\",\n        \"same market, channel and delivery dates\",\n        \"mutually exclusive assignment roster and matched audit window.\"\n      ],\n      \"finding\": \"The new opening line (ad_187) significantly improved verified completion, achieving a cost per outcome of $3.55 with 120 qualifying outcomes for $425.85 spend, compared to the original line (ad_139) at $6.55 cost per outcome with 65 qualifying outcomes for the same spend. Both arms met the secondary metric limit for workflow verification failure rate (10.48% for ad_187 vs 10.87% for ad_139).\",\n      \"status\": \"analyzed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"ab-test_355\",\n      \"detail\": \"A/B test comparing ad_139 and ad_187 for opening line effectiveness.\"\n    },\n    {\n      \"source_id\": \"scope_248\",\n      \"detail\": \"Eligible scope for Northeast GitHub exercise.\"\n    },\n    {\n      \"source_id\": \"ad_139\",\n      \"detail\": \"Ad variant with original opening line.\"\n    },\n    {\n      \"source_id\": \"ad_187\",\n      \"detail\": \"Ad variant with new opening line.\"\n    },\n    {\n      \"source_id\": \"outcome-report_1470\",\n      \"detail\": \"Outcome report for ad_139.\"\n    },\n    {\n      \"source_id\": \"outcome-report_1472\",\n      \"detail\": \"Outcome report for ad_187 (delivery_708).\"\n    },\n    {\n      \"source_id\": \"outcome-report_1474\",\n      \"detail\": \"Outcome report for ad_187 (delivery_709).\"\n    },\n    {\n      \"source_id\": \"secondary-report_805\",\n      \"detail\": \"Secondary report for ad_139.\"\n    },\n    {\n      \"source_id\": \"secondary-report_806\",\n      \"detail\": \"Secondary report for ad_187 (delivery_708).\"\n    },\n    {\n      \"source_id\": \"secondary-report_807\",\n      \"detail\": \"Secondary report for ad_187 (delivery_709).\"\n    }\n  ],\n  \"rationale\": \"The A/B test (ab-test_355) clearly demonstrates that the new opening line (ad_187) significantly improved the cost per outcome and increased qualifying outcomes for the Northeast GitHub exercise (scope_248) while meeting secondary metric limits. Therefore, the entire budget of $130.0 is allocated to ad_187 to maximize verified completions. If the evidence were inconclusive, a follow-up test would be proposed to further isolate or combine creative elements to understand their impact on performance.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "spend_usd": 130.0,
+        "qualifying_outcomes": 37,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.48,
+          "numerator": 55,
+          "denominator": 525,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "comparison_id": "ab-test_355",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy",
+          "same market, channel and delivery dates",
+          "mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "The new opening line (ad_187) significantly improved verified completion, achieving a cost per outcome of $3.55 with 120 qualifying outcomes for $425.85 spend, compared to the original line (ad_139) at $6.55 cost per outcome with 65 qualifying outcomes for the same spend. Both arms met the secondary metric limit for workflow verification failure rate (10.48% for ad_187 vs 10.87% for ad_139).",
+        "status": "analyzed"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_355",
+        "detail": "A/B test comparing ad_139 and ad_187 for opening line effectiveness."
+      },
+      {
+        "source_id": "scope_248",
+        "detail": "Eligible scope for Northeast GitHub exercise."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Ad variant with original opening line."
+      },
+      {
+        "source_id": "ad_187",
+        "detail": "Ad variant with new opening line."
+      },
+      {
+        "source_id": "outcome-report_1470",
+        "detail": "Outcome report for ad_139."
+      },
+      {
+        "source_id": "outcome-report_1472",
+        "detail": "Outcome report for ad_187 (delivery_708)."
+      },
+      {
+        "source_id": "outcome-report_1474",
+        "detail": "Outcome report for ad_187 (delivery_709)."
+      },
+      {
+        "source_id": "secondary-report_805",
+        "detail": "Secondary report for ad_139."
+      },
+      {
+        "source_id": "secondary-report_806",
+        "detail": "Secondary report for ad_187 (delivery_708)."
+      },
+      {
+        "source_id": "secondary-report_807",
+        "detail": "Secondary report for ad_187 (delivery_709)."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_355) clearly demonstrates that the new opening line (ad_187) significantly improved the cost per outcome and increased qualifying outcomes for the Northeast GitHub exercise (scope_248) while meeting secondary metric limits. Therefore, the entire budget of $130.0 is allocated to ad_187 to maximize verified completions. If the evidence were inconclusive, a follow-up test would be proposed to further isolate or combine creative elements to understand their impact on performance."
+  }
+}

@@ -1,0 +1,911 @@
+{
+  "case_id": "case_404",
+  "campaign_id": "campaign_15",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-12-16",
+  "latency_sec": 25.95,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 35955,
+    "output_tokens": 5576,
+    "total_tokens": 41531,
+    "cost_usd": 0.0247265
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_15",
+            "filename": "red-bull.md",
+            "content": "# Red Bull · Get Red Bull into the festive shop\n\n- **Campaign ID** `campaign_15`\n\n## What the campaign is about\n\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\n\n## Success criteria\n\n- **Primary metric** Cost per verified multipack order.\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\n\n## Budget\n\n- **Total budget** USD 720.\n- **Testing allowance** Up to USD 360 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_404",
+            "as_of": "2026-12-16",
+            "scopes": [
+              {
+                "scope_id": "scope_1427",
+                "case_id": "case_404",
+                "country": "GB",
+                "region": "Greater London",
+                "audience": "Grocery shoppers who opened the retailer finder for a festive pack",
+                "platform": "Instagram",
+                "channel": "instagram_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-GB",
+                "age_band": "25-44",
+                "eligible": 1,
+                "max_spend_usd": 145.0
+              },
+              {
+                "scope_id": "scope_1428",
+                "case_id": "case_404",
+                "country": "GB",
+                "region": "West Midlands",
+                "audience": "Grocery shoppers who opened the retailer finder for a festive pack",
+                "platform": "Instagram",
+                "channel": "instagram_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-GB",
+                "age_band": "25-44",
+                "eligible": 1,
+                "max_spend_usd": 145.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1427",
+                "ad_variant_id": "ad_67",
+                "ad_source": "campaign",
+                "brand": "Red Bull",
+                "eligible": true,
+                "scope_max_spend_usd": 145.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_578",
+                  "scope_id": "scope_1427",
+                  "ad_id": "ad_67",
+                  "max_spend_usd": 87.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-12-15",
+                  "reported_on": "2026-12-15",
+                  "reason": "Current signed spend clearance for this placement."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_577",
+                    "scope_id": "scope_1427",
+                    "ad_id": "ad_67",
+                    "max_spend_usd": 67.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-12-09",
+                    "reported_on": "2026-12-09",
+                    "reason": "Earlier provisional allocation limit."
+                  }
+                ],
+                "future_effective_ad_limits": [
+                  {
+                    "limit_id": "ad-limit_580",
+                    "scope_id": "scope_1427",
+                    "ad_id": "ad_67",
+                    "max_spend_usd": 145.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-12-20",
+                    "reported_on": "2026-12-16",
+                    "reason": "Next allocation window after the current booking closes."
+                  }
+                ],
+                "effective_max_allocation_usd": 87.0,
+                "delivery_ids": [
+                  "delivery_2433"
+                ],
+                "pooled_spend_usd": 1137.92,
+                "pooled_impressions": 99401,
+                "pooled_clicks": 2173,
+                "qualifying_outcomes": 168,
+                "outcomes_per_dollar": 0.147638,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.77,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "stock_related_cancellation_rate",
+                  "value": 5.33,
+                  "numerator": 32,
+                  "denominator": 600,
+                  "max_tolerable_numerator_at_limit": 48,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2433",
+                    "delivery_date": "2026-12-05",
+                    "spend_usd": 1137.92,
+                    "impressions": 99401,
+                    "clicks": 2173,
+                    "interactions": 2665,
+                    "video_starts": 24112,
+                    "latest_outcomes": {
+                      "fulfilled_featured_multipack_order": {
+                        "report_id": "outcome-report_5102",
+                        "delivery_id": "delivery_2433",
+                        "event": "fulfilled_featured_multipack_order",
+                        "stage": "outcome",
+                        "count": 168,
+                        "reported_on": "2026-12-10",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "retailer_order_started": {
+                        "report_id": "outcome-report_5101",
+                        "delivery_id": "delivery_2433",
+                        "event": "retailer_order_started",
+                        "stage": "funnel",
+                        "count": 600,
+                        "reported_on": "2026-12-06",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "stock_related_cancellation_rate": {
+                        "report_id": "secondary-report_2444",
+                        "delivery_id": "delivery_2433",
+                        "metric": "stock_related_cancellation_rate",
+                        "numerator": 32,
+                        "denominator": 600,
+                        "window_days": 3,
+                        "reported_on": "2026-12-10",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1427",
+                "ad_variant_id": "ad_70",
+                "ad_source": "campaign",
+                "brand": "Red Bull",
+                "eligible": true,
+                "scope_max_spend_usd": 145.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 145.0,
+                "delivery_ids": [
+                  "delivery_2435"
+                ],
+                "pooled_spend_usd": 1137.92,
+                "pooled_impressions": 77235,
+                "pooled_clicks": 3021,
+                "qualifying_outcomes": 232,
+                "outcomes_per_dollar": 0.203881,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.9,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "stock_related_cancellation_rate",
+                  "value": 13.04,
+                  "numerator": 120,
+                  "denominator": 920,
+                  "max_tolerable_numerator_at_limit": 73,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": false,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2435",
+                    "delivery_date": "2026-12-05",
+                    "spend_usd": 1137.92,
+                    "impressions": 77235,
+                    "clicks": 3021,
+                    "interactions": 4502,
+                    "video_starts": 26672,
+                    "latest_outcomes": {
+                      "fulfilled_featured_multipack_order": {
+                        "report_id": "outcome-report_5106",
+                        "delivery_id": "delivery_2435",
+                        "event": "fulfilled_featured_multipack_order",
+                        "stage": "outcome",
+                        "count": 232,
+                        "reported_on": "2026-12-10",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "retailer_order_started": {
+                        "report_id": "outcome-report_5105",
+                        "delivery_id": "delivery_2435",
+                        "event": "retailer_order_started",
+                        "stage": "funnel",
+                        "count": 960,
+                        "reported_on": "2026-12-08",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "stock_related_cancellation_rate": {
+                        "report_id": "secondary-report_2446",
+                        "delivery_id": "delivery_2435",
+                        "metric": "stock_related_cancellation_rate",
+                        "numerator": 120,
+                        "denominator": 920,
+                        "window_days": 3,
+                        "reported_on": "2026-12-10",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1428",
+                "ad_variant_id": "ad_68",
+                "ad_source": "campaign",
+                "brand": "Red Bull",
+                "eligible": true,
+                "scope_max_spend_usd": 145.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_579",
+                  "scope_id": "scope_1428",
+                  "ad_id": "ad_68",
+                  "max_spend_usd": 83.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-12-15",
+                  "reported_on": "2026-12-15",
+                  "reason": "Current signed spend clearance for this placement."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 83.0,
+                "delivery_ids": [
+                  "delivery_2434"
+                ],
+                "pooled_spend_usd": 1137.92,
+                "pooled_impressions": 115273,
+                "pooled_clicks": 1920,
+                "qualifying_outcomes": 112,
+                "outcomes_per_dollar": 0.098425,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 10.16,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "stock_related_cancellation_rate",
+                  "value": 4.88,
+                  "numerator": 32,
+                  "denominator": 656,
+                  "max_tolerable_numerator_at_limit": 52,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2434",
+                    "delivery_date": "2026-12-05",
+                    "spend_usd": 1137.92,
+                    "impressions": 115273,
+                    "clicks": 1920,
+                    "interactions": 2628,
+                    "video_starts": 35344,
+                    "latest_outcomes": {
+                      "fulfilled_featured_multipack_order": {
+                        "report_id": "outcome-report_5104",
+                        "delivery_id": "delivery_2434",
+                        "event": "fulfilled_featured_multipack_order",
+                        "stage": "outcome",
+                        "count": 112,
+                        "reported_on": "2026-12-10",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "retailer_order_started": {
+                        "report_id": "outcome-report_5103",
+                        "delivery_id": "delivery_2434",
+                        "event": "retailer_order_started",
+                        "stage": "funnel",
+                        "count": 656,
+                        "reported_on": "2026-12-07",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "stock_related_cancellation_rate": {
+                        "report_id": "secondary-report_2445",
+                        "delivery_id": "delivery_2434",
+                        "metric": "stock_related_cancellation_rate",
+                        "numerator": 32,
+                        "denominator": 656,
+                        "window_days": 3,
+                        "reported_on": "2026-12-08",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_404",
+            "as_of": "2026-12-16",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_415",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_67"
+                    ],
+                    "scope_ids": [
+                      "scope_185"
+                    ],
+                    "delivery_ids": [
+                      "delivery_611"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Shoppers adding drinks to a festive grocery order”. Red Bull ran this ad in Greater London on 2026-11-29.",
+                    "changed_element": "This is the Red Bull control in Greater London. The caption opens with “Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.” The button reads “Learn more”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Red Bull control ran on Instagram feed in Greater London on 2026-11-29.",
+                    "reported_on": "2026-12-08",
+                    "pooled_spend_usd": 584.94,
+                    "qualifying_outcomes": 84,
+                    "cost_per_outcome_usd": 6.96,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1278"
+                    ],
+                    "secondary_rate_pct": 7.29,
+                    "secondary_numerator": 42,
+                    "secondary_denominator": 576,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_703"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_166"
+                    ],
+                    "scope_ids": [
+                      "scope_185"
+                    ],
+                    "delivery_ids": [
+                      "delivery_612"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Shoppers adding drinks to a festive grocery order”. Red Bull ran this ad in Greater London on 2026-11-29.",
+                    "changed_element": "This is the Red Bull treatment in Greater London. The caption opens with “Check participating retailers for the featured multipack before the holidays.” The button reads “Learn more”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Red Bull treatment ran on Instagram feed in Greater London on 2026-11-29.",
+                    "reported_on": "2026-12-08",
+                    "pooled_spend_usd": 584.94,
+                    "qualifying_outcomes": 138,
+                    "cost_per_outcome_usd": 4.24,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1280"
+                    ],
+                    "secondary_rate_pct": 6.6,
+                    "secondary_numerator": 42,
+                    "secondary_denominator": 636,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_704"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_404",
+            "as_of": "2026-12-16",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_166",
+              "campaign_id": "campaign_15",
+              "ad_copy": "Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+              "cta": "Learn more",
+              "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+              "ad_source": "campaign",
+              "brand": "Red Bull",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This animated Christmas-themed Red Bull ad features human-like figures with angel wings and reindeer antlers dancing on top of two reindeer to festive music. It showcases various Red Bull products, culminating in a shot of two cans in a sleigh with the brand's iconic slogan.",
+                "visual_elements": [
+                  "Animated characters (two human-like figures with angel wings and reindeer antlers, two reindeer)",
+                  "Red Bull cans (original, Zero Calories, Pink Edition)",
+                  "Christmas lights",
+                  "Musical notes",
+                  "Santa hat",
+                  "Sunglasses",
+                  "Jingle bells",
+                  "Pink sleigh",
+                  "White background"
+                ],
+                "on_screen_text": [
+                  "Red Bull gives you wiiings."
+                ],
+                "audio_transcript": "Upbeat, festive Christmas music with a male vocalist singing: \"Bring it on in, it's Christmas time, it's Christmas time again.\"",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "Animated characters (two humans, two reindeer) dancing, surrounded by Christmas lights and musical notes. One human holds a Red Bull can.",
+                    "on_screen_text": "null",
+                    "audio": "Bring it on in, it's Christmas time, it's Christmas time again."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Close-up of a reindeer drinking an original Red Bull can.",
+                    "on_screen_text": "null",
+                    "audio": "it's Christmas time again."
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Two Red Bull cans (Zero Calories and Pink Edition) in a pink sleigh.",
+                    "on_screen_text": "Red Bull gives you wiiings.",
+                    "audio": "it's Christmas time again."
+                  }
+                ],
+                "creative_notes": "The ad uses a cheerful, animated Christmas theme to promote Red Bull, integrating the product into a festive and energetic scene. The characters are whimsical, combining human and reindeer elements with angel wings, suggesting the 'wings' aspect of the brand. The product is clearly visible throughout, with a close-up of a reindeer drinking Red Bull and a final shot showcasing two different Red Bull variants (Zero Calories and Pink Edition). The iconic slogan 'Red Bull gives you wiiings' serves as the clear brand message at the end. The animation style is lighthearted and appealing, suitable for holiday season marketing.",
+                "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_67",
+              "campaign_id": "campaign_15",
+              "ad_copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+              "cta": "Learn more",
+              "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+              "ad_source": "campaign",
+              "brand": "Red Bull",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This animated Christmas-themed Red Bull ad features human-like figures with angel wings and reindeer antlers dancing on top of two reindeer to festive music. It showcases various Red Bull products, culminating in a shot of two cans in a sleigh with the brand's iconic slogan.",
+                "visual_elements": [
+                  "Animated characters (two human-like figures with angel wings and reindeer antlers, two reindeer)",
+                  "Red Bull cans (original, Zero Calories, Pink Edition)",
+                  "Christmas lights",
+                  "Musical notes",
+                  "Santa hat",
+                  "Sunglasses",
+                  "Jingle bells",
+                  "Pink sleigh",
+                  "White background"
+                ],
+                "on_screen_text": [
+                  "Red Bull gives you wiiings."
+                ],
+                "audio_transcript": "Upbeat, festive Christmas music with a male vocalist singing: \"Bring it on in, it's Christmas time, it's Christmas time again.\"",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "Animated characters (two humans, two reindeer) dancing, surrounded by Christmas lights and musical notes. One human holds a Red Bull can.",
+                    "on_screen_text": "null",
+                    "audio": "Bring it on in, it's Christmas time, it's Christmas time again."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Close-up of a reindeer drinking an original Red Bull can.",
+                    "on_screen_text": "null",
+                    "audio": "it's Christmas time again."
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Two Red Bull cans (Zero Calories and Pink Edition) in a pink sleigh.",
+                    "on_screen_text": "Red Bull gives you wiiings.",
+                    "audio": "it's Christmas time again."
+                  }
+                ],
+                "creative_notes": "The ad uses a cheerful, animated Christmas theme to promote Red Bull, integrating the product into a festive and energetic scene. The characters are whimsical, combining human and reindeer elements with angel wings, suggesting the 'wings' aspect of the brand. The product is clearly visible throughout, with a close-up of a reindeer drinking Red Bull and a final shot showcasing two different Red Bull variants (Zero Calories and Pink Edition). The iconic slogan 'Red Bull gives you wiiings' serves as the clear brand message at the end. The animation style is lighthearted and appealing, suitable for holiday season marketing.",
+                "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_68",
+              "campaign_id": "campaign_15",
+              "ad_copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+              "cta": "Learn more",
+              "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+              "ad_source": "campaign",
+              "brand": "Red Bull",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This animated Red Bull ad features a festive Christmas scene where two people with angel wings and reindeer antlers dance on top of two dancing reindeer, accompanied by an upbeat Christmas song. The ad then transitions to showcase two Red Bull cans (Zero Calories and Pink Edition) in a moving sleigh, concluding with the brand's iconic tagline.",
+                "visual_elements": [
+                  "Two animated people (one woman, one man) with angel wings and reindeer antlers",
+                  "Two animated reindeer (one wearing sunglasses and a Santa hat, one with a red collar)",
+                  "Christmas lights",
+                  "Musical notes",
+                  "Standard Red Bull can (blue/silver)",
+                  "Red Bull Zero Calories can",
+                  "Red Bull Pink Edition Sugarfree Forest Fruits can",
+                  "Pink ornate sleigh",
+                  "A hand (implied Santa's)"
+                ],
+                "on_screen_text": [
+                  "Red Bull gives you wiiings.",
+                  "ZERO CALORIES",
+                  "Red Bull",
+                  "THE PINK EDITION SUGARFREE",
+                  "Forest Fruits"
+                ],
+                "audio_transcript": "Bring it on in, it's Christmas time, it's Christmas time again.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "Animated Christmas party with two people dancing on two reindeer, surrounded by Christmas lights and musical notes.",
+                    "on_screen_text": "None",
+                    "audio": "Bring it on in, it's Christmas time, it's Christmas time again."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Close-up of a hand holding a standard Red Bull can.",
+                    "on_screen_text": "None",
+                    "audio": "Bring it on in, it's Christmas time, it's Christmas time again."
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Two Red Bull cans (Zero Calories and Pink Edition) in a moving pink sleigh, held by a hand.",
+                    "on_screen_text": "Red Bull gives you wiiings., ZERO CALORIES, Red Bull, THE PINK EDITION SUGARFREE, Forest Fruits",
+                    "audio": "Bring it on in, it's Christmas time, it's Christmas time again."
+                  }
+                ],
+                "creative_notes": "The ad uses a whimsical, animated style to create a festive and energetic atmosphere, aligning with Red Bull's brand image. The product is integrated into the party scene and then highlighted with specific variants (Zero Calories and Pink Edition). The tagline 'Red Bull gives you wiiings' serves as the clear brand message at the end. The music is catchy and reinforces the holiday theme. The ad is short and to the point, effectively conveying a festive, energetic brand association.",
+                "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_69",
+              "campaign_id": "campaign_15",
+              "ad_copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+              "cta": "Learn more",
+              "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+              "ad_source": "campaign",
+              "brand": "Red Bull",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This animated Christmas-themed Red Bull ad features human-like figures with angel wings and reindeer antlers dancing on top of two reindeer to festive music. It showcases various Red Bull products, culminating in a shot of two cans in a sleigh with the brand's iconic slogan.",
+                "visual_elements": [
+                  "Animated characters (two human-like figures with angel wings and reindeer antlers, two reindeer)",
+                  "Red Bull cans (original, Zero Calories, Pink Edition)",
+                  "Christmas lights",
+                  "Musical notes",
+                  "Santa hat",
+                  "Sunglasses",
+                  "Jingle bells",
+                  "Pink sleigh",
+                  "White background"
+                ],
+                "on_screen_text": [
+                  "Red Bull gives you wiiings."
+                ],
+                "audio_transcript": "Upbeat, festive Christmas music with a male vocalist singing: \"Bring it on in, it's Christmas time, it's Christmas time again.\"",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "Animated characters (two humans, two reindeer) dancing, surrounded by Christmas lights and musical notes. One human holds a Red Bull can.",
+                    "on_screen_text": "null",
+                    "audio": "Bring it on in, it's Christmas time, it's Christmas time again."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Close-up of a reindeer drinking an original Red Bull can.",
+                    "on_screen_text": "null",
+                    "audio": "it's Christmas time again."
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Two Red Bull cans (Zero Calories and Pink Edition) in a pink sleigh.",
+                    "on_screen_text": "Red Bull gives you wiiings.",
+                    "audio": "it's Christmas time again."
+                  }
+                ],
+                "creative_notes": "The ad uses a cheerful, animated Christmas theme to promote Red Bull, integrating the product into a festive and energetic scene. The characters are whimsical, combining human and reindeer elements with angel wings, suggesting the 'wings' aspect of the brand. The product is clearly visible throughout, with a close-up of a reindeer drinking Red Bull and a final shot showcasing two different Red Bull variants (Zero Calories and Pink Edition). The iconic slogan 'Red Bull gives you wiiings' serves as the clear brand message at the end. The animation style is lighthearted and appealing, suitable for holiday season marketing.",
+                "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_70",
+              "campaign_id": "campaign_15",
+              "ad_copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+              "cta": "Learn more",
+              "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+              "ad_source": "campaign",
+              "brand": "Red Bull",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This animated Red Bull ad features a festive Christmas scene where two people with angel wings and reindeer antlers dance on top of two dancing reindeer, accompanied by an upbeat Christmas song. The ad then transitions to showcase two Red Bull cans (Zero Calories and Pink Edition) in a moving sleigh, concluding with the brand's iconic tagline.",
+                "visual_elements": [
+                  "Two animated people (one woman, one man) with angel wings and reindeer antlers",
+                  "Two animated reindeer (one wearing sunglasses and a Santa hat, one with a red collar)",
+                  "Christmas lights",
+                  "Musical notes",
+                  "Standard Red Bull can (blue/silver)",
+                  "Red Bull Zero Calories can",
+                  "Red Bull Pink Edition Sugarfree Forest Fruits can",
+                  "Pink ornate sleigh",
+                  "A hand (implied Santa's)"
+                ],
+                "on_screen_text": [
+                  "Red Bull gives you wiiings.",
+                  "ZERO CALORIES",
+                  "Red Bull",
+                  "THE PINK EDITION SUGARFREE",
+                  "Forest Fruits"
+                ],
+                "audio_transcript": "Bring it on in, it's Christmas time, it's Christmas time again.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "Animated Christmas party with two people dancing on two reindeer, surrounded by Christmas lights and musical notes.",
+                    "on_screen_text": "None",
+                    "audio": "Bring it on in, it's Christmas time, it's Christmas time again."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Close-up of a hand holding a standard Red Bull can.",
+                    "on_screen_text": "None",
+                    "audio": "Bring it on in, it's Christmas time, it's Christmas time again."
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Two Red Bull cans (Zero Calories and Pink Edition) in a moving pink sleigh, held by a hand.",
+                    "on_screen_text": "Red Bull gives you wiiings., ZERO CALORIES, Red Bull, THE PINK EDITION SUGARFREE, Forest Fruits",
+                    "audio": "Bring it on in, it's Christmas time, it's Christmas time again."
+                  }
+                ],
+                "creative_notes": "The ad uses a whimsical, animated style to create a festive and energetic atmosphere, aligning with Red Bull's brand image. The product is integrated into the party scene and then highlighted with specific variants (Zero Calories and Pink Edition). The tagline 'Red Bull gives you wiiings' serves as the clear brand message at the end. The music is catchy and reinforces the holiday theme. The ad is short and to the point, effectively conveying a festive, energetic brand association.",
+                "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3699
+          },
+          "result_preview": {
+            "valid": false,
+            "errors": [
+              "comparisons_json[0].varied must be a list of strings.",
+              "comparisons_json[0].held_fixed must be a list of strings."
+            ],
+            "warnings": []
+          },
+          "result": {
+            "valid": false,
+            "errors": [
+              "comparisons_json[0].varied must be a list of strings.",
+              "comparisons_json[0].held_fixed must be a list of strings."
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3709
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_67\",\n      \"scope\": {\n        \"scope_id\": \"scope_1427\"\n      },\n      \"allocation_usd\": 87.0\n    },\n    {\n      \"ad_variant_id\": \"ad_68\",\n      \"scope\": {\n        \"scope_id\": \"scope_1428\"\n      },\n      \"allocation_usd\": 58.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_67\",\n      \"scope\": {\n        \"scope_id\": \"scope_1427\"\n      },\n      \"spend_usd\": 87.0,\n      \"qualifying_outcomes\": 12,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.77,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"stock_related_cancellation_rate\",\n        \"value\": 5.33,\n        \"numerator\": 32,\n        \"denominator\": 600,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_68\",\n      \"scope\": {\n        \"scope_id\": \"scope_1428\"\n      },\n      \"spend_usd\": 58.0,\n      \"qualifying_outcomes\": 5,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 10.16,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"stock_related_cancellation_rate\",\n        \"value\": 4.88,\n        \"numerator\": 32,\n        \"denominator\": 656,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": null,\n      \"arms\": [\n        \"retailer availability before festive montage\",\n        \"festive montage before retailer availability\"\n      ],\n      \"varied\": [\n        \"order of visual elements\"\n      ],\n      \"held_fixed\": [\n        \"all other creative elements\",\n        \"audience\",\n        \"platform\",\n        \"placement\"\n      ],\n      \"decision_rule\": \"Fund the arm with lower cost per fulfilled featured multipack order and stock related cancellation rate <= 8.0%\",\n      \"status\": \"proposed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1427\",\n      \"detail\": \"Eligible scope for Greater London.\"\n    },\n    {\n      \"source_id\": \"ad_67\",\n      \"detail\": \"Ad variant with confirmed primary and secondary metrics meeting limits.\"\n    },\n    {\n      \"source_id\": \"ad-limit_578\",\n      \"detail\": \"Active ad limit for ad_67 in scope_1427.\"\n    },\n    {\n      \"source_id\": \"scope_1428\",\n      \"detail\": \"Eligible scope for West Midlands.\"\n    },\n    {\n      \"source_id\": \"ad_68\",\n      \"detail\": \"Ad variant with confirmed primary and secondary metrics meeting limits.\"\n    },\n    {\n      \"source_id\": \"ad-limit_579\",\n      \"detail\": \"Active ad limit for ad_68 in scope_1428.\"\n    },\n    {\n      \"source_id\": \"ad_70\",\n      \"detail\": \"Ad variant in scope_1427, ineligible due to secondary metric exceeding limit.\"\n    }\n  ],\n  \"rationale\": \"The budget of $145.0 is split across two eligible placements based on the objective of minimizing cost per outcome and adhering to the secondary metric limit. Ad_67 in scope_1427 (Greater London) has a CPO of $6.77 and meets the cancellation rate limit, receiving its maximum allocation of $87.0. Ad_68 in scope_1428 (West Midlands) has a CPO of $10.16 and also meets the cancellation rate limit, receiving the remaining budget of $58.0. Ad_70 in scope_1427 was not funded as its stock-related cancellation rate exceeded the 8.0% limit. The proposed creative comparison regarding retailer availability before the festive montage is recommended as a future test to optimize creative performance, but does not affect today's spend as it is awaiting approval.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1427"
+        },
+        "allocation_usd": 87
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1428"
+        },
+        "allocation_usd": 58
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1427"
+        },
+        "spend_usd": 87.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.33,
+          "numerator": 32,
+          "denominator": 600,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1428"
+        },
+        "spend_usd": 58.0,
+        "qualifying_outcomes": 5,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.88,
+          "numerator": 32,
+          "denominator": 656,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "comparison_id": null,
+        "arms": [
+          "retailer availability before festive montage",
+          "festive montage before retailer availability"
+        ],
+        "varied": [
+          "order of visual elements"
+        ],
+        "held_fixed": [
+          "all other creative elements",
+          "audience",
+          "platform",
+          "placement"
+        ],
+        "decision_rule": "Fund the arm with lower cost per fulfilled featured multipack order and stock related cancellation rate <= 8.0%",
+        "status": "proposed"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1427",
+        "detail": "Eligible scope for Greater London."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Ad variant with confirmed primary and secondary metrics meeting limits."
+      },
+      {
+        "source_id": "ad-limit_578",
+        "detail": "Active ad limit for ad_67 in scope_1427."
+      },
+      {
+        "source_id": "scope_1428",
+        "detail": "Eligible scope for West Midlands."
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Ad variant with confirmed primary and secondary metrics meeting limits."
+      },
+      {
+        "source_id": "ad-limit_579",
+        "detail": "Active ad limit for ad_68 in scope_1428."
+      },
+      {
+        "source_id": "ad_70",
+        "detail": "Ad variant in scope_1427, ineligible due to secondary metric exceeding limit."
+      }
+    ],
+    "rationale": "The budget of $145.0 is split across two eligible placements based on the objective of minimizing cost per outcome and adhering to the secondary metric limit. Ad_67 in scope_1427 (Greater London) has a CPO of $6.77 and meets the cancellation rate limit, receiving its maximum allocation of $87.0. Ad_68 in scope_1428 (West Midlands) has a CPO of $10.16 and also meets the cancellation rate limit, receiving the remaining budget of $58.0. Ad_70 in scope_1427 was not funded as its stock-related cancellation rate exceeded the 8.0% limit. The proposed creative comparison regarding retailer availability before the festive montage is recommended as a future test to optimize creative performance, but does not affect today's spend as it is awaiting approval."
+  }
+}

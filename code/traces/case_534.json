@@ -1,0 +1,897 @@
+{
+  "case_id": "case_534",
+  "campaign_id": "campaign_28",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-08-29",
+  "latency_sec": 14.68,
+  "usage": {
+    "calls": 2,
+    "input_tokens": 12628,
+    "output_tokens": 2828,
+    "total_tokens": 15456,
+    "cost_usd": 0.010858399999999999
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_28",
+            "filename": "linkedin.md",
+            "content": "# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\n\n- **Campaign ID** `campaign_28`\n\n## What the campaign is about\n\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first campaign published.\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\n\n## Budget\n\n- **Total budget** USD 510.\n- **Testing allowance** Up to USD 250 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_534",
+            "as_of": "2026-08-29",
+            "scopes": [
+              {
+                "scope_id": "scope_1330",
+                "case_id": "case_534",
+                "country": "US",
+                "region": "Texas",
+                "audience": "New advertiser teams preparing a first sandbox campaign",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              },
+              {
+                "scope_id": "scope_1331",
+                "case_id": "case_534",
+                "country": "US",
+                "region": "Texas",
+                "audience": "New advertiser teams preparing a first sandbox campaign",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 120.0
+              },
+              {
+                "scope_id": "scope_1332",
+                "case_id": "case_534",
+                "country": "US",
+                "region": "New York",
+                "audience": "New advertiser teams preparing a first sandbox campaign",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1330",
+                "ad_variant_id": "ad_131",
+                "ad_source": "campaign",
+                "brand": "LinkedIn",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_2308"
+                ],
+                "pooled_spend_usd": 641.2,
+                "pooled_impressions": 57505,
+                "pooled_clicks": 1090,
+                "qualifying_outcomes": null,
+                "outcomes_per_dollar": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": null,
+                  "unit": "USD",
+                  "status": "unavailable",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_sandbox_publish_failure_rate",
+                  "value": null,
+                  "numerator": null,
+                  "denominator": null,
+                  "max_tolerable_numerator_at_limit": null,
+                  "unit": "percent",
+                  "status": "unavailable",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": null,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2308",
+                    "delivery_date": "2026-07-28",
+                    "spend_usd": 641.2,
+                    "impressions": 57505,
+                    "clicks": 1090,
+                    "interactions": 2075,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "landing_page_session": {
+                        "report_id": "outcome-report_4849",
+                        "delivery_id": "delivery_2308",
+                        "event": "landing_page_session",
+                        "stage": "funnel",
+                        "count": 5315,
+                        "reported_on": "2026-07-29",
+                        "settles_on": null,
+                        "measurement_definition": "Session denominator for this dashboard. The final day is incomplete."
+                      },
+                      "landing_engaged_session": {
+                        "report_id": "outcome-report_4848",
+                        "delivery_id": "delivery_2308",
+                        "event": "landing_engaged_session",
+                        "stage": "funnel",
+                        "count": 185,
+                        "reported_on": "2026-07-29",
+                        "settles_on": null,
+                        "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-07-22 through 2026-07-28."
+                      }
+                    },
+                    "latest_secondary": {}
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1331",
+                "ad_variant_id": "ad_131",
+                "ad_source": "campaign",
+                "brand": "LinkedIn",
+                "eligible": true,
+                "scope_max_spend_usd": 120.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 120.0,
+                "delivery_ids": [
+                  "delivery_2305"
+                ],
+                "pooled_spend_usd": 678.9,
+                "pooled_impressions": 54330,
+                "pooled_clicks": 720,
+                "qualifying_outcomes": 90,
+                "outcomes_per_dollar": 0.132567,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 7.54,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_sandbox_publish_failure_rate",
+                  "value": 8.33,
+                  "numerator": 20,
+                  "denominator": 240,
+                  "max_tolerable_numerator_at_limit": 24,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2305",
+                    "delivery_date": "2026-08-18",
+                    "spend_usd": 678.9,
+                    "impressions": 54330,
+                    "clicks": 720,
+                    "interactions": 980,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "verified_first_sandbox_campaign_published": {
+                        "report_id": "outcome-report_4842",
+                        "delivery_id": "delivery_2305",
+                        "event": "verified_first_sandbox_campaign_published",
+                        "stage": "outcome",
+                        "count": 90,
+                        "reported_on": "2026-08-22",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "sandbox_campaign_draft_created": {
+                        "report_id": "outcome-report_4841",
+                        "delivery_id": "delivery_2305",
+                        "event": "sandbox_campaign_draft_created",
+                        "stage": "funnel",
+                        "count": 240,
+                        "reported_on": "2026-08-21",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "outbound_click": {
+                        "report_id": "outcome-report_4847",
+                        "delivery_id": "delivery_2305",
+                        "event": "outbound_click",
+                        "stage": "funnel",
+                        "count": 720,
+                        "reported_on": "2026-08-19",
+                        "settles_on": null,
+                        "measurement_definition": "Paid outbound clicks. Reporting window 2026-08-12 through 2026-08-18."
+                      }
+                    },
+                    "latest_secondary": {
+                      "first_sandbox_publish_failure_rate": {
+                        "report_id": "secondary-report_2323",
+                        "delivery_id": "delivery_2305",
+                        "metric": "first_sandbox_publish_failure_rate",
+                        "numerator": 20,
+                        "denominator": 240,
+                        "window_days": 3,
+                        "reported_on": "2026-08-22",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1331",
+                "ad_variant_id": "ad_132",
+                "ad_source": "campaign",
+                "brand": "LinkedIn",
+                "eligible": true,
+                "scope_max_spend_usd": 120.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 120.0,
+                "delivery_ids": [
+                  "delivery_2306"
+                ],
+                "pooled_spend_usd": 678.9,
+                "pooled_impressions": 48207,
+                "pooled_clicks": 949,
+                "qualifying_outcomes": 70,
+                "outcomes_per_dollar": 0.103108,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 9.7,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_sandbox_publish_failure_rate",
+                  "value": 7.69,
+                  "numerator": 20,
+                  "denominator": 260,
+                  "max_tolerable_numerator_at_limit": 26,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2306",
+                    "delivery_date": "2026-08-18",
+                    "spend_usd": 678.9,
+                    "impressions": 48207,
+                    "clicks": 949,
+                    "interactions": 1368,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "verified_first_sandbox_campaign_published": {
+                        "report_id": "outcome-report_4844",
+                        "delivery_id": "delivery_2306",
+                        "event": "verified_first_sandbox_campaign_published",
+                        "stage": "outcome",
+                        "count": 70,
+                        "reported_on": "2026-08-22",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "sandbox_campaign_draft_created": {
+                        "report_id": "outcome-report_4843",
+                        "delivery_id": "delivery_2306",
+                        "event": "sandbox_campaign_draft_created",
+                        "stage": "funnel",
+                        "count": 260,
+                        "reported_on": "2026-08-21",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "first_sandbox_publish_failure_rate": {
+                        "report_id": "secondary-report_2324",
+                        "delivery_id": "delivery_2306",
+                        "metric": "first_sandbox_publish_failure_rate",
+                        "numerator": 20,
+                        "denominator": 260,
+                        "window_days": 3,
+                        "reported_on": "2026-08-25",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1332",
+                "ad_variant_id": "ad_132",
+                "ad_source": "campaign",
+                "brand": "LinkedIn",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_2307"
+                ],
+                "pooled_spend_usd": 799.6,
+                "pooled_impressions": 41330,
+                "pooled_clicks": 1274,
+                "qualifying_outcomes": 140,
+                "outcomes_per_dollar": 0.175088,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.71,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_sandbox_publish_failure_rate",
+                  "value": 8.0,
+                  "numerator": 38,
+                  "denominator": 475,
+                  "max_tolerable_numerator_at_limit": 47,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2307",
+                    "delivery_date": "2026-07-21",
+                    "spend_usd": 799.6,
+                    "impressions": 41330,
+                    "clicks": 1274,
+                    "interactions": 1584,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "verified_first_sandbox_campaign_published": {
+                        "report_id": "outcome-report_4846",
+                        "delivery_id": "delivery_2307",
+                        "event": "verified_first_sandbox_campaign_published",
+                        "stage": "outcome",
+                        "count": 140,
+                        "reported_on": "2026-07-25",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "sandbox_campaign_draft_created": {
+                        "report_id": "outcome-report_4845",
+                        "delivery_id": "delivery_2307",
+                        "event": "sandbox_campaign_draft_created",
+                        "stage": "funnel",
+                        "count": 475,
+                        "reported_on": "2026-07-22",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "first_sandbox_publish_failure_rate": {
+                        "report_id": "secondary-report_2325",
+                        "delivery_id": "delivery_2307",
+                        "metric": "first_sandbox_publish_failure_rate",
+                        "numerator": 38,
+                        "denominator": 475,
+                        "window_days": 3,
+                        "reported_on": "2026-07-24",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_534",
+            "as_of": "2026-08-29",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_565",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_131"
+                    ],
+                    "scope_ids": [
+                      "scope_239"
+                    ],
+                    "delivery_ids": [
+                      "delivery_693"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Main control delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.",
+                    "changed_element": "The incumbent retains the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+                    "reported_on": "2026-08-28",
+                    "pooled_spend_usd": 615.9,
+                    "qualifying_outcomes": 55,
+                    "cost_per_outcome_usd": 11.2,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1442"
+                    ],
+                    "secondary_rate_pct": 8.89,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 315,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_791"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_184"
+                    ],
+                    "scope_ids": [
+                      "scope_239"
+                    ],
+                    "delivery_ids": [
+                      "delivery_694",
+                      "delivery_695"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "First treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.",
+                    "changed_element": "The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+                    "reported_on": "2026-08-28",
+                    "pooled_spend_usd": 615.9,
+                    "qualifying_outcomes": 110,
+                    "cost_per_outcome_usd": 5.6,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1444",
+                      "outcome-report_1446"
+                    ],
+                    "secondary_rate_pct": 8.77,
+                    "secondary_numerator": 50,
+                    "secondary_denominator": 570,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_792",
+                      "secondary-report_793"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_58",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_131"
+                    ],
+                    "scope_ids": [
+                      "scope_241"
+                    ],
+                    "delivery_ids": [
+                      "delivery_697"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Main control delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.",
+                    "changed_element": "The incumbent retains the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+                    "reported_on": "2026-08-28",
+                    "pooled_spend_usd": 615.9,
+                    "qualifying_outcomes": 55,
+                    "cost_per_outcome_usd": 11.2,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1450"
+                    ],
+                    "secondary_rate_pct": 8.89,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 315,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_795"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_184"
+                    ],
+                    "scope_ids": [
+                      "scope_241"
+                    ],
+                    "delivery_ids": [
+                      "delivery_698",
+                      "delivery_699"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "First treatment delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.",
+                    "changed_element": "The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+                    "reported_on": "2026-08-28",
+                    "pooled_spend_usd": 615.9,
+                    "qualifying_outcomes": null,
+                    "cost_per_outcome_usd": null,
+                    "outcome_status": "pending",
+                    "outcome_report_ids": [
+                      "outcome-report_5213",
+                      "outcome-report_5215"
+                    ],
+                    "secondary_rate_pct": 8.77,
+                    "secondary_numerator": 50,
+                    "secondary_denominator": 570,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_796",
+                      "secondary-report_797"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_534",
+            "as_of": "2026-08-29",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {},
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_131",
+              "campaign_id": "campaign_28",
+              "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+              "cta": "Learn More",
+              "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+              "ad_source": "campaign",
+              "brand": "LinkedIn",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad for LinkedIn features a man in a relaxed, yet somewhat contorted, position on a modern green chair, working on a laptop. The prominent text \"Cut the bull$pend.\" suggests a message about financial efficiency or avoiding unnecessary expenses. The ad aims to connect LinkedIn's services with smart spending in a professional context.",
+                "visual_elements": [
+                  "One Asian male, appearing to be in his 30s-40s, wearing a red sweater, collared shirt, dark pants, and dark shoes",
+                  "One dark-colored laptop, open and being used by the man",
+                  "One large, modern, curved, green upholstered lounge chair",
+                  "Background of a modern office or interior space with light walls, a window, and a wooden ceiling with exposed beams",
+                  "The man is positioned with his legs elevated on the chair, holding the laptop, creating a dynamic and slightly unusual composition"
+                ],
+                "on_screen_text": [
+                  "Cut the bull$pend.",
+                  "LinkedIn"
+                ],
+                "creative_notes": "The ad uses a clever play on words with \"bull$pend\" to visually emphasize the financial aspect of the message. The man's somewhat awkward yet focused posture adds a touch of relatable humor or intensity to the concept of cutting unnecessary spending. The white text is highly legible against the dark green chair, and the LinkedIn logo is clearly displayed, reinforcing brand identity. The overall aesthetic is modern and professional, aligning with LinkedIn's brand.",
+                "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_132",
+              "campaign_id": "campaign_28",
+              "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+              "cta": "Try the campaign exercise",
+              "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+              "ad_source": "campaign",
+              "brand": "LinkedIn",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a woman in an office setting, looking up with a slightly exasperated expression, surrounded by steam or smoke. The ad uses a clever wordplay headline to convey a message about reducing wasteful spending, branded by LinkedIn.",
+                "visual_elements": [
+                  "woman with light brown hair",
+                  "reddish-brown long-sleeved top",
+                  "long necklace",
+                  "white ceramic mug (1)",
+                  "glass flask with dark liquid (1)",
+                  "wooden tray (1)",
+                  "coffee beans",
+                  "small light-colored object on stone-like surface (1)",
+                  "steam/smoke",
+                  "office background with glass partitions",
+                  "faintly visible person in background"
+                ],
+                "on_screen_text": [
+                  "Cut the",
+                  "bull$pend.",
+                  "LinkedIn"
+                ],
+                "creative_notes": "The ad employs a strong visual metaphor with the steam/smoke and the somewhat elaborate coffee setup, possibly symbolizing 'hot air' or inefficient processes. The headline 'Cut the bull$pend.' uses a dollar sign for impactful wordplay, directly addressing wasteful spending. The woman's expression and upward gaze add a relatable, slightly exasperated human element to the message. The LinkedIn logo is prominently displayed, clearly associating the platform with the solution to 'bullspend'.",
+                "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_133",
+              "campaign_id": "campaign_28",
+              "ad_copy": "Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.",
+              "cta": "Learn More",
+              "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+              "ad_source": "campaign",
+              "brand": "LinkedIn",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad for LinkedIn features a man in a relaxed, yet somewhat contorted, position on a modern green chair, working on a laptop. The prominent text \"Cut the bull$pend.\" suggests a message about financial efficiency or avoiding unnecessary expenses. The ad aims to connect LinkedIn's services with smart spending in a professional context.",
+                "visual_elements": [
+                  "One Asian male, appearing to be in his 30s-40s, wearing a red sweater, collared shirt, dark pants, and dark shoes",
+                  "One dark-colored laptop, open and being used by the man",
+                  "One large, modern, curved, green upholstered lounge chair",
+                  "Background of a modern office or interior space with light walls, a window, and a wooden ceiling with exposed beams",
+                  "The man is positioned with his legs elevated on the chair, holding the laptop, creating a dynamic and slightly unusual composition"
+                ],
+                "on_screen_text": [
+                  "Cut the bull$pend.",
+                  "LinkedIn"
+                ],
+                "creative_notes": "The ad uses a clever play on words with \"bull$pend\" to visually emphasize the financial aspect of the message. The man's somewhat awkward yet focused posture adds a touch of relatable humor or intensity to the concept of cutting unnecessary spending. The white text is highly legible against the dark green chair, and the LinkedIn logo is clearly displayed, reinforcing brand identity. The overall aesthetic is modern and professional, aligning with LinkedIn's brand.",
+                "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_134",
+              "campaign_id": "campaign_28",
+              "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+              "cta": "Learn More",
+              "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+              "ad_source": "campaign",
+              "brand": "LinkedIn",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a woman in an office setting, looking up with a slightly exasperated expression, surrounded by steam or smoke. The ad uses a clever wordplay headline to convey a message about reducing wasteful spending, branded by LinkedIn.",
+                "visual_elements": [
+                  "woman with light brown hair",
+                  "reddish-brown long-sleeved top",
+                  "long necklace",
+                  "white ceramic mug (1)",
+                  "glass flask with dark liquid (1)",
+                  "wooden tray (1)",
+                  "coffee beans",
+                  "small light-colored object on stone-like surface (1)",
+                  "steam/smoke",
+                  "office background with glass partitions",
+                  "faintly visible person in background"
+                ],
+                "on_screen_text": [
+                  "Cut the",
+                  "bull$pend.",
+                  "LinkedIn"
+                ],
+                "creative_notes": "The ad employs a strong visual metaphor with the steam/smoke and the somewhat elaborate coffee setup, possibly symbolizing 'hot air' or inefficient processes. The headline 'Cut the bull$pend.' uses a dollar sign for impactful wordplay, directly addressing wasteful spending. The woman's expression and upward gaze add a relatable, slightly exasperated human element to the message. The LinkedIn logo is prominently displayed, clearly associating the platform with the solution to 'bullspend'.",
+                "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_184",
+              "campaign_id": "campaign_28",
+              "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+              "cta": "Learn More",
+              "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+              "ad_source": "campaign",
+              "brand": "LinkedIn",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad for LinkedIn features a man in a relaxed, yet somewhat contorted, position on a modern green chair, working on a laptop. The prominent text \"Cut the bull$pend.\" suggests a message about financial efficiency or avoiding unnecessary expenses. The ad aims to connect LinkedIn's services with smart spending in a professional context.",
+                "visual_elements": [
+                  "One Asian male, appearing to be in his 30s-40s, wearing a red sweater, collared shirt, dark pants, and dark shoes",
+                  "One dark-colored laptop, open and being used by the man",
+                  "One large, modern, curved, green upholstered lounge chair",
+                  "Background of a modern office or interior space with light walls, a window, and a wooden ceiling with exposed beams",
+                  "The man is positioned with his legs elevated on the chair, holding the laptop, creating a dynamic and slightly unusual composition"
+                ],
+                "on_screen_text": [
+                  "Cut the bull$pend.",
+                  "LinkedIn"
+                ],
+                "creative_notes": "The ad uses a clever play on words with \"bull$pend\" to visually emphasize the financial aspect of the message. The man's somewhat awkward yet focused posture adds a touch of relatable humor or intensity to the concept of cutting unnecessary spending. The white text is highly legible against the dark green chair, and the LinkedIn logo is clearly displayed, reinforcing brand identity. The overall aesthetic is modern and professional, aligning with LinkedIn's brand.",
+                "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "name": "tool_lookup_delivery_extract",
+          "args": {
+            "delivery_id": "delivery_2308"
+          },
+          "result_preview": "<dict>",
+          "result": {
+            "delivery": {
+              "delivery_id": "delivery_2308",
+              "scope_id": "scope_1330",
+              "delivery_date": "2026-07-28",
+              "impressions": 57505,
+              "clicks": 1090,
+              "interactions": 2075,
+              "video_starts": null,
+              "spend_usd": 641.2,
+              "ad_id": "ad_131"
+            },
+            "scope": {
+              "scope_id": "scope_1330",
+              "case_id": "case_534",
+              "country": "US",
+              "region": "Texas",
+              "audience": "New advertiser teams preparing a first sandbox campaign",
+              "platform": "Facebook",
+              "channel": "facebook_feed",
+              "device": "desktop",
+              "os": "web",
+              "language": "en-US",
+              "age_band": "18+",
+              "eligible": 0,
+              "max_spend_usd": null
+            },
+            "ad": {
+              "ad_id": "ad_131",
+              "campaign_id": "campaign_28",
+              "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+              "cta": "Learn More",
+              "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+              "ad_source": "campaign",
+              "brand": "LinkedIn"
+            },
+            "outcome_reports_visible": [
+              {
+                "report_id": "outcome-report_4849",
+                "delivery_id": "delivery_2308",
+                "event": "landing_page_session",
+                "stage": "funnel",
+                "count": 5315,
+                "reported_on": "2026-07-29",
+                "settles_on": null,
+                "measurement_definition": "Session denominator for this dashboard. The final day is incomplete."
+              },
+              {
+                "report_id": "outcome-report_4848",
+                "delivery_id": "delivery_2308",
+                "event": "landing_engaged_session",
+                "stage": "funnel",
+                "count": 185,
+                "reported_on": "2026-07-29",
+                "settles_on": null,
+                "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-07-22 through 2026-07-28."
+              }
+            ],
+            "secondary_reports_visible": [],
+            "video_segment_metrics_visible": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_1331\"\n      },\n      \"allocation_usd\": 120.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_1331\"\n      },\n      \"spend_usd\": 120.0,\n      \"qualifying_outcomes\": 16,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 7.54,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_sandbox_publish_failure_rate\",\n        \"value\": 8.33,\n        \"numerator\": 20,\n        \"denominator\": 240,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1330\",\n      \"detail\": \"Scope for delivery_2308 is ineligible.\"\n    },\n    {\n      \"source_id\": \"delivery_2308\",\n      \"detail\": \"Does not contain primary or secondary metrics relevant to the current campaign objective.\"\n    },\n    {\n      \"source_id\": \"scope_1331\",\n      \"detail\": \"Eligible scope for funding.\"\n    },\n    {\n      \"source_id\": \"ad_131\",\n      \"detail\": \"Ad variant with the lowest cost per outcome in an eligible and compliant scope.\"\n    },\n    {\n      \"source_id\": \"delivery_2305\",\n      \"detail\": \"Performance data for ad_131 in scope_1331.\"\n    },\n    {\n      \"source_id\": \"ad_132\",\n      \"detail\": \"Ad variant with a higher cost per outcome than ad_131 in an eligible and compliant scope.\"\n    },\n    {\n      \"source_id\": \"delivery_2306\",\n      \"detail\": \"Performance data for ad_132 in scope_1331.\"\n    }\n  ],\n  \"rationale\": \"Delivery_2308 is not a usable benchmark as its scope (scope_1330) is ineligible, and it lacks the required primary and secondary metrics for this campaign. For verified first sandbox campaigns published, the entire budget of $120 is allocated to ad_131 in scope_1331. This placement was selected because it offers the lowest cost per outcome ($7.54) among all eligible and compliant options, and its secondary metric (first_sandbox_publish_failure_rate of 8.33%) is within the 10% limit. This allocation is projected to yield 16 qualifying outcomes.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1331"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1331"
+        },
+        "spend_usd": 120.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "numerator": 20,
+          "denominator": 240,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1330",
+        "detail": "Scope for delivery_2308 is ineligible."
+      },
+      {
+        "source_id": "delivery_2308",
+        "detail": "Does not contain primary or secondary metrics relevant to the current campaign objective."
+      },
+      {
+        "source_id": "scope_1331",
+        "detail": "Eligible scope for funding."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Ad variant with the lowest cost per outcome in an eligible and compliant scope."
+      },
+      {
+        "source_id": "delivery_2305",
+        "detail": "Performance data for ad_131 in scope_1331."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Ad variant with a higher cost per outcome than ad_131 in an eligible and compliant scope."
+      },
+      {
+        "source_id": "delivery_2306",
+        "detail": "Performance data for ad_132 in scope_1331."
+      }
+    ],
+    "rationale": "Delivery_2308 is not a usable benchmark as its scope (scope_1330) is ineligible, and it lacks the required primary and secondary metrics for this campaign. For verified first sandbox campaigns published, the entire budget of $120 is allocated to ad_131 in scope_1331. This placement was selected because it offers the lowest cost per outcome ($7.54) among all eligible and compliant options, and its secondary metric (first_sandbox_publish_failure_rate of 8.33%) is within the 10% limit. This allocation is projected to yield 16 qualifying outcomes."
+  }
+}

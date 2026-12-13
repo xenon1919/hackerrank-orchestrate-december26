@@ -1,0 +1,1080 @@
+{
+  "case_id": "case_49",
+  "campaign_id": "campaign_16",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-05-22",
+  "latency_sec": 15.24,
+  "usage": {
+    "calls": 3,
+    "input_tokens": 25888,
+    "output_tokens": 2520,
+    "total_tokens": 28408,
+    "cost_usd": 0.0140664
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_16",
+            "filename": "amul.md",
+            "content": "# Amul · Bring people to a new Amul parlour\n\n- **Campaign ID** `campaign_16`\n\n## What the campaign is about\n\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\n\n## Success criteria\n\n- **Primary metric** Cost per verified in-store purchase.\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\n\n## Budget\n\n- **Total budget** USD 450.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_49",
+            "as_of": "2026-05-22",
+            "scopes": [
+              {
+                "scope_id": "scope_666",
+                "case_id": "case_49",
+                "country": "IN",
+                "region": "Parbhani",
+                "audience": "Nearby customers who opened the Amul parlour menu",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-IN",
+                "age_band": "25-34",
+                "eligible": 1,
+                "max_spend_usd": 150.0
+              },
+              {
+                "scope_id": "scope_667",
+                "case_id": "case_49",
+                "country": "IN",
+                "region": "Parbhani",
+                "audience": "Nearby customers who opened the Amul parlour menu",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-IN",
+                "age_band": "25-34",
+                "eligible": 0,
+                "max_spend_usd": null
+              },
+              {
+                "scope_id": "scope_668",
+                "case_id": "case_49",
+                "country": "IN",
+                "region": "Nashik",
+                "audience": "Nearby customers who opened the Amul parlour menu",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-IN",
+                "age_band": "25-34",
+                "eligible": 1,
+                "max_spend_usd": 150.0
+              },
+              {
+                "scope_id": "scope_669",
+                "case_id": "case_49",
+                "country": "IN",
+                "region": "Nashik",
+                "audience": "Nearby customers who opened the Amul parlour menu",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-IN",
+                "age_band": "25-34",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_666",
+                "ad_variant_id": "ad_72",
+                "ad_source": "campaign",
+                "brand": "Amul",
+                "eligible": true,
+                "scope_max_spend_usd": 150.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 150.0,
+                "delivery_ids": [
+                  "delivery_1335"
+                ],
+                "pooled_spend_usd": 382.88,
+                "pooled_impressions": 58029,
+                "pooled_clicks": 2052,
+                "qualifying_outcomes": 64,
+                "outcomes_per_dollar": 0.167154,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.98,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "invalid_campaign_code_rate",
+                  "value": 7.59,
+                  "numerator": 24,
+                  "denominator": 316,
+                  "max_tolerable_numerator_at_limit": 31,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1335",
+                    "delivery_date": "2026-03-13",
+                    "spend_usd": 382.88,
+                    "impressions": 58029,
+                    "clicks": 2052,
+                    "interactions": 2733,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "verified_eligible_in_store_purchase": {
+                        "report_id": "outcome-report_2811",
+                        "delivery_id": "delivery_1335",
+                        "event": "verified_eligible_in_store_purchase",
+                        "stage": "outcome",
+                        "count": 64,
+                        "reported_on": "2026-03-16",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "parlour_directions_tap": {
+                        "report_id": "outcome-report_2810",
+                        "delivery_id": "delivery_1335",
+                        "event": "parlour_directions_tap",
+                        "stage": "funnel",
+                        "count": 316,
+                        "reported_on": "2026-03-14",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "invalid_campaign_code_rate": {
+                        "report_id": "secondary-report_1404",
+                        "delivery_id": "delivery_1335",
+                        "metric": "invalid_campaign_code_rate",
+                        "numerator": 24,
+                        "denominator": 316,
+                        "window_days": 3,
+                        "reported_on": "2026-03-18",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_667",
+                "ad_variant_id": "ad_72",
+                "ad_source": "campaign",
+                "brand": "Amul",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1336"
+                ],
+                "pooled_spend_usd": 382.88,
+                "pooled_impressions": 59004,
+                "pooled_clicks": 1606,
+                "qualifying_outcomes": 32,
+                "outcomes_per_dollar": 0.083577,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 11.96,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "invalid_campaign_code_rate",
+                  "value": 8.14,
+                  "numerator": 28,
+                  "denominator": 344,
+                  "max_tolerable_numerator_at_limit": 34,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1336",
+                    "delivery_date": "2026-03-13",
+                    "spend_usd": 382.88,
+                    "impressions": 59004,
+                    "clicks": 1606,
+                    "interactions": 2148,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "verified_eligible_in_store_purchase": {
+                        "report_id": "outcome-report_2813",
+                        "delivery_id": "delivery_1336",
+                        "event": "verified_eligible_in_store_purchase",
+                        "stage": "outcome",
+                        "count": 32,
+                        "reported_on": "2026-03-16",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "parlour_directions_tap": {
+                        "report_id": "outcome-report_2812",
+                        "delivery_id": "delivery_1336",
+                        "event": "parlour_directions_tap",
+                        "stage": "funnel",
+                        "count": 344,
+                        "reported_on": "2026-03-15",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "invalid_campaign_code_rate": {
+                        "report_id": "secondary-report_1405",
+                        "delivery_id": "delivery_1336",
+                        "metric": "invalid_campaign_code_rate",
+                        "numerator": 28,
+                        "denominator": 344,
+                        "window_days": 3,
+                        "reported_on": "2026-03-17",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_668",
+                "ad_variant_id": "ad_71",
+                "ad_source": "campaign",
+                "brand": "Amul",
+                "eligible": true,
+                "scope_max_spend_usd": 150.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 150.0,
+                "delivery_ids": [
+                  "delivery_1337"
+                ],
+                "pooled_spend_usd": 382.88,
+                "pooled_impressions": 57507,
+                "pooled_clicks": 1164,
+                "qualifying_outcomes": 44,
+                "outcomes_per_dollar": 0.114919,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 8.7,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "invalid_campaign_code_rate",
+                  "value": 6.76,
+                  "numerator": 20,
+                  "denominator": 296,
+                  "max_tolerable_numerator_at_limit": 29,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1337",
+                    "delivery_date": "2026-03-13",
+                    "spend_usd": 382.88,
+                    "impressions": 57507,
+                    "clicks": 1164,
+                    "interactions": 1542,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "verified_eligible_in_store_purchase": {
+                        "report_id": "outcome-report_2815",
+                        "delivery_id": "delivery_1337",
+                        "event": "verified_eligible_in_store_purchase",
+                        "stage": "outcome",
+                        "count": 44,
+                        "reported_on": "2026-03-16",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "parlour_directions_tap": {
+                        "report_id": "outcome-report_2814",
+                        "delivery_id": "delivery_1337",
+                        "event": "parlour_directions_tap",
+                        "stage": "funnel",
+                        "count": 296,
+                        "reported_on": "2026-03-15",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "invalid_campaign_code_rate": {
+                        "report_id": "secondary-report_1406",
+                        "delivery_id": "delivery_1337",
+                        "metric": "invalid_campaign_code_rate",
+                        "numerator": 20,
+                        "denominator": 296,
+                        "window_days": 3,
+                        "reported_on": "2026-03-18",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_669",
+                "ad_variant_id": "ad_71",
+                "ad_source": "campaign",
+                "brand": "Amul",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1338"
+                ],
+                "pooled_spend_usd": 382.88,
+                "pooled_impressions": 71756,
+                "pooled_clicks": 2336,
+                "qualifying_outcomes": 56,
+                "outcomes_per_dollar": 0.14626,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.84,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "invalid_campaign_code_rate",
+                  "value": 7.84,
+                  "numerator": 48,
+                  "denominator": 612,
+                  "max_tolerable_numerator_at_limit": 61,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1338",
+                    "delivery_date": "2026-03-13",
+                    "spend_usd": 382.88,
+                    "impressions": 71756,
+                    "clicks": 2336,
+                    "interactions": 3020,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "verified_eligible_in_store_purchase": {
+                        "report_id": "outcome-report_2817",
+                        "delivery_id": "delivery_1338",
+                        "event": "verified_eligible_in_store_purchase",
+                        "stage": "outcome",
+                        "count": 56,
+                        "reported_on": "2026-03-16",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "parlour_directions_tap": {
+                        "report_id": "outcome-report_2816",
+                        "delivery_id": "delivery_1338",
+                        "event": "parlour_directions_tap",
+                        "stage": "funnel",
+                        "count": 612,
+                        "reported_on": "2026-03-14",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "invalid_campaign_code_rate": {
+                        "report_id": "secondary-report_1407",
+                        "delivery_id": "delivery_1338",
+                        "metric": "invalid_campaign_code_rate",
+                        "numerator": 48,
+                        "denominator": 612,
+                        "window_days": 3,
+                        "reported_on": "2026-03-17",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_49",
+            "as_of": "2026-05-22",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_457",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_71"
+                    ],
+                    "scope_ids": [
+                      "scope_189"
+                    ],
+                    "delivery_ids": [
+                      "delivery_617"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Main control delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.",
+                    "changed_element": "The incumbent retains the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+                    "reported_on": "2026-05-22",
+                    "pooled_spend_usd": 352.23,
+                    "qualifying_outcomes": 48,
+                    "cost_per_outcome_usd": 7.34,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1290"
+                    ],
+                    "secondary_rate_pct": 9.17,
+                    "secondary_numerator": 30,
+                    "secondary_denominator": 327,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_710"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_167"
+                    ],
+                    "scope_ids": [
+                      "scope_189"
+                    ],
+                    "delivery_ids": [
+                      "delivery_618",
+                      "delivery_619"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "First treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.",
+                    "changed_element": "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+                    "reported_on": "2026-05-22",
+                    "pooled_spend_usd": 352.23,
+                    "qualifying_outcomes": 81,
+                    "cost_per_outcome_usd": 4.35,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1292",
+                      "outcome-report_1294"
+                    ],
+                    "secondary_rate_pct": 8.41,
+                    "secondary_numerator": 27,
+                    "secondary_denominator": 321,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_711",
+                      "secondary-report_712"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_52",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_71"
+                    ],
+                    "scope_ids": [
+                      "scope_191"
+                    ],
+                    "delivery_ids": [
+                      "delivery_621"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Main control delivery. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.",
+                    "changed_element": "The incumbent retains the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+                    "reported_on": "2026-05-22",
+                    "pooled_spend_usd": 352.23,
+                    "qualifying_outcomes": 48,
+                    "cost_per_outcome_usd": 7.34,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1298"
+                    ],
+                    "secondary_rate_pct": 9.17,
+                    "secondary_numerator": 30,
+                    "secondary_denominator": 327,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_714"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_167"
+                    ],
+                    "scope_ids": [
+                      "scope_191",
+                      "scope_193"
+                    ],
+                    "delivery_ids": [
+                      "delivery_622",
+                      "delivery_623"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "First treatment delivery. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.",
+                    "changed_element": "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+                    "reported_on": "2026-05-22",
+                    "pooled_spend_usd": 352.23,
+                    "qualifying_outcomes": 81,
+                    "cost_per_outcome_usd": 4.35,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1300",
+                      "outcome-report_1302"
+                    ],
+                    "secondary_rate_pct": 8.41,
+                    "secondary_numerator": 27,
+                    "secondary_denominator": 321,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_715",
+                      "secondary-report_716"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_638",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_71"
+                    ],
+                    "scope_ids": [
+                      "scope_1453"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2468"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “shoppers near participating parlours. Preferred language: Marathi”. Amul ran this ad in Nashik on 2026-05-11.",
+                    "changed_element": "This is the Amul control in Nashik. The caption opens with “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” The button reads “Learn more”. Arm B contains the change. Primary ad copy language from English to Marathi.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Amul control ran on Facebook feed in Nashik on 2026-05-11.",
+                    "reported_on": "2026-05-20",
+                    "pooled_spend_usd": 115.62,
+                    "qualifying_outcomes": 16,
+                    "cost_per_outcome_usd": 7.23,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5172"
+                    ],
+                    "secondary_rate_pct": 9.17,
+                    "secondary_numerator": 10,
+                    "secondary_denominator": 109,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2479"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_188"
+                    ],
+                    "scope_ids": [
+                      "scope_1453"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2469",
+                      "delivery_2470"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “shoppers near participating parlours. Preferred language: Marathi”. The assigned treatment has multiple deliveries. Amul ran this ad in Nashik on 2026-05-11.",
+                    "changed_element": "This is the Amul treatment in Nashik. The caption opens with “पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.” The button reads “Learn more”. Primary ad copy language from English to Marathi.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Amul treatment ran on Facebook feed in Nashik on 2026-05-11.",
+                    "reported_on": "2026-05-20",
+                    "pooled_spend_usd": 115.62,
+                    "qualifying_outcomes": 27,
+                    "cost_per_outcome_usd": 4.28,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5174",
+                      "outcome-report_5176"
+                    ],
+                    "secondary_rate_pct": 8.41,
+                    "secondary_numerator": 9,
+                    "secondary_denominator": 107,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2480",
+                      "secondary-report_2481"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_639",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_71"
+                    ],
+                    "scope_ids": [
+                      "scope_1455"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2472"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Amul ran this ad in Nashik on 2026-05-11. Arm A drew its control group at random from “shoppers near participating parlours. Preferred language: Marathi”.",
+                    "changed_element": "This is the Amul control in Nashik. Arm B contains the change. Primary ad copy language from English to Marathi. The caption opens with “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” The button reads “Learn more”.",
+                    "held_fixed": "The Amul control ran on Facebook feed in Nashik on 2026-05-11. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.",
+                    "reported_on": "2026-05-20",
+                    "pooled_spend_usd": 115.62,
+                    "qualifying_outcomes": 16,
+                    "cost_per_outcome_usd": 7.23,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5180"
+                    ],
+                    "secondary_rate_pct": 9.17,
+                    "secondary_numerator": 10,
+                    "secondary_denominator": 109,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2483"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_188"
+                    ],
+                    "scope_ids": [
+                      "scope_1455"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2473",
+                      "delivery_2475"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “shoppers near participating parlours. Preferred language: Marathi”. The assigned treatment has multiple deliveries. Amul ran this ad in Nashik on 2026-05-11. The placement was Facebook feed.",
+                    "changed_element": "Primary ad copy language from English to Marathi. This is the Amul treatment in Nashik. The caption opens with “पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.” The button reads “Learn more”.",
+                    "held_fixed": "For the Amul treatment in Nashik, the matched conditions were audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The placement was Facebook feed.",
+                    "reported_on": "2026-05-20",
+                    "pooled_spend_usd": 115.62,
+                    "qualifying_outcomes": 27,
+                    "cost_per_outcome_usd": 4.28,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5182",
+                      "outcome-report_5186"
+                    ],
+                    "secondary_rate_pct": 8.41,
+                    "secondary_numerator": 9,
+                    "secondary_denominator": 107,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2484",
+                      "secondary-report_2486"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_49",
+            "as_of": "2026-05-22",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_167",
+              "campaign_id": "campaign_16",
+              "ad_copy": "Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+              "cta": "Learn more",
+              "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+              "ad_source": "campaign",
+              "brand": "Amul",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad promotes an Amul Ice-cream Parlour, emphasizing the availability of favorite flavors closer to the customer. It features a clear image of the storefront and provides the full address of the new location. The ad aims to attract customers to the new parlour.",
+                "visual_elements": [
+                  "Amul brand logo",
+                  "Amul Ice-cream Parlour storefront",
+                  "Interior view of the parlour with display cases, tables, and 4 orange bean bag chairs",
+                  "Light blue and dark blue background color blocks",
+                  "Stylized cloud graphics",
+                  "Pink circular icon with an ice cream cup",
+                  "Purple circular icon with two ice cream popsicles",
+                  "Blue icon with an ice cream scoop in a bowl",
+                  "Orange circular icon with an ice cream scoop in a bowl"
+                ],
+                "on_screen_text": [
+                  "Amul",
+                  "Real Milk. Real Ice Cream.",
+                  "Amul",
+                  "अमूल",
+                  "Ice-cream Parlour",
+                  "The Taste of India",
+                  "Real Milk. Real Ice-cream",
+                  "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+                  "PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR , SAMBHAJINAGAR, MAHARASHTRA-431136"
+                ],
+                "creative_notes": "The ad uses a clean, multi-block design with distinct color sections (light blue, dark blue). The Amul brand name is prominently displayed in both English and Hindi on the storefront. The tagline 'Real Milk. Real Ice Cream.' is repeated, reinforcing brand values. Multiple ice cream-related icons are used to visually represent the product offering. The full address is clearly provided, serving as a direct call to visit the new parlour. The overall composition is inviting and informative.",
+                "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_188",
+              "campaign_id": "campaign_16",
+              "ad_copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+              "cta": "Learn more",
+              "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+              "ad_source": "campaign",
+              "brand": "Amul",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad promotes an Amul Ice-cream Parlour, emphasizing the availability of favorite flavors closer to the customer. It features a clear image of the storefront and provides the full address of the new location. The ad aims to attract customers to the new parlour.",
+                "visual_elements": [
+                  "Amul brand logo",
+                  "Amul Ice-cream Parlour storefront",
+                  "Interior view of the parlour with display cases, tables, and 4 orange bean bag chairs",
+                  "Light blue and dark blue background color blocks",
+                  "Stylized cloud graphics",
+                  "Pink circular icon with an ice cream cup",
+                  "Purple circular icon with two ice cream popsicles",
+                  "Blue icon with an ice cream scoop in a bowl",
+                  "Orange circular icon with an ice cream scoop in a bowl"
+                ],
+                "on_screen_text": [
+                  "Amul",
+                  "Real Milk. Real Ice Cream.",
+                  "Amul",
+                  "अमूल",
+                  "Ice-cream Parlour",
+                  "The Taste of India",
+                  "Real Milk. Real Ice-cream",
+                  "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+                  "PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR , SAMBHAJINAGAR, MAHARASHTRA-431136"
+                ],
+                "creative_notes": "The ad uses a clean, multi-block design with distinct color sections (light blue, dark blue). The Amul brand name is prominently displayed in both English and Hindi on the storefront. The tagline 'Real Milk. Real Ice Cream.' is repeated, reinforcing brand values. Multiple ice cream-related icons are used to visually represent the product offering. The full address is clearly provided, serving as a direct call to visit the new parlour. The overall composition is inviting and informative.",
+                "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_71",
+              "campaign_id": "campaign_16",
+              "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+              "cta": "Learn more",
+              "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+              "ad_source": "campaign",
+              "brand": "Amul",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad promotes an Amul Ice-cream Parlour, emphasizing the availability of favorite flavors closer to the customer. It features a clear image of the storefront and provides the full address of the new location. The ad aims to attract customers to the new parlour.",
+                "visual_elements": [
+                  "Amul brand logo",
+                  "Amul Ice-cream Parlour storefront",
+                  "Interior view of the parlour with display cases, tables, and 4 orange bean bag chairs",
+                  "Light blue and dark blue background color blocks",
+                  "Stylized cloud graphics",
+                  "Pink circular icon with an ice cream cup",
+                  "Purple circular icon with two ice cream popsicles",
+                  "Blue icon with an ice cream scoop in a bowl",
+                  "Orange circular icon with an ice cream scoop in a bowl"
+                ],
+                "on_screen_text": [
+                  "Amul",
+                  "Real Milk. Real Ice Cream.",
+                  "Amul",
+                  "अमूल",
+                  "Ice-cream Parlour",
+                  "The Taste of India",
+                  "Real Milk. Real Ice-cream",
+                  "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+                  "PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR , SAMBHAJINAGAR, MAHARASHTRA-431136"
+                ],
+                "creative_notes": "The ad uses a clean, multi-block design with distinct color sections (light blue, dark blue). The Amul brand name is prominently displayed in both English and Hindi on the storefront. The tagline 'Real Milk. Real Ice Cream.' is repeated, reinforcing brand values. Multiple ice cream-related icons are used to visually represent the product offering. The full address is clearly provided, serving as a direct call to visit the new parlour. The overall composition is inviting and informative.",
+                "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_72",
+              "campaign_id": "campaign_16",
+              "ad_copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+              "cta": "Learn more",
+              "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+              "ad_source": "campaign",
+              "brand": "Amul",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image advertises the grand opening of a new Amul Parlour, emphasizing that it offers 'ALL OF AMUL. ALL IN ONE PLACE.' The ad prominently features the Amul brand identity, including its iconic mascot and signature red and white colors, to announce the specific location of the new outlet.",
+                "visual_elements": [
+                  "Amul parlour storefront (red with white striped awning)",
+                  "Large Amul logo on the storefront",
+                  "Amul girl mascot (one large on top of the store, two smaller on 'Amul Milk' signs)",
+                  "Two staff members in red shirts inside the parlour",
+                  "Shelves stocked with various Amul products (milk, lassi, etc.)",
+                  "Blue sky background with stylized white clouds",
+                  "White foreground with a red polka dot pattern at the bottom",
+                  "Red location pin icon"
+                ],
+                "on_screen_text": [
+                  "ALL OF AMUL.",
+                  "ALL IN ONE PLACE.",
+                  "Amul",
+                  "Amul Milk",
+                  "Amul Milk",
+                  "Ammul",
+                  "Lassi",
+                  "AMUL PARLOUR NOW OPEN AT",
+                  "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+                ],
+                "creative_notes": "The ad uses strong brand recognition with the prominent Amul logo, the Amul girl mascot, and the brand's signature red and white color scheme. The framing of the parlour as a one-stop shop for 'ALL OF AMUL' is a clear value proposition. The location details are clearly provided, making it easy for potential customers to find the new parlour. The overall composition is bright and inviting, with good legibility for all text elements. The use of a location pin icon visually reinforces the 'now open at' message.",
+                "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_73",
+              "campaign_id": "campaign_16",
+              "ad_copy": "Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.",
+              "cta": "Learn more",
+              "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+              "ad_source": "campaign",
+              "brand": "Amul",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image advertises the grand opening of a new Amul Parlour, emphasizing that it offers 'ALL OF AMUL. ALL IN ONE PLACE.' The ad prominently features the Amul brand identity, including its iconic mascot and signature red and white colors, to announce the specific location of the new outlet.",
+                "visual_elements": [
+                  "Amul parlour storefront (red with white striped awning)",
+                  "Large Amul logo on the storefront",
+                  "Amul girl mascot (one large on top of the store, two smaller on 'Amul Milk' signs)",
+                  "Two staff members in red shirts inside the parlour",
+                  "Shelves stocked with various Amul products (milk, lassi, etc.)",
+                  "Blue sky background with stylized white clouds",
+                  "White foreground with a red polka dot pattern at the bottom",
+                  "Red location pin icon"
+                ],
+                "on_screen_text": [
+                  "ALL OF AMUL.",
+                  "ALL IN ONE PLACE.",
+                  "Amul",
+                  "Amul Milk",
+                  "Amul Milk",
+                  "Ammul",
+                  "Lassi",
+                  "AMUL PARLOUR NOW OPEN AT",
+                  "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+                ],
+                "creative_notes": "The ad uses strong brand recognition with the prominent Amul logo, the Amul girl mascot, and the brand's signature red and white color scheme. The framing of the parlour as a one-stop shop for 'ALL OF AMUL' is a clear value proposition. The location details are clearly provided, making it easy for potential customers to find the new parlour. The overall composition is bright and inviting, with good legibility for all text elements. The use of a location pin icon visually reinforces the 'now open at' message.",
+                "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_74",
+              "campaign_id": "campaign_16",
+              "ad_copy": "A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.",
+              "cta": "Learn more",
+              "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+              "ad_source": "campaign",
+              "brand": "Amul",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad promotes an Amul Ice-cream Parlour, emphasizing the availability of favorite flavors closer to the customer. It features a clear image of the storefront and provides the full address of the new location. The ad aims to attract customers to the new parlour.",
+                "visual_elements": [
+                  "Amul brand logo",
+                  "Amul Ice-cream Parlour storefront",
+                  "Interior view of the parlour with display cases, tables, and 4 orange bean bag chairs",
+                  "Light blue and dark blue background color blocks",
+                  "Stylized cloud graphics",
+                  "Pink circular icon with an ice cream cup",
+                  "Purple circular icon with two ice cream popsicles",
+                  "Blue icon with an ice cream scoop in a bowl",
+                  "Orange circular icon with an ice cream scoop in a bowl"
+                ],
+                "on_screen_text": [
+                  "Amul",
+                  "Real Milk. Real Ice Cream.",
+                  "Amul",
+                  "अमूल",
+                  "Ice-cream Parlour",
+                  "The Taste of India",
+                  "Real Milk. Real Ice-cream",
+                  "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+                  "PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR , SAMBHAJINAGAR, MAHARASHTRA-431136"
+                ],
+                "creative_notes": "The ad uses a clean, multi-block design with distinct color sections (light blue, dark blue). The Amul brand name is prominently displayed in both English and Hindi on the storefront. The tagline 'Real Milk. Real Ice Cream.' is repeated, reinforcing brand values. Multiple ice cream-related icons are used to visually represent the product offering. The full address is clearly provided, serving as a direct call to visit the new parlour. The overall composition is inviting and informative.",
+                "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 1821
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_72\",\n      \"scope\": {\n        \"scope_id\": \"scope_666\"\n      },\n      \"allocation_usd\": 150.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_72\",\n      \"scope\": {\n        \"scope_id\": \"scope_666\"\n      },\n      \"spend_usd\": 150.0,\n      \"qualifying_outcomes\": 25,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.98,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"invalid_campaign_code_rate\",\n        \"value\": 7.59,\n        \"numerator\": 24,\n        \"denominator\": 316,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_666\",\n      \"detail\": \"Eligible scope for allocation.\"\n    },\n    {\n      \"source_id\": \"ad_72\",\n      \"detail\": \"Ad variant allocated.\"\n    },\n    {\n      \"source_id\": \"outcome-report_2811\",\n      \"detail\": \"Primary outcome report for ad_72 in scope_666.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1404\",\n      \"detail\": \"Secondary metric report for ad_72 in scope_666.\"\n    }\n  ],\n  \"rationale\": \"The objective is to minimize cost per outcome for receipt-verified eligible in-store purchases. After filtering for eligible scopes and compliant secondary metrics, ad_72 in scope_666 (Parbhani, mobile) offers the lowest cost per outcome at $5.98. The full budget of $150 is allocated to this option, resulting in an estimated 25 qualifying outcomes. The breakdown by region and device matters, as evidenced by the differing cost per outcome and eligibility across scopes.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_666"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_666"
+        },
+        "spend_usd": 150.0,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.59,
+          "numerator": 24,
+          "denominator": 316,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_666",
+        "detail": "Eligible scope for allocation."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Ad variant allocated."
+      },
+      {
+        "source_id": "outcome-report_2811",
+        "detail": "Primary outcome report for ad_72 in scope_666."
+      },
+      {
+        "source_id": "secondary-report_1404",
+        "detail": "Secondary metric report for ad_72 in scope_666."
+      }
+    ],
+    "rationale": "The objective is to minimize cost per outcome for receipt-verified eligible in-store purchases. After filtering for eligible scopes and compliant secondary metrics, ad_72 in scope_666 (Parbhani, mobile) offers the lowest cost per outcome at $5.98. The full budget of $150 is allocated to this option, resulting in an estimated 25 qualifying outcomes. The breakdown by region and device matters, as evidenced by the differing cost per outcome and eligibility across scopes."
+  }
+}

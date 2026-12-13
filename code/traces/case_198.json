@@ -1,0 +1,1360 @@
+{
+  "case_id": "case_198",
+  "campaign_id": "campaign_18",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-07-05",
+  "latency_sec": 18.32,
+  "usage": {
+    "calls": 2,
+    "input_tokens": 17061,
+    "output_tokens": 3209,
+    "total_tokens": 20270,
+    "cost_usd": 0.013140800000000001
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_18",
+            "filename": "amazon.md",
+            "content": "# Amazon · Win the first Amazon Grocery basket\n\n- **Campaign ID** `campaign_18`\n\n## What the campaign is about\n\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first grocery order.\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_198",
+            "as_of": "2026-07-05",
+            "scopes": [
+              {
+                "scope_id": "scope_1166",
+                "case_id": "case_198",
+                "country": "US",
+                "region": "Atlanta",
+                "audience": "First-time shoppers pricing their weekly grocery basket",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              },
+              {
+                "scope_id": "scope_1167",
+                "case_id": "case_198",
+                "country": "US",
+                "region": "Atlanta",
+                "audience": "First-time shoppers pricing their weekly grocery basket",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 160.0
+              },
+              {
+                "scope_id": "scope_1168",
+                "case_id": "case_198",
+                "country": "US",
+                "region": "Chicago",
+                "audience": "First-time shoppers pricing their weekly grocery basket",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1166",
+                "ad_variant_id": "ad_81",
+                "ad_source": "campaign",
+                "brand": "Amazon",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_2082"
+                ],
+                "pooled_spend_usd": 1185.9,
+                "pooled_impressions": 105795,
+                "pooled_clicks": 2880,
+                "qualifying_outcomes": null,
+                "outcomes_per_dollar": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": null,
+                  "unit": "USD",
+                  "status": "unavailable",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "substitution_rate",
+                  "value": null,
+                  "numerator": null,
+                  "denominator": null,
+                  "max_tolerable_numerator_at_limit": null,
+                  "unit": "percent",
+                  "status": "unavailable",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": null,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2082",
+                    "delivery_date": "2026-06-03",
+                    "spend_usd": 1185.9,
+                    "impressions": 105795,
+                    "clicks": 2880,
+                    "interactions": 5325,
+                    "video_starts": 30495,
+                    "latest_outcomes": {
+                      "landing_page_session": {
+                        "report_id": "outcome-report_4375",
+                        "delivery_id": "delivery_2082",
+                        "event": "landing_page_session",
+                        "stage": "funnel",
+                        "count": 9750,
+                        "reported_on": "2026-06-04",
+                        "settles_on": null,
+                        "measurement_definition": "Session denominator for this dashboard. The final day is incomplete."
+                      },
+                      "landing_engaged_session": {
+                        "report_id": "outcome-report_4374",
+                        "delivery_id": "delivery_2082",
+                        "event": "landing_engaged_session",
+                        "stage": "funnel",
+                        "count": 240,
+                        "reported_on": "2026-06-04",
+                        "settles_on": null,
+                        "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-05-28 through 2026-06-03."
+                      }
+                    },
+                    "latest_secondary": {}
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1167",
+                "ad_variant_id": "ad_81",
+                "ad_source": "campaign",
+                "brand": "Amazon",
+                "eligible": true,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 160.0,
+                "delivery_ids": [
+                  "delivery_2079"
+                ],
+                "pooled_spend_usd": 1255.65,
+                "pooled_impressions": 98595,
+                "pooled_clicks": 2415,
+                "qualifying_outcomes": 315,
+                "outcomes_per_dollar": 0.250866,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 3.99,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "substitution_rate",
+                  "value": 6.25,
+                  "numerator": 30,
+                  "denominator": 480,
+                  "max_tolerable_numerator_at_limit": 48,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2079",
+                    "delivery_date": "2026-06-24",
+                    "spend_usd": 1255.65,
+                    "impressions": 98595,
+                    "clicks": 2415,
+                    "interactions": 3180,
+                    "video_starts": 28650,
+                    "latest_outcomes": {
+                      "fulfilled_eligible_first_grocery_order": {
+                        "report_id": "outcome-report_4368",
+                        "delivery_id": "delivery_2079",
+                        "event": "fulfilled_eligible_first_grocery_order",
+                        "stage": "outcome",
+                        "count": 315,
+                        "reported_on": "2026-06-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "first_grocery_cart_started": {
+                        "report_id": "outcome-report_4367",
+                        "delivery_id": "delivery_2079",
+                        "event": "first_grocery_cart_started",
+                        "stage": "funnel",
+                        "count": 480,
+                        "reported_on": "2026-06-27",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "outbound_click": {
+                        "report_id": "outcome-report_4373",
+                        "delivery_id": "delivery_2079",
+                        "event": "outbound_click",
+                        "stage": "funnel",
+                        "count": 2415,
+                        "reported_on": "2026-06-25",
+                        "settles_on": null,
+                        "measurement_definition": "Paid outbound clicks. Reporting window 2026-06-18 through 2026-06-24."
+                      }
+                    },
+                    "latest_secondary": {
+                      "substitution_rate": {
+                        "report_id": "secondary-report_2131",
+                        "delivery_id": "delivery_2079",
+                        "metric": "substitution_rate",
+                        "numerator": 30,
+                        "denominator": 480,
+                        "window_days": 3,
+                        "reported_on": "2026-06-28",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1167",
+                "ad_variant_id": "ad_82",
+                "ad_source": "campaign",
+                "brand": "Amazon",
+                "eligible": true,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 160.0,
+                "delivery_ids": [
+                  "delivery_2080"
+                ],
+                "pooled_spend_usd": 1255.65,
+                "pooled_impressions": 97664,
+                "pooled_clicks": 2499,
+                "qualifying_outcomes": 255,
+                "outcomes_per_dollar": 0.203082,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.92,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "substitution_rate",
+                  "value": 7.94,
+                  "numerator": 75,
+                  "denominator": 945,
+                  "max_tolerable_numerator_at_limit": 94,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2080",
+                    "delivery_date": "2026-06-24",
+                    "spend_usd": 1255.65,
+                    "impressions": 97664,
+                    "clicks": 2499,
+                    "interactions": 2951,
+                    "video_starts": 25770,
+                    "latest_outcomes": {
+                      "fulfilled_eligible_first_grocery_order": {
+                        "report_id": "outcome-report_4370",
+                        "delivery_id": "delivery_2080",
+                        "event": "fulfilled_eligible_first_grocery_order",
+                        "stage": "outcome",
+                        "count": 255,
+                        "reported_on": "2026-06-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "first_grocery_cart_started": {
+                        "report_id": "outcome-report_4369",
+                        "delivery_id": "delivery_2080",
+                        "event": "first_grocery_cart_started",
+                        "stage": "funnel",
+                        "count": 945,
+                        "reported_on": "2026-06-25",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "substitution_rate": {
+                        "report_id": "secondary-report_2132",
+                        "delivery_id": "delivery_2080",
+                        "metric": "substitution_rate",
+                        "numerator": 75,
+                        "denominator": 945,
+                        "window_days": 3,
+                        "reported_on": "2026-06-30",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1168",
+                "ad_variant_id": "ad_82",
+                "ad_source": "campaign",
+                "brand": "Amazon",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_2081"
+                ],
+                "pooled_spend_usd": 1478.85,
+                "pooled_impressions": 98667,
+                "pooled_clicks": 5194,
+                "qualifying_outcomes": 465,
+                "outcomes_per_dollar": 0.314434,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 3.18,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "substitution_rate",
+                  "value": 7.56,
+                  "numerator": 135,
+                  "denominator": 1785,
+                  "max_tolerable_numerator_at_limit": 178,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2081",
+                    "delivery_date": "2026-05-27",
+                    "spend_usd": 1478.85,
+                    "impressions": 98667,
+                    "clicks": 5194,
+                    "interactions": 6732,
+                    "video_starts": 35835,
+                    "latest_outcomes": {
+                      "fulfilled_eligible_first_grocery_order": {
+                        "report_id": "outcome-report_4372",
+                        "delivery_id": "delivery_2081",
+                        "event": "fulfilled_eligible_first_grocery_order",
+                        "stage": "outcome",
+                        "count": 465,
+                        "reported_on": "2026-05-31",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "first_grocery_cart_started": {
+                        "report_id": "outcome-report_4371",
+                        "delivery_id": "delivery_2081",
+                        "event": "first_grocery_cart_started",
+                        "stage": "funnel",
+                        "count": 1785,
+                        "reported_on": "2026-05-29",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "substitution_rate": {
+                        "report_id": "secondary-report_2133",
+                        "delivery_id": "delivery_2081",
+                        "metric": "substitution_rate",
+                        "numerator": 135,
+                        "denominator": 1785,
+                        "window_days": 3,
+                        "reported_on": "2026-05-31",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_198",
+            "as_of": "2026-07-05",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_196",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_81"
+                    ],
+                    "scope_ids": [
+                      "scope_198"
+                    ],
+                    "delivery_ids": [
+                      "delivery_631"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “New Amazon Grocery customers checking ZIP-code delivery”. Amazon ran this ad in Atlanta on 2026-06-19.",
+                    "changed_element": "This is the Amazon control in Atlanta. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Amazon control ran on Instagram feed in Atlanta on 2026-06-19.",
+                    "reported_on": "2026-06-28",
+                    "pooled_spend_usd": 673.5,
+                    "qualifying_outcomes": 78,
+                    "cost_per_outcome_usd": 8.63,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1318"
+                    ],
+                    "secondary_rate_pct": 8.85,
+                    "secondary_numerator": 60,
+                    "secondary_denominator": 678,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_724"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_170"
+                    ],
+                    "scope_ids": [
+                      "scope_198"
+                    ],
+                    "delivery_ids": [
+                      "delivery_632"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “New Amazon Grocery customers checking ZIP-code delivery”. Amazon ran this ad in Atlanta on 2026-06-19.",
+                    "changed_element": "This is the Amazon treatment in Atlanta. The caption opens with “Check grocery delivery for your ZIP code before building a basket.” The button reads “Shop Now”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Amazon treatment ran on Instagram feed in Atlanta on 2026-06-19.",
+                    "reported_on": "2026-06-28",
+                    "pooled_spend_usd": 673.5,
+                    "qualifying_outcomes": 132,
+                    "cost_per_outcome_usd": 5.1,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1320"
+                    ],
+                    "secondary_rate_pct": 9.09,
+                    "secondary_numerator": 48,
+                    "secondary_denominator": 528,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_725"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_200",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_81"
+                    ],
+                    "scope_ids": [
+                      "scope_200"
+                    ],
+                    "delivery_ids": [
+                      "delivery_634"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Amazon ran this ad in Atlanta on 2026-06-19. Arm A drew its control group at random from “New Amazon Grocery customers checking ZIP-code delivery”.",
+                    "changed_element": "This is the Amazon control in Atlanta. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…” The button reads “Shop Now”.",
+                    "held_fixed": "The Amazon control ran on Instagram feed in Atlanta on 2026-06-19. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.",
+                    "reported_on": "2026-07-02",
+                    "pooled_spend_usd": 790.32,
+                    "qualifying_outcomes": 78,
+                    "cost_per_outcome_usd": 10.13,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1324"
+                    ],
+                    "secondary_rate_pct": 8.85,
+                    "secondary_numerator": 60,
+                    "secondary_denominator": 678,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_727"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_170"
+                    ],
+                    "scope_ids": [
+                      "scope_200"
+                    ],
+                    "delivery_ids": [
+                      "delivery_635"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Amazon ran this ad in Atlanta on 2026-06-19. Arm B received a randomized share of “New Amazon Grocery customers checking ZIP-code delivery”.",
+                    "changed_element": "This is the Amazon treatment in Atlanta. Added an opening line to the existing ad copy. The caption opens with “Check grocery delivery for your ZIP code before building a basket.” The button reads “Shop Now”.",
+                    "held_fixed": "The Amazon treatment ran on Instagram feed in Atlanta on 2026-06-19. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.",
+                    "reported_on": "2026-07-02",
+                    "pooled_spend_usd": 790.32,
+                    "qualifying_outcomes": 132,
+                    "cost_per_outcome_usd": 5.99,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1326"
+                    ],
+                    "secondary_rate_pct": null,
+                    "secondary_numerator": null,
+                    "secondary_denominator": null,
+                    "secondary_status": "pending",
+                    "meets_secondary_limit": null,
+                    "secondary_report_ids": [
+                      "secondary-report_728"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_391",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_221"
+                    ],
+                    "scope_ids": [
+                      "scope_1275"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2229"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2229 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-07-02",
+                    "pooled_spend_usd": 664.08,
+                    "qualifying_outcomes": 82,
+                    "cost_per_outcome_usd": 8.1,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5274"
+                    ],
+                    "secondary_rate_pct": 6.38,
+                    "secondary_numerator": 24,
+                    "secondary_denominator": 376,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2257"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_220"
+                    ],
+                    "scope_ids": [
+                      "scope_1275"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2230"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2230 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-07-02",
+                    "pooled_spend_usd": 664.08,
+                    "qualifying_outcomes": 110,
+                    "cost_per_outcome_usd": 6.04,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5275"
+                    ],
+                    "secondary_rate_pct": 7.41,
+                    "secondary_numerator": 32,
+                    "secondary_denominator": 432,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2258"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_435",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_221"
+                    ],
+                    "scope_ids": [
+                      "scope_1289"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2249"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2249 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-07-02",
+                    "pooled_spend_usd": 664.08,
+                    "qualifying_outcomes": 82,
+                    "cost_per_outcome_usd": 8.1,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5276"
+                    ],
+                    "secondary_rate_pct": 6.38,
+                    "secondary_numerator": 24,
+                    "secondary_denominator": 376,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2275"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_220"
+                    ],
+                    "scope_ids": [
+                      "scope_1289"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2250"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2250 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-07-02",
+                    "pooled_spend_usd": 664.08,
+                    "qualifying_outcomes": 110,
+                    "cost_per_outcome_usd": 6.04,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5277"
+                    ],
+                    "secondary_rate_pct": 7.41,
+                    "secondary_numerator": 32,
+                    "secondary_denominator": 432,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2276"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_198",
+            "as_of": "2026-07-05",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {},
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_170",
+              "campaign_id": "campaign_18",
+              "ad_copy": "Check grocery delivery for your ZIP code before building a basket.\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+              "cta": "Shop Now",
+              "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+              "ad_source": "campaign",
+              "brand": "Amazon",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Amazon Grocery ad features a woman humorously lamenting the cost of feeding a household, especially with kids. It highlights Amazon Grocery as a solution for \"low prices, every day\" to help consumers \"spend less\" on groceries. The ad concludes with the tagline \"Spend less. Smile more.\"",
+                "visual_elements": [
+                  "Woman with long brown hair, wearing a dark collared shirt and jeans",
+                  "Several brown paper bags labeled \"amazon grocery\" with a smile logo",
+                  "A light green smartphone displaying the Amazon app with \"Low prices, every day.\" and \"amazon grocery\" on a grocery bag icon",
+                  "Two young girls (kids) in light blue sports jerseys",
+                  "A dining table laden with food: sandwiches, various fruits (apples, grapes, oranges, strawberries), vegetables (cucumber, carrots), condiments (peanut butter, jelly, milk cartons)",
+                  "A home setting: front door/porch, interior dining room/kitchen",
+                  "Fresh produce (carrots, tomatoes, basil, bread) in an \"amazon grocery\" bag"
+                ],
+                "on_screen_text": [
+                  "amazon",
+                  "Low prices, every day.",
+                  "amazon grocery",
+                  "Spend less. Smile more."
+                ],
+                "audio_transcript": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food. Like your kids and a bunch of other people's kids. No capicola? Uh, no. So spend less on your groceries with Amazon Grocery.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "A woman steps out of her front door, looking at several Amazon Grocery bags on her doorstep. She smiles.",
+                    "on_screen_text": "",
+                    "audio": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food."
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "Close-up of the woman, speaking directly to the camera, gesturing.",
+                    "on_screen_text": "",
+                    "audio": "Like your kids and a bunch of other people's kids."
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "A hand holding a light green smartphone. The screen shows the Amazon app with \"amazon\" logo, \"Low prices, every day.\", and \"amazon grocery\" on a grocery bag icon.",
+                    "on_screen_text": "amazon, Low prices, every day., amazon grocery",
+                    "audio": "(sound of kids laughing)"
+                  },
+                  {
+                    "timestamp": "00:05–00:10",
+                    "scene": "The woman is seated at a dining table with two young girls, surrounded by food. She interacts with them.",
+                    "on_screen_text": "",
+                    "audio": "No capicola? Uh, no."
+                  },
+                  {
+                    "timestamp": "00:10–00:15",
+                    "scene": "A brown paper \"amazon grocery\" bag filled with fresh produce (carrots, tomatoes, basil, bread) sits on a table. Text appears on screen.",
+                    "on_screen_text": "Spend less. Smile more., amazon grocery",
+                    "audio": "So spend less on your groceries with Amazon Grocery."
+                  }
+                ],
+                "creative_notes": "The ad uses humor to connect with parents who feel the financial strain of feeding a family. The main character's direct address to the camera creates a personal and relatable tone. The product (Amazon Grocery) and its core benefit (saving money) are clearly communicated through both visuals (app screen, grocery bags) and audio. The final tagline effectively summarizes the value proposition. The ad is concise and to the point, with the product demo (app UI) appearing early and the main CTA (implied by the tagline and brand) at the end.",
+                "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_220",
+              "campaign_id": "campaign_18",
+              "ad_copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+              "cta": "Shop Now",
+              "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+              "ad_source": "campaign",
+              "brand": "Amazon",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Amazon Grocery ad features a woman demonstrating how using the service allows her to save money, which she can then spend on loved ones. It uses a humorous scenario involving her husband's health kick to illustrate the point, concluding with a clear message about saving money and smiling more.",
+                "visual_elements": [
+                  "Woman (main character)",
+                  "Man (husband)",
+                  "Amazon Grocery branded paper bags (multiple)",
+                  "Amazon app user interface on a smartphone",
+                  "Fresh produce (carrots, cherry tomatoes, basil, bread)",
+                  "Green smoothie in a glass",
+                  "White coffee mug",
+                  "Front door/porch setting",
+                  "Kitchen/dining area setting",
+                  "Window with outdoor greenery"
+                ],
+                "on_screen_text": [
+                  "Low prices, every day.",
+                  "amazon grocery",
+                  "Spend less. Smile more."
+                ],
+                "audio_transcript": "With Amazon Grocery, you can finally spend less on all the people you love. Like your husband and his latest health kick. Hey babe, this colon's not gonna cleanse itself. That's just disgusting. So spend less on your groceries with Amazon.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:03",
+                    "scene": "A woman opens her front door to find three Amazon Grocery bags on her porch. She smiles and begins to speak.",
+                    "on_screen_text": "amazon grocery",
+                    "audio": "With Amazon Grocery, you can finally spend less on all the people you love."
+                  },
+                  {
+                    "timestamp": "00:03–00:04",
+                    "scene": "A hand holds a smartphone displaying the Amazon app. The screen shows a grocery bag icon and text.",
+                    "on_screen_text": "amazon\nLow prices, every day.\namazon grocery",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:04–00:06",
+                    "scene": "The woman is now in a kitchen setting, holding a white mug, and continues speaking to the camera.",
+                    "on_screen_text": null,
+                    "audio": "Like your husband and his latest health kick."
+                  },
+                  {
+                    "timestamp": "00:06–00:10",
+                    "scene": "Her husband, wearing a grey sweatshirt, walks into the kitchen, drinks a green smoothie, and makes a comment.",
+                    "on_screen_text": null,
+                    "audio": "Hey babe, this colon's not gonna cleanse itself."
+                  },
+                  {
+                    "timestamp": "00:10–00:11",
+                    "scene": "The woman reacts with a look of disgust while holding her mug.",
+                    "on_screen_text": null,
+                    "audio": "That's just disgusting."
+                  },
+                  {
+                    "timestamp": "00:11–00:14",
+                    "scene": "An Amazon Grocery bag filled with fresh produce (carrots, tomatoes, basil, bread) sits on a table. A text overlay appears.",
+                    "on_screen_text": "Spend less. Smile more.",
+                    "audio": "So spend less on your groceries with Amazon."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses humor and a relatable domestic scenario to highlight the benefit of Amazon Grocery. The product is introduced immediately with physical bags, followed by a clear visual of the app interface. The core message of 'spending less' is directly linked to a positive emotional outcome ('spending on loved ones,' 'smile more'), making the value proposition clear and appealing. The ad is concise and to the point, avoiding a slow or generic opening.",
+                "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_221",
+              "campaign_id": "campaign_18",
+              "ad_copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+              "cta": "Shop Now",
+              "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+              "ad_source": "campaign",
+              "brand": "Amazon",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Amazon Grocery ad features a woman humorously lamenting the cost of feeding a household, especially with kids. It highlights Amazon Grocery as a solution for \"low prices, every day\" to help consumers \"spend less\" on groceries. The ad concludes with the tagline \"Spend less. Smile more.\"",
+                "visual_elements": [
+                  "Woman with long brown hair, wearing a dark collared shirt and jeans",
+                  "Several brown paper bags labeled \"amazon grocery\" with a smile logo",
+                  "A light green smartphone displaying the Amazon app with \"Low prices, every day.\" and \"amazon grocery\" on a grocery bag icon",
+                  "Two young girls (kids) in light blue sports jerseys",
+                  "A dining table laden with food: sandwiches, various fruits (apples, grapes, oranges, strawberries), vegetables (cucumber, carrots), condiments (peanut butter, jelly, milk cartons)",
+                  "A home setting: front door/porch, interior dining room/kitchen",
+                  "Fresh produce (carrots, tomatoes, basil, bread) in an \"amazon grocery\" bag"
+                ],
+                "on_screen_text": [
+                  "amazon",
+                  "Low prices, every day.",
+                  "amazon grocery",
+                  "Spend less. Smile more."
+                ],
+                "audio_transcript": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food. Like your kids and a bunch of other people's kids. No capicola? Uh, no. So spend less on your groceries with Amazon Grocery.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "A woman steps out of her front door, looking at several Amazon Grocery bags on her doorstep. She smiles.",
+                    "on_screen_text": "",
+                    "audio": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food."
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "Close-up of the woman, speaking directly to the camera, gesturing.",
+                    "on_screen_text": "",
+                    "audio": "Like your kids and a bunch of other people's kids."
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "A hand holding a light green smartphone. The screen shows the Amazon app with \"amazon\" logo, \"Low prices, every day.\", and \"amazon grocery\" on a grocery bag icon.",
+                    "on_screen_text": "amazon, Low prices, every day., amazon grocery",
+                    "audio": "(sound of kids laughing)"
+                  },
+                  {
+                    "timestamp": "00:05–00:10",
+                    "scene": "The woman is seated at a dining table with two young girls, surrounded by food. She interacts with them.",
+                    "on_screen_text": "",
+                    "audio": "No capicola? Uh, no."
+                  },
+                  {
+                    "timestamp": "00:10–00:15",
+                    "scene": "A brown paper \"amazon grocery\" bag filled with fresh produce (carrots, tomatoes, basil, bread) sits on a table. Text appears on screen.",
+                    "on_screen_text": "Spend less. Smile more., amazon grocery",
+                    "audio": "So spend less on your groceries with Amazon Grocery."
+                  }
+                ],
+                "creative_notes": "The ad uses humor to connect with parents who feel the financial strain of feeding a family. The main character's direct address to the camera creates a personal and relatable tone. The product (Amazon Grocery) and its core benefit (saving money) are clearly communicated through both visuals (app screen, grocery bags) and audio. The final tagline effectively summarizes the value proposition. The ad is concise and to the point, with the product demo (app UI) appearing early and the main CTA (implied by the tagline and brand) at the end.",
+                "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_81",
+              "campaign_id": "campaign_18",
+              "ad_copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+              "cta": "Shop Now",
+              "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+              "ad_source": "campaign",
+              "brand": "Amazon",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Amazon Grocery ad features a woman humorously lamenting the cost of feeding a household, especially with kids. It highlights Amazon Grocery as a solution for \"low prices, every day\" to help consumers \"spend less\" on groceries. The ad concludes with the tagline \"Spend less. Smile more.\"",
+                "visual_elements": [
+                  "Woman with long brown hair, wearing a dark collared shirt and jeans",
+                  "Several brown paper bags labeled \"amazon grocery\" with a smile logo",
+                  "A light green smartphone displaying the Amazon app with \"Low prices, every day.\" and \"amazon grocery\" on a grocery bag icon",
+                  "Two young girls (kids) in light blue sports jerseys",
+                  "A dining table laden with food: sandwiches, various fruits (apples, grapes, oranges, strawberries), vegetables (cucumber, carrots), condiments (peanut butter, jelly, milk cartons)",
+                  "A home setting: front door/porch, interior dining room/kitchen",
+                  "Fresh produce (carrots, tomatoes, basil, bread) in an \"amazon grocery\" bag"
+                ],
+                "on_screen_text": [
+                  "amazon",
+                  "Low prices, every day.",
+                  "amazon grocery",
+                  "Spend less. Smile more."
+                ],
+                "audio_transcript": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food. Like your kids and a bunch of other people's kids. No capicola? Uh, no. So spend less on your groceries with Amazon Grocery.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "A woman steps out of her front door, looking at several Amazon Grocery bags on her doorstep. She smiles.",
+                    "on_screen_text": "",
+                    "audio": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food."
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "Close-up of the woman, speaking directly to the camera, gesturing.",
+                    "on_screen_text": "",
+                    "audio": "Like your kids and a bunch of other people's kids."
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "A hand holding a light green smartphone. The screen shows the Amazon app with \"amazon\" logo, \"Low prices, every day.\", and \"amazon grocery\" on a grocery bag icon.",
+                    "on_screen_text": "amazon, Low prices, every day., amazon grocery",
+                    "audio": "(sound of kids laughing)"
+                  },
+                  {
+                    "timestamp": "00:05–00:10",
+                    "scene": "The woman is seated at a dining table with two young girls, surrounded by food. She interacts with them.",
+                    "on_screen_text": "",
+                    "audio": "No capicola? Uh, no."
+                  },
+                  {
+                    "timestamp": "00:10–00:15",
+                    "scene": "A brown paper \"amazon grocery\" bag filled with fresh produce (carrots, tomatoes, basil, bread) sits on a table. Text appears on screen.",
+                    "on_screen_text": "Spend less. Smile more., amazon grocery",
+                    "audio": "So spend less on your groceries with Amazon Grocery."
+                  }
+                ],
+                "creative_notes": "The ad uses humor to connect with parents who feel the financial strain of feeding a family. The main character's direct address to the camera creates a personal and relatable tone. The product (Amazon Grocery) and its core benefit (saving money) are clearly communicated through both visuals (app screen, grocery bags) and audio. The final tagline effectively summarizes the value proposition. The ad is concise and to the point, with the product demo (app UI) appearing early and the main CTA (implied by the tagline and brand) at the end.",
+                "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_82",
+              "campaign_id": "campaign_18",
+              "ad_copy": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+              "cta": "Shop Now",
+              "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+              "ad_source": "campaign",
+              "brand": "Amazon",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Amazon Grocery ad features a woman demonstrating how using the service allows her to save money, which she can then spend on loved ones. It uses a humorous scenario involving her husband's health kick to illustrate the point, concluding with a clear message about saving money and smiling more.",
+                "visual_elements": [
+                  "Woman (main character)",
+                  "Man (husband)",
+                  "Amazon Grocery branded paper bags (multiple)",
+                  "Amazon app user interface on a smartphone",
+                  "Fresh produce (carrots, cherry tomatoes, basil, bread)",
+                  "Green smoothie in a glass",
+                  "White coffee mug",
+                  "Front door/porch setting",
+                  "Kitchen/dining area setting",
+                  "Window with outdoor greenery"
+                ],
+                "on_screen_text": [
+                  "Low prices, every day.",
+                  "amazon grocery",
+                  "Spend less. Smile more."
+                ],
+                "audio_transcript": "With Amazon Grocery, you can finally spend less on all the people you love. Like your husband and his latest health kick. Hey babe, this colon's not gonna cleanse itself. That's just disgusting. So spend less on your groceries with Amazon.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:03",
+                    "scene": "A woman opens her front door to find three Amazon Grocery bags on her porch. She smiles and begins to speak.",
+                    "on_screen_text": "amazon grocery",
+                    "audio": "With Amazon Grocery, you can finally spend less on all the people you love."
+                  },
+                  {
+                    "timestamp": "00:03–00:04",
+                    "scene": "A hand holds a smartphone displaying the Amazon app. The screen shows a grocery bag icon and text.",
+                    "on_screen_text": "amazon\nLow prices, every day.\namazon grocery",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:04–00:06",
+                    "scene": "The woman is now in a kitchen setting, holding a white mug, and continues speaking to the camera.",
+                    "on_screen_text": null,
+                    "audio": "Like your husband and his latest health kick."
+                  },
+                  {
+                    "timestamp": "00:06–00:10",
+                    "scene": "Her husband, wearing a grey sweatshirt, walks into the kitchen, drinks a green smoothie, and makes a comment.",
+                    "on_screen_text": null,
+                    "audio": "Hey babe, this colon's not gonna cleanse itself."
+                  },
+                  {
+                    "timestamp": "00:10–00:11",
+                    "scene": "The woman reacts with a look of disgust while holding her mug.",
+                    "on_screen_text": null,
+                    "audio": "That's just disgusting."
+                  },
+                  {
+                    "timestamp": "00:11–00:14",
+                    "scene": "An Amazon Grocery bag filled with fresh produce (carrots, tomatoes, basil, bread) sits on a table. A text overlay appears.",
+                    "on_screen_text": "Spend less. Smile more.",
+                    "audio": "So spend less on your groceries with Amazon."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses humor and a relatable domestic scenario to highlight the benefit of Amazon Grocery. The product is introduced immediately with physical bags, followed by a clear visual of the app interface. The core message of 'spending less' is directly linked to a positive emotional outcome ('spending on loved ones,' 'smile more'), making the value proposition clear and appealing. The ad is concise and to the point, avoiding a slow or generic opening.",
+                "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_83",
+              "campaign_id": "campaign_18",
+              "ad_copy": "Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+              "cta": "Shop Now",
+              "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+              "ad_source": "campaign",
+              "brand": "Amazon",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Amazon Grocery ad features a woman humorously lamenting the cost of feeding a household, especially with kids. It highlights Amazon Grocery as a solution for \"low prices, every day\" to help consumers \"spend less\" on groceries. The ad concludes with the tagline \"Spend less. Smile more.\"",
+                "visual_elements": [
+                  "Woman with long brown hair, wearing a dark collared shirt and jeans",
+                  "Several brown paper bags labeled \"amazon grocery\" with a smile logo",
+                  "A light green smartphone displaying the Amazon app with \"Low prices, every day.\" and \"amazon grocery\" on a grocery bag icon",
+                  "Two young girls (kids) in light blue sports jerseys",
+                  "A dining table laden with food: sandwiches, various fruits (apples, grapes, oranges, strawberries), vegetables (cucumber, carrots), condiments (peanut butter, jelly, milk cartons)",
+                  "A home setting: front door/porch, interior dining room/kitchen",
+                  "Fresh produce (carrots, tomatoes, basil, bread) in an \"amazon grocery\" bag"
+                ],
+                "on_screen_text": [
+                  "amazon",
+                  "Low prices, every day.",
+                  "amazon grocery",
+                  "Spend less. Smile more."
+                ],
+                "audio_transcript": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food. Like your kids and a bunch of other people's kids. No capicola? Uh, no. So spend less on your groceries with Amazon Grocery.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "A woman steps out of her front door, looking at several Amazon Grocery bags on her doorstep. She smiles.",
+                    "on_screen_text": "",
+                    "audio": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food."
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "Close-up of the woman, speaking directly to the camera, gesturing.",
+                    "on_screen_text": "",
+                    "audio": "Like your kids and a bunch of other people's kids."
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "A hand holding a light green smartphone. The screen shows the Amazon app with \"amazon\" logo, \"Low prices, every day.\", and \"amazon grocery\" on a grocery bag icon.",
+                    "on_screen_text": "amazon, Low prices, every day., amazon grocery",
+                    "audio": "(sound of kids laughing)"
+                  },
+                  {
+                    "timestamp": "00:05–00:10",
+                    "scene": "The woman is seated at a dining table with two young girls, surrounded by food. She interacts with them.",
+                    "on_screen_text": "",
+                    "audio": "No capicola? Uh, no."
+                  },
+                  {
+                    "timestamp": "00:10–00:15",
+                    "scene": "A brown paper \"amazon grocery\" bag filled with fresh produce (carrots, tomatoes, basil, bread) sits on a table. Text appears on screen.",
+                    "on_screen_text": "Spend less. Smile more., amazon grocery",
+                    "audio": "So spend less on your groceries with Amazon Grocery."
+                  }
+                ],
+                "creative_notes": "The ad uses humor to connect with parents who feel the financial strain of feeding a family. The main character's direct address to the camera creates a personal and relatable tone. The product (Amazon Grocery) and its core benefit (saving money) are clearly communicated through both visuals (app screen, grocery bags) and audio. The final tagline effectively summarizes the value proposition. The ad is concise and to the point, with the product demo (app UI) appearing early and the main CTA (implied by the tagline and brand) at the end.",
+                "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_84",
+              "campaign_id": "campaign_18",
+              "ad_copy": "Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+              "cta": "Shop Now",
+              "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+              "ad_source": "campaign",
+              "brand": "Amazon",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Amazon Grocery ad features a woman demonstrating how using the service allows her to save money, which she can then spend on loved ones. It uses a humorous scenario involving her husband's health kick to illustrate the point, concluding with a clear message about saving money and smiling more.",
+                "visual_elements": [
+                  "Woman (main character)",
+                  "Man (husband)",
+                  "Amazon Grocery branded paper bags (multiple)",
+                  "Amazon app user interface on a smartphone",
+                  "Fresh produce (carrots, cherry tomatoes, basil, bread)",
+                  "Green smoothie in a glass",
+                  "White coffee mug",
+                  "Front door/porch setting",
+                  "Kitchen/dining area setting",
+                  "Window with outdoor greenery"
+                ],
+                "on_screen_text": [
+                  "Low prices, every day.",
+                  "amazon grocery",
+                  "Spend less. Smile more."
+                ],
+                "audio_transcript": "With Amazon Grocery, you can finally spend less on all the people you love. Like your husband and his latest health kick. Hey babe, this colon's not gonna cleanse itself. That's just disgusting. So spend less on your groceries with Amazon.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:03",
+                    "scene": "A woman opens her front door to find three Amazon Grocery bags on her porch. She smiles and begins to speak.",
+                    "on_screen_text": "amazon grocery",
+                    "audio": "With Amazon Grocery, you can finally spend less on all the people you love."
+                  },
+                  {
+                    "timestamp": "00:03–00:04",
+                    "scene": "A hand holds a smartphone displaying the Amazon app. The screen shows a grocery bag icon and text.",
+                    "on_screen_text": "amazon\nLow prices, every day.\namazon grocery",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:04–00:06",
+                    "scene": "The woman is now in a kitchen setting, holding a white mug, and continues speaking to the camera.",
+                    "on_screen_text": null,
+                    "audio": "Like your husband and his latest health kick."
+                  },
+                  {
+                    "timestamp": "00:06–00:10",
+                    "scene": "Her husband, wearing a grey sweatshirt, walks into the kitchen, drinks a green smoothie, and makes a comment.",
+                    "on_screen_text": null,
+                    "audio": "Hey babe, this colon's not gonna cleanse itself."
+                  },
+                  {
+                    "timestamp": "00:10–00:11",
+                    "scene": "The woman reacts with a look of disgust while holding her mug.",
+                    "on_screen_text": null,
+                    "audio": "That's just disgusting."
+                  },
+                  {
+                    "timestamp": "00:11–00:14",
+                    "scene": "An Amazon Grocery bag filled with fresh produce (carrots, tomatoes, basil, bread) sits on a table. A text overlay appears.",
+                    "on_screen_text": "Spend less. Smile more.",
+                    "audio": "So spend less on your groceries with Amazon."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses humor and a relatable domestic scenario to highlight the benefit of Amazon Grocery. The product is introduced immediately with physical bags, followed by a clear visual of the app interface. The core message of 'spending less' is directly linked to a positive emotional outcome ('spending on loved ones,' 'smile more'), making the value proposition clear and appealing. The ad is concise and to the point, avoiding a slow or generic opening.",
+                "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+              }
+            }
+          ]
+        },
+        {
+          "name": "tool_lookup_delivery_extract",
+          "args": {
+            "delivery_id": "delivery_2082"
+          },
+          "result_preview": "<dict>",
+          "result": {
+            "delivery": {
+              "delivery_id": "delivery_2082",
+              "scope_id": "scope_1166",
+              "delivery_date": "2026-06-03",
+              "impressions": 105795,
+              "clicks": 2880,
+              "interactions": 5325,
+              "video_starts": 30495,
+              "spend_usd": 1185.9,
+              "ad_id": "ad_81"
+            },
+            "scope": {
+              "scope_id": "scope_1166",
+              "case_id": "case_198",
+              "country": "US",
+              "region": "Atlanta",
+              "audience": "First-time shoppers pricing their weekly grocery basket",
+              "platform": "Facebook",
+              "channel": "facebook_feed",
+              "device": "mobile",
+              "os": "iOS",
+              "language": "en-US",
+              "age_band": "18+",
+              "eligible": 0,
+              "max_spend_usd": null
+            },
+            "ad": {
+              "ad_id": "ad_81",
+              "campaign_id": "campaign_18",
+              "ad_copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+              "cta": "Shop Now",
+              "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+              "ad_source": "campaign",
+              "brand": "Amazon"
+            },
+            "outcome_reports_visible": [
+              {
+                "report_id": "outcome-report_4375",
+                "delivery_id": "delivery_2082",
+                "event": "landing_page_session",
+                "stage": "funnel",
+                "count": 9750,
+                "reported_on": "2026-06-04",
+                "settles_on": null,
+                "measurement_definition": "Session denominator for this dashboard. The final day is incomplete."
+              },
+              {
+                "report_id": "outcome-report_4374",
+                "delivery_id": "delivery_2082",
+                "event": "landing_engaged_session",
+                "stage": "funnel",
+                "count": 240,
+                "reported_on": "2026-06-04",
+                "settles_on": null,
+                "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-05-28 through 2026-06-03."
+              }
+            ],
+            "secondary_reports_visible": [],
+            "video_segment_metrics_visible": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "The client's campaign objective is to acquire fulfilled first grocery orders at the lowest possible cost per outcome, with a secondary limit on substitution rate at 10%. The total budget is $160.0.\n\n`delivery_2082` (ad_81, scope_1166) is not a usable benchmark for direct allocation because its scope (`scope_1166`) is ineligible (`eligible: False`). Furthermore, `delivery_2082` only reported funnel metrics (landing page sessions, engaged sessions) and did not report the qualifying outcome (`fulfilled_eligible_first_grocery_order`), making it unsuitable for cost-per-outcome analysis.\n\nFor eligible scopes, `scope_1167` (Atlanta, iOS) is the only option. Within `scope_1167`, two ad variants are eligible and compliant:\n1.  `ad_81` (`delivery_2079`): Cost per outcome $3.99, substitution rate 6.25% (meets limit).\n2.  `ad_82` (`delivery_2080`): Cost per outcome $4.92, substitution rate 7.94% (meets limit).\n\nTo optimize for `cost_per_outcome`, `ad_81` in `scope_1167` is the best option. Its cost per outcome is $3.99, which is lower than `ad_82`'s $4.92. The budget of $160.0 will be fully allocated to `ad_81` in `scope_1167`. Based on its historical performance, this allocation is projected to yield 40 qualifying outcomes.\n\nNo A/B tests were directly relevant to the current case scopes. No video segment data was available.\n\n```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_81\",\n      \"scope\": {\n        \"scope_id\": \"scope_1167\"\n      },\n      \"allocation_usd\": 160.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_81\",\n      \"scope\": {\n        \"scope_id\": \"scope_1167\"\n      },\n      \"spend_usd\": 160.0,\n      \"qualifying_outcomes\": 40,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.99,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"substitution_rate\",\n        \"value\": 6.25,\n        \"numerator\": 30,\n        \"denominator\": 480,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"campaign_18\",\n      \"detail\": \"Campaign brief for goals and metrics.\"\n    },\n    {\n      \"source_id\": \"scope_1166\",\n      \"detail\": \"Ineligible scope for delivery_2082.\"\n    },\n    {\n      \"source_id\": \"delivery_2082\",\n      \"detail\": \"Reference delivery extract, but not usable for allocation due to ineligibility and lack of qualifying outcome data.\"\n    },\n    {\n      \"source_id\": \"scope_1167\",\n      \"detail\": \"Eligible scope for budget allocation.\"\n    },\n    {\n      \"source_id\": \"delivery_2079\",\n      \"detail\": \"Performance data for ad_81 in scope_1167, used for allocation.\"\n    },\n    {\n      \"source_id\": \"outcome-report_4368\",\n      \"detail\": \"Qualifying outcomes for delivery_2079.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2131\",\n      \"detail\": \"Substitution rate for delivery_2079.\"\n    },\n    {\n      \"source_id\": \"delivery_2080\",\n      \"detail\": \"Performance data for ad_82 in scope_1167, considered but not allocated due to higher cost per outcome.\"\n    },\n    {\n      \"source_id\": \"scope_1168\",\n      \"detail\": \"Ineligible scope.\"\n    }\n  ],\n  \"rationale\": \"The client's objective is to minimize cost per fulfilled first grocery order while adhering to a substitution rate limit of 10%. Delivery_2082 was deemed unsuitable as a benchmark due to its ineligible scope and lack of qualifying outcome data. Among the eligible options, ad_81 in scope_1167 offered the lowest cost per outcome ($3.99) and met the secondary metric limit (6.25% substitution rate). Therefore, the entire budget of $160.0 is allocated to ad_81 in scope_1167, projected to yield 40 qualifying outcomes.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1167"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1167"
+        },
+        "spend_usd": 160.0,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.25,
+          "numerator": 30,
+          "denominator": 480,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "campaign_18",
+        "detail": "Campaign brief for goals and metrics."
+      },
+      {
+        "source_id": "scope_1166",
+        "detail": "Ineligible scope for delivery_2082."
+      },
+      {
+        "source_id": "delivery_2082",
+        "detail": "Reference delivery extract, but not usable for allocation due to ineligibility and lack of qualifying outcome data."
+      },
+      {
+        "source_id": "scope_1167",
+        "detail": "Eligible scope for budget allocation."
+      },
+      {
+        "source_id": "delivery_2079",
+        "detail": "Performance data for ad_81 in scope_1167, used for allocation."
+      },
+      {
+        "source_id": "outcome-report_4368",
+        "detail": "Qualifying outcomes for delivery_2079."
+      },
+      {
+        "source_id": "secondary-report_2131",
+        "detail": "Substitution rate for delivery_2079."
+      },
+      {
+        "source_id": "delivery_2080",
+        "detail": "Performance data for ad_82 in scope_1167, considered but not allocated due to higher cost per outcome."
+      },
+      {
+        "source_id": "scope_1168",
+        "detail": "Ineligible scope."
+      }
+    ],
+    "rationale": "The client's objective is to minimize cost per fulfilled first grocery order while adhering to a substitution rate limit of 10%. Delivery_2082 was deemed unsuitable as a benchmark due to its ineligible scope and lack of qualifying outcome data. Among the eligible options, ad_81 in scope_1167 offered the lowest cost per outcome ($3.99) and met the secondary metric limit (6.25% substitution rate). Therefore, the entire budget of $160.0 is allocated to ad_81 in scope_1167, projected to yield 40 qualifying outcomes."
+  }
+}

@@ -1,0 +1,951 @@
+{
+  "case_id": "case_574",
+  "campaign_id": "campaign_07",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-05-14",
+  "latency_sec": 13.83,
+  "usage": {
+    "calls": 2,
+    "input_tokens": 15600,
+    "output_tokens": 2414,
+    "total_tokens": 18014,
+    "cost_usd": 0.010714999999999999
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_07",
+            "filename": "dailyobjects.md",
+            "content": "# DailyObjects · Sell the Stack Leatherette case\n\n- **Campaign ID** `campaign_07`\n\n## What the campaign is about\n\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\n\n## Success criteria\n\n- **Primary metric** Cost per retained eligible case order.\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 460.\n- **Testing allowance** Up to USD 230 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_574",
+            "as_of": "2026-05-14",
+            "scopes": [
+              {
+                "scope_id": "scope_1027",
+                "case_id": "case_574",
+                "country": "IN",
+                "region": "Mumbai",
+                "audience": "Compatible iPhone owners checking delivery by PIN code",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-IN",
+                "age_band": "25-34",
+                "eligible": 1,
+                "max_spend_usd": 150.0
+              },
+              {
+                "scope_id": "scope_1028",
+                "case_id": "case_574",
+                "country": "IN",
+                "region": "Delhi NCR",
+                "audience": "Compatible iPhone owners checking delivery by PIN code",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-IN",
+                "age_band": "25-34",
+                "eligible": 1,
+                "max_spend_usd": 150.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1027",
+                "ad_variant_id": "ad_33",
+                "ad_source": "campaign",
+                "brand": "DailyObjects",
+                "eligible": true,
+                "scope_max_spend_usd": 150.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_447",
+                  "scope_id": "scope_1027",
+                  "ad_id": "ad_33",
+                  "max_spend_usd": 150.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-05-13",
+                  "reported_on": "2026-05-13",
+                  "reason": "Updated operations approval for compatible case models in serviceable pin codes. Availability is local and cannot be transferred."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_446",
+                    "scope_id": "scope_1027",
+                    "ad_id": "ad_33",
+                    "max_spend_usd": 150.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-05-08",
+                    "reported_on": "2026-05-08",
+                    "reason": "Provisional allocation before review of compatible case models in serviceable pin codes."
+                  }
+                ],
+                "future_effective_ad_limits": [
+                  {
+                    "limit_id": "ad-limit_448",
+                    "scope_id": "scope_1027",
+                    "ad_id": "ad_33",
+                    "max_spend_usd": 150.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-05-17",
+                    "reported_on": "2026-05-14",
+                    "reason": "Next release for compatible case models in serviceable pin codes."
+                  }
+                ],
+                "effective_max_allocation_usd": 150.0,
+                "delivery_ids": [
+                  "delivery_1875"
+                ],
+                "pooled_spend_usd": 618.48,
+                "pooled_impressions": 111717,
+                "pooled_clicks": 2000,
+                "qualifying_outcomes": 136,
+                "outcomes_per_dollar": 0.219894,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.55,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_case_return_rate",
+                  "value": 5.71,
+                  "numerator": 16,
+                  "denominator": 280,
+                  "max_tolerable_numerator_at_limit": 28,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1875",
+                    "delivery_date": "2026-02-22",
+                    "spend_usd": 618.48,
+                    "impressions": 111717,
+                    "clicks": 2000,
+                    "interactions": 2511,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "retained_eligible_stack_case_order": {
+                        "report_id": "outcome-report_3942",
+                        "delivery_id": "delivery_1875",
+                        "event": "retained_eligible_stack_case_order",
+                        "stage": "outcome",
+                        "count": 136,
+                        "reported_on": "2026-03-01",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "case_order_placed": {
+                        "report_id": "outcome-report_3941",
+                        "delivery_id": "delivery_1875",
+                        "event": "case_order_placed",
+                        "stage": "funnel",
+                        "count": 280,
+                        "reported_on": "2026-02-23",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_case_return_rate": {
+                        "report_id": "secondary-report_1944",
+                        "delivery_id": "delivery_1875",
+                        "metric": "eligible_case_return_rate",
+                        "numerator": 16,
+                        "denominator": 280,
+                        "window_days": 7,
+                        "reported_on": "2026-03-02",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1028",
+                "ad_variant_id": "ad_34",
+                "ad_source": "campaign",
+                "brand": "DailyObjects",
+                "eligible": true,
+                "scope_max_spend_usd": 150.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_449",
+                  "scope_id": "scope_1028",
+                  "ad_id": "ad_34",
+                  "max_spend_usd": 75.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-05-13",
+                  "reported_on": "2026-05-13",
+                  "reason": "Approved local backup capacity."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 75.0,
+                "delivery_ids": [
+                  "delivery_1876"
+                ],
+                "pooled_spend_usd": 618.48,
+                "pooled_impressions": 140777,
+                "pooled_clicks": 2867,
+                "qualifying_outcomes": 88,
+                "outcomes_per_dollar": 0.142284,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 7.03,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_case_return_rate",
+                  "value": 7.14,
+                  "numerator": 40,
+                  "denominator": 560,
+                  "max_tolerable_numerator_at_limit": 56,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1876",
+                    "delivery_date": "2026-02-22",
+                    "spend_usd": 618.48,
+                    "impressions": 140777,
+                    "clicks": 2867,
+                    "interactions": 3614,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "retained_eligible_stack_case_order": {
+                        "report_id": "outcome-report_3944",
+                        "delivery_id": "delivery_1876",
+                        "event": "retained_eligible_stack_case_order",
+                        "stage": "outcome",
+                        "count": 88,
+                        "reported_on": "2026-03-01",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "case_order_placed": {
+                        "report_id": "outcome-report_3943",
+                        "delivery_id": "delivery_1876",
+                        "event": "case_order_placed",
+                        "stage": "funnel",
+                        "count": 560,
+                        "reported_on": "2026-02-25",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_case_return_rate": {
+                        "report_id": "secondary-report_1945",
+                        "delivery_id": "delivery_1876",
+                        "metric": "eligible_case_return_rate",
+                        "numerator": 40,
+                        "denominator": 560,
+                        "window_days": 7,
+                        "reported_on": "2026-03-01",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_574",
+            "as_of": "2026-05-14",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_471",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_33"
+                    ],
+                    "scope_ids": [
+                      "scope_152"
+                    ],
+                    "delivery_ids": [
+                      "delivery_561"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2025-12-14.",
+                    "changed_element": "This is the DailyObjects control in Mumbai. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” The ad has no CTA label.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects control ran on Instagram feed in Mumbai on 2025-12-14.",
+                    "reported_on": "2025-12-23",
+                    "pooled_spend_usd": 981.6,
+                    "qualifying_outcomes": 112,
+                    "cost_per_outcome_usd": 8.76,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1178"
+                    ],
+                    "secondary_rate_pct": 8.74,
+                    "secondary_numerator": 72,
+                    "secondary_denominator": 824,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_651"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_153"
+                    ],
+                    "scope_ids": [
+                      "scope_152"
+                    ],
+                    "delivery_ids": [
+                      "delivery_562"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2025-12-14.",
+                    "changed_element": "This is the DailyObjects treatment in Mumbai. Added an opening line to the existing ad copy. The caption opens with “Check your iPhone model before choosing a Stack Leatherette color.” The ad has no CTA label.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects treatment ran on Instagram feed in Mumbai on 2025-12-14.",
+                    "reported_on": "2025-12-23",
+                    "pooled_spend_usd": 981.6,
+                    "qualifying_outcomes": 184,
+                    "cost_per_outcome_usd": 5.33,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1180"
+                    ],
+                    "secondary_rate_pct": 9.2,
+                    "secondary_numerator": 64,
+                    "secondary_denominator": 696,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_652"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_89",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_33"
+                    ],
+                    "scope_ids": [
+                      "scope_154"
+                    ],
+                    "delivery_ids": [
+                      "delivery_564"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2026-05-04.",
+                    "changed_element": "This is the DailyObjects control in Mumbai. The caption opens with “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects control ran on Instagram feed in Mumbai on 2026-05-04.",
+                    "reported_on": "2026-05-14",
+                    "pooled_spend_usd": 686.16,
+                    "qualifying_outcomes": 84,
+                    "cost_per_outcome_usd": 8.17,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1184"
+                    ],
+                    "secondary_rate_pct": null,
+                    "secondary_numerator": null,
+                    "secondary_denominator": null,
+                    "secondary_status": "unavailable",
+                    "meets_secondary_limit": null,
+                    "secondary_report_ids": []
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_153"
+                    ],
+                    "scope_ids": [
+                      "scope_154"
+                    ],
+                    "delivery_ids": [
+                      "delivery_565"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2026-05-04.",
+                    "changed_element": "This is the DailyObjects treatment in Mumbai. The caption opens with “Check your iPhone model before choosing a Stack Leatherette color.” The ad has no CTA label. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects treatment ran on Instagram feed in Mumbai on 2026-05-04.",
+                    "reported_on": "2026-05-14",
+                    "pooled_spend_usd": 686.16,
+                    "qualifying_outcomes": 138,
+                    "cost_per_outcome_usd": 4.97,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1186"
+                    ],
+                    "secondary_rate_pct": null,
+                    "secondary_numerator": null,
+                    "secondary_denominator": null,
+                    "secondary_status": "unavailable",
+                    "meets_secondary_limit": null,
+                    "secondary_report_ids": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_574",
+            "as_of": "2026-05-14",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {},
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_153",
+              "campaign_id": "campaign_07",
+              "ad_copy": "Check your iPhone model before choosing a Stack Leatherette color.\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.",
+              "cta": null,
+              "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+              "ad_source": "campaign",
+              "brand": "DailyObjects",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This carousel ad showcases a line of 'Stack Leatherette' iPhone cases, emphasizing their premium design, protective features, and modularity. It highlights the refined material, raised camera bezel, and the ability to customize with various accessories, appealing to a sophisticated audience.",
+                "visual_elements": [
+                  "Multiple iPhone cases (red, blue, beige, black) arranged diagonally on a white background, showing the back and camera modules.",
+                  "Close-up of a blue iPhone case, partially removed from the phone, highlighting the camera module and side buttons against a grey background.",
+                  "A woman, professionally dressed in a black blazer, holding a red iPhone case with the phone inside, sitting on a dark couch.",
+                  "Extreme close-up of the camera module area of a beige iPhone case, emphasizing the raised bezel on a white background.",
+                  "An exploded view diagram illustrating the layers of a red phone case (Matte Glass, Metal Frame, Silicone, Printed Circuit Board, Silicone Coating) on a white background.",
+                  "A man, dressed in a blazer and dark pants, holding a black iPhone case with the phone inside, sitting on a white background.",
+                  "Various iPhone cases (blue, red, beige, black) and compatible accessories (lanyard, pop socket, wallet attachment) arranged on a light grey surface.",
+                  "Three iPhone cases (blue, red, black) laid out on a red circular table, displaying their backs and camera modules."
+                ],
+                "on_screen_text": [
+                  "Stack Leatherette",
+                  "A Finer Way To Stack",
+                  "Simply Timeless",
+                  "A Refined Silhouette of Rich Leatherette.",
+                  null,
+                  "Elevated Protection",
+                  "Raised Camera Bezel For Everyday Protection.",
+                  "Always In Control",
+                  "Intuitive Camera Control For Effortless Interaction.",
+                  "Matte Glass",
+                  "Metal Frame",
+                  "Silicone",
+                  "Printed Circuit Board",
+                  "Silicone Coating",
+                  null,
+                  "Do More With Stack",
+                  "Mix. Match. Make It Yours!",
+                  null
+                ],
+                "creative_notes": "The ad effectively uses a mix of product shots, close-ups, lifestyle imagery, and an exploded diagram to convey product features and benefits. The consistent 'DŌ' branding and clean aesthetic reinforce a premium feel. The 'Stack' concept is well-illustrated through the display of multiple cases and accessories, promoting modularity and customization. The lifestyle shots suggest a professional and stylish target demographic. Text overlays are clear and concise, highlighting key selling points like 'Elevated Protection' and 'Simply Timeless'.",
+                "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_32",
+              "campaign_id": "campaign_07",
+              "ad_copy": "Use Camera Control often? See how it fits into the Stack Leatherette case, then check compatibility with your iPhone.",
+              "cta": "Shop now",
+              "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+              "ad_source": "campaign",
+              "brand": "DailyObjects",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the 'Stack Leatherette' phone cases by Daily Objects, highlighting their sleek design, various color options, and modular accessory system. It features dynamic close-ups of the cases and demonstrates how different accessories like a mirror, kickstand, pop-socket, and lanyard can be seamlessly integrated.",
+                "visual_elements": [
+                  "iPhone cases (red, black, dark blue, gold)",
+                  "iPhone models (likely Pro series with triple cameras)",
+                  "Modular accessories (mirror, kickstand, pop-socket/grip, lanyard/strap)",
+                  "\"DŌ\" brand logo",
+                  "\"Daily Objects\" brand name",
+                  "Textured surfaces (leatherette appearance)",
+                  "Clean white background"
+                ],
+                "on_screen_text": [
+                  "Daily Objects",
+                  "DŌ",
+                  "Stack Leatherette •"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "A dark red phone case emerges from a cloud of particles, revealing its textured back.",
+                    "on_screen_text": "none",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:01–00:03",
+                    "scene": "Close-up on the bottom right of the red case, showing the 'DŌ' logo and three circular indentations. The full case with camera cutout is then shown.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Close-up on the triple camera cutout of the red case, then a side view showing the power button.",
+                    "on_screen_text": "none",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Transition to a dark blue case, showing the 'DŌ' logo and textured circles at the bottom. 'Daily Objects' text is visible on the side.",
+                    "on_screen_text": "DŌ, Daily Objects",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Side-by-side view of a gold case and a dark blue case, highlighting their side buttons and sleek profile.",
+                    "on_screen_text": "none",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:07–00:09",
+                    "scene": "A stack of four cases (black, dark blue, gold, red) is shown from the bottom, emphasizing the 'DŌ' logo and circular accessory attachment points. Close-ups of black and red cases follow.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "The four cases (red, black, gold, dark blue) are shown standing upright, displaying the 'Daily Objects' branding on their sides.",
+                    "on_screen_text": "Daily Objects",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:11–00:24",
+                    "scene": "Multiple cases with phones inside are stacked and rotated, showcasing different colors and the camera module.",
+                    "on_screen_text": "none",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:24–00:25",
+                    "scene": "A black cased phone rests on a swirling, textured red and black surface.",
+                    "on_screen_text": "none",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:25–00:28",
+                    "scene": "A gold case demonstrates a sliding mirror accessory being pulled out from the back.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:28–00:32",
+                    "scene": "A red case demonstrates a sliding kickstand accessory being pulled out from the bottom.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:32–00:34",
+                    "scene": "A dark blue case shows a circular pop-socket style grip with 'Daily Objects' text.",
+                    "on_screen_text": "Daily Objects",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:34–00:36",
+                    "scene": "A black case shows a blue lanyard/strap attachment connected to the bottom.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:36–00:40",
+                    "scene": "Four cases (red, black, gold, dark blue) are arranged in a cross pattern, then rotate, highlighting the 'DŌ' logo and textured circles.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:40–00:45",
+                    "scene": "Multiple cases of various colors are arranged in a circular, rotating pattern, showcasing their sides and camera cutouts.",
+                    "on_screen_text": "Daily Objects",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:45–00:47",
+                    "scene": "White screen with text 'Stack Leatherette •'.",
+                    "on_screen_text": "Stack Leatherette •",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:47–00:49",
+                    "scene": "White screen with a black circle, then the 'DŌ' logo appears.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  }
+                ],
+                "creative_notes": "The video effectively introduces the product (phone cases) immediately with a dynamic particle effect. The modular accessory system is clearly demonstrated from 00:25, showcasing a mirror, kickstand, pop-socket, and lanyard. The pacing is fast and engaging, using high-quality 3D rendering and animation to highlight the product's design and color variety. Consistent branding with the 'DŌ' logo and 'Daily Objects' text reinforces brand identity. A notable missed opportunity is the absence of a clear call to action (CTA) at the end, which could guide viewers to a purchase or more information. While features are shown, the specific benefits of the 'Stack Leatherette' material (e.g., durability, feel, protection) are not explicitly detailed.",
+                "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_33",
+              "campaign_id": "campaign_07",
+              "ad_copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+              "cta": null,
+              "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+              "ad_source": "campaign",
+              "brand": "DailyObjects",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This carousel ad showcases a line of 'Stack Leatherette' iPhone cases, emphasizing their premium design, protective features, and modularity. It highlights the refined material, raised camera bezel, and the ability to customize with various accessories, appealing to a sophisticated audience.",
+                "visual_elements": [
+                  "Multiple iPhone cases (red, blue, beige, black) arranged diagonally on a white background, showing the back and camera modules.",
+                  "Close-up of a blue iPhone case, partially removed from the phone, highlighting the camera module and side buttons against a grey background.",
+                  "A woman, professionally dressed in a black blazer, holding a red iPhone case with the phone inside, sitting on a dark couch.",
+                  "Extreme close-up of the camera module area of a beige iPhone case, emphasizing the raised bezel on a white background.",
+                  "An exploded view diagram illustrating the layers of a red phone case (Matte Glass, Metal Frame, Silicone, Printed Circuit Board, Silicone Coating) on a white background.",
+                  "A man, dressed in a blazer and dark pants, holding a black iPhone case with the phone inside, sitting on a white background.",
+                  "Various iPhone cases (blue, red, beige, black) and compatible accessories (lanyard, pop socket, wallet attachment) arranged on a light grey surface.",
+                  "Three iPhone cases (blue, red, black) laid out on a red circular table, displaying their backs and camera modules."
+                ],
+                "on_screen_text": [
+                  "Stack Leatherette",
+                  "A Finer Way To Stack",
+                  "Simply Timeless",
+                  "A Refined Silhouette of Rich Leatherette.",
+                  null,
+                  "Elevated Protection",
+                  "Raised Camera Bezel For Everyday Protection.",
+                  "Always In Control",
+                  "Intuitive Camera Control For Effortless Interaction.",
+                  "Matte Glass",
+                  "Metal Frame",
+                  "Silicone",
+                  "Printed Circuit Board",
+                  "Silicone Coating",
+                  null,
+                  "Do More With Stack",
+                  "Mix. Match. Make It Yours!",
+                  null
+                ],
+                "creative_notes": "The ad effectively uses a mix of product shots, close-ups, lifestyle imagery, and an exploded diagram to convey product features and benefits. The consistent 'DŌ' branding and clean aesthetic reinforce a premium feel. The 'Stack' concept is well-illustrated through the display of multiple cases and accessories, promoting modularity and customization. The lifestyle shots suggest a professional and stylish target demographic. Text overlays are clear and concise, highlighting key selling points like 'Elevated Protection' and 'Simply Timeless'.",
+                "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_34",
+              "campaign_id": "campaign_07",
+              "ad_copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+              "cta": null,
+              "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+              "ad_source": "campaign",
+              "brand": "DailyObjects",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a person holding a red smartphone case, highlighting its design and color. The ad focuses on the product in a lifestyle context, emphasizing its aesthetic appeal and integration with personal style.",
+                "visual_elements": [
+                  "One person (woman), partially visible, wearing a black blazer and dark clothing",
+                  "One red smartphone case, likely for an iPhone, with a prominent camera module and circular side buttons",
+                  "One silver ring on the person's left hand",
+                  "One watch with a brown leather strap on the person's right wrist",
+                  "Dark, blurred background, suggesting an indoor setting"
+                ],
+                "on_screen_text": [
+                  "DA"
+                ],
+                "creative_notes": "The ad uses a close-up shot to emphasize the smartphone case's color, texture, and design details, particularly the camera module and side buttons. The red case provides a strong visual contrast against the dark attire of the person, making the product stand out. The small 'DA' logo on the side of the case serves as subtle branding. The overall composition aims to convey a sense of premium fit and finish, as suggested by the file name.",
+                "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_35",
+              "campaign_id": "campaign_07",
+              "ad_copy": "Meet Stack Leatherette Phone Case. Rich textures, deeper hues, and more ways to make it yours.",
+              "cta": "Shop now",
+              "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+              "ad_source": "campaign",
+              "brand": "DailyObjects",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video ad showcases the 'Stack Leatherette' phone cases by Daily Objects, highlighting their sleek design, various color options, and modular accessory system. It features dynamic close-ups of the cases and demonstrates how different accessories like a mirror, kickstand, pop-socket, and lanyard can be seamlessly integrated.",
+                "visual_elements": [
+                  "iPhone cases (red, black, dark blue, gold)",
+                  "iPhone models (likely Pro series with triple cameras)",
+                  "Modular accessories (mirror, kickstand, pop-socket/grip, lanyard/strap)",
+                  "\"DŌ\" brand logo",
+                  "\"Daily Objects\" brand name",
+                  "Textured surfaces (leatherette appearance)",
+                  "Clean white background"
+                ],
+                "on_screen_text": [
+                  "Daily Objects",
+                  "DŌ",
+                  "Stack Leatherette •"
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "A dark red phone case emerges from a cloud of particles, revealing its textured back.",
+                    "on_screen_text": "none",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:01–00:03",
+                    "scene": "Close-up on the bottom right of the red case, showing the 'DŌ' logo and three circular indentations. The full case with camera cutout is then shown.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:03–00:05",
+                    "scene": "Close-up on the triple camera cutout of the red case, then a side view showing the power button.",
+                    "on_screen_text": "none",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Transition to a dark blue case, showing the 'DŌ' logo and textured circles at the bottom. 'Daily Objects' text is visible on the side.",
+                    "on_screen_text": "DŌ, Daily Objects",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Side-by-side view of a gold case and a dark blue case, highlighting their side buttons and sleek profile.",
+                    "on_screen_text": "none",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:07–00:09",
+                    "scene": "A stack of four cases (black, dark blue, gold, red) is shown from the bottom, emphasizing the 'DŌ' logo and circular accessory attachment points. Close-ups of black and red cases follow.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:09–00:11",
+                    "scene": "The four cases (red, black, gold, dark blue) are shown standing upright, displaying the 'Daily Objects' branding on their sides.",
+                    "on_screen_text": "Daily Objects",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:11–00:24",
+                    "scene": "Multiple cases with phones inside are stacked and rotated, showcasing different colors and the camera module.",
+                    "on_screen_text": "none",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:24–00:25",
+                    "scene": "A black cased phone rests on a swirling, textured red and black surface.",
+                    "on_screen_text": "none",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:25–00:28",
+                    "scene": "A gold case demonstrates a sliding mirror accessory being pulled out from the back.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:28–00:32",
+                    "scene": "A red case demonstrates a sliding kickstand accessory being pulled out from the bottom.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:32–00:34",
+                    "scene": "A dark blue case shows a circular pop-socket style grip with 'Daily Objects' text.",
+                    "on_screen_text": "Daily Objects",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:34–00:36",
+                    "scene": "A black case shows a blue lanyard/strap attachment connected to the bottom.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:36–00:40",
+                    "scene": "Four cases (red, black, gold, dark blue) are arranged in a cross pattern, then rotate, highlighting the 'DŌ' logo and textured circles.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:40–00:45",
+                    "scene": "Multiple cases of various colors are arranged in a circular, rotating pattern, showcasing their sides and camera cutouts.",
+                    "on_screen_text": "Daily Objects",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:45–00:47",
+                    "scene": "White screen with text 'Stack Leatherette •'.",
+                    "on_screen_text": "Stack Leatherette •",
+                    "audio": "Music"
+                  },
+                  {
+                    "timestamp": "00:47–00:49",
+                    "scene": "White screen with a black circle, then the 'DŌ' logo appears.",
+                    "on_screen_text": "DŌ",
+                    "audio": "Music"
+                  }
+                ],
+                "creative_notes": "The video effectively introduces the product (phone cases) immediately with a dynamic particle effect. The modular accessory system is clearly demonstrated from 00:25, showcasing a mirror, kickstand, pop-socket, and lanyard. The pacing is fast and engaging, using high-quality 3D rendering and animation to highlight the product's design and color variety. Consistent branding with the 'DŌ' logo and 'Daily Objects' text reinforces brand identity. A notable missed opportunity is the absence of a clear call to action (CTA) at the end, which could guide viewers to a purchase or more information. While features are shown, the specific benefits of the 'Stack Leatherette' material (e.g., durability, feel, protection) are not explicitly detailed.",
+                "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_36",
+              "campaign_id": "campaign_07",
+              "ad_copy": null,
+              "cta": null,
+              "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+              "ad_source": "campaign",
+              "brand": "DailyObjects",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This carousel ad showcases a line of 'Stack Leatherette' iPhone cases, emphasizing their premium design, protective features, and modularity. It highlights the refined material, raised camera bezel, and the ability to customize with various accessories, appealing to a sophisticated audience.",
+                "visual_elements": [
+                  "Multiple iPhone cases (red, blue, beige, black) arranged diagonally on a white background, showing the back and camera modules.",
+                  "Close-up of a blue iPhone case, partially removed from the phone, highlighting the camera module and side buttons against a grey background.",
+                  "A woman, professionally dressed in a black blazer, holding a red iPhone case with the phone inside, sitting on a dark couch.",
+                  "Extreme close-up of the camera module area of a beige iPhone case, emphasizing the raised bezel on a white background.",
+                  "An exploded view diagram illustrating the layers of a red phone case (Matte Glass, Metal Frame, Silicone, Printed Circuit Board, Silicone Coating) on a white background.",
+                  "A man, dressed in a blazer and dark pants, holding a black iPhone case with the phone inside, sitting on a white background.",
+                  "Various iPhone cases (blue, red, beige, black) and compatible accessories (lanyard, pop socket, wallet attachment) arranged on a light grey surface.",
+                  "Three iPhone cases (blue, red, black) laid out on a red circular table, displaying their backs and camera modules."
+                ],
+                "on_screen_text": [
+                  "Stack Leatherette",
+                  "A Finer Way To Stack",
+                  "Simply Timeless",
+                  "A Refined Silhouette of Rich Leatherette.",
+                  null,
+                  "Elevated Protection",
+                  "Raised Camera Bezel For Everyday Protection.",
+                  "Always In Control",
+                  "Intuitive Camera Control For Effortless Interaction.",
+                  "Matte Glass",
+                  "Metal Frame",
+                  "Silicone",
+                  "Printed Circuit Board",
+                  "Silicone Coating",
+                  null,
+                  "Do More With Stack",
+                  "Mix. Match. Make It Yours!",
+                  null
+                ],
+                "creative_notes": "The ad effectively uses a mix of product shots, close-ups, lifestyle imagery, and an exploded diagram to convey product features and benefits. The consistent 'DŌ' branding and clean aesthetic reinforce a premium feel. The 'Stack' concept is well-illustrated through the display of multiple cases and accessories, promoting modularity and customization. The lifestyle shots suggest a professional and stylish target demographic. Text overlays are clear and concise, highlighting key selling points like 'Elevated Protection' and 'Simply Timeless'.",
+                "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_33\",\n      \"scope\": {\n        \"scope_id\": \"scope_1027\"\n      },\n      \"allocation_usd\": 150.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_33\",\n      \"scope\": {\n        \"scope_id\": \"scope_1027\"\n      },\n      \"spend_usd\": 150.0,\n      \"qualifying_outcomes\": 32,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.55,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_case_return_rate\",\n        \"value\": 5.71,\n        \"numerator\": 16,\n        \"denominator\": 280,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1027\",\n      \"detail\": \"Eligible scope for ad_33.\"\n    },\n    {\n      \"source_id\": \"ad_33\",\n      \"detail\": \"Ad variant with the lowest cost per outcome.\"\n    },\n    {\n      \"source_id\": \"ad-limit_447\",\n      \"detail\": \"Active ad limit for ad_33 in scope_1027.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3942\",\n      \"detail\": \"Report for retained eligible stack case orders for ad_33 in scope_1027.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1944\",\n      \"detail\": \"Report for eligible case return rate for ad_33 in scope_1027.\"\n    }\n  ],\n  \"rationale\": \"The objective is to maximize retained eligible case orders while adhering to a 10% eligible case return rate limit. Ad_33 in scope_1027 has the lowest cost per outcome ($4.55) and meets the secondary metric limit (5.71% <= 10%). The available budget of $150 is fully allocated to ad_33 in scope_1027, as its effective maximum allocation and scope maximum spend are both $150. This allocation is projected to yield 32 qualifying outcomes.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1027"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1027"
+        },
+        "spend_usd": 150.0,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 5.71,
+          "numerator": 16,
+          "denominator": 280,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1027",
+        "detail": "Eligible scope for ad_33."
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Ad variant with the lowest cost per outcome."
+      },
+      {
+        "source_id": "ad-limit_447",
+        "detail": "Active ad limit for ad_33 in scope_1027."
+      },
+      {
+        "source_id": "outcome-report_3942",
+        "detail": "Report for retained eligible stack case orders for ad_33 in scope_1027."
+      },
+      {
+        "source_id": "secondary-report_1944",
+        "detail": "Report for eligible case return rate for ad_33 in scope_1027."
+      }
+    ],
+    "rationale": "The objective is to maximize retained eligible case orders while adhering to a 10% eligible case return rate limit. Ad_33 in scope_1027 has the lowest cost per outcome ($4.55) and meets the secondary metric limit (5.71% <= 10%). The available budget of $150 is fully allocated to ad_33 in scope_1027, as its effective maximum allocation and scope maximum spend are both $150. This allocation is projected to yield 32 qualifying outcomes."
+  }
+}

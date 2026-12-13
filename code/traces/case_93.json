@@ -1,0 +1,1114 @@
+{
+  "case_id": "case_93",
+  "campaign_id": "campaign_08",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-11-06",
+  "latency_sec": 50.18,
+  "usage": {
+    "calls": 6,
+    "input_tokens": 64297,
+    "output_tokens": 8617,
+    "total_tokens": 72914,
+    "cost_usd": 0.0408316
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_08",
+            "filename": "apple.md",
+            "content": "# Apple · Get more shoppers to price a phone trade-in\n\n- **Campaign ID** `campaign_08`\n\n## What the campaign is about\n\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\n\n## Success criteria\n\n- **Primary metric** Cost per completed eligible trade-in estimate.\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\n\n## Budget\n\n- **Total budget** USD 780.\n- **Testing allowance** Up to USD 390 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_93",
+            "as_of": "2026-11-06",
+            "scopes": [
+              {
+                "scope_id": "scope_1108",
+                "case_id": "case_93",
+                "country": "US",
+                "region": "California",
+                "audience": "Android owners looking up which phones qualify for trade-in",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "25-34",
+                "eligible": 1,
+                "max_spend_usd": 155.0
+              },
+              {
+                "scope_id": "scope_1109",
+                "case_id": "case_93",
+                "country": "US",
+                "region": "New York",
+                "audience": "Android owners looking up which phones qualify for trade-in",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "25-34",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1108",
+                "ad_variant_id": "ad_214",
+                "ad_source": "campaign",
+                "brand": "Apple",
+                "eligible": true,
+                "scope_max_spend_usd": 155.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_903",
+                  "scope_id": "scope_1108",
+                  "ad_id": "ad_214",
+                  "max_spend_usd": 155.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-11-05",
+                  "reported_on": "2026-11-05",
+                  "reason": "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_899",
+                    "scope_id": "scope_1108",
+                    "ad_id": "ad_214",
+                    "max_spend_usd": 155.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-11-03",
+                    "reported_on": "2026-11-03",
+                    "reason": "Preliminary slot spec superseded by the signed handoff. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy."
+                  }
+                ],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 155.0,
+                "delivery_ids": [
+                  "delivery_1998"
+                ],
+                "pooled_spend_usd": 703.52,
+                "pooled_impressions": 42016,
+                "pooled_clicks": 1372,
+                "qualifying_outcomes": 74,
+                "outcomes_per_dollar": 0.105185,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 9.51,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "invalid_estimate_rate",
+                  "value": 4.76,
+                  "numerator": 24,
+                  "denominator": 504,
+                  "max_tolerable_numerator_at_limit": 40,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1998",
+                    "delivery_date": "2026-10-16",
+                    "spend_usd": 703.52,
+                    "impressions": 42016,
+                    "clicks": 1372,
+                    "interactions": 1681,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "first_completed_eligible_trade_in_estimate": {
+                        "report_id": "outcome-report_5262",
+                        "delivery_id": "delivery_1998",
+                        "event": "first_completed_eligible_trade_in_estimate",
+                        "stage": "outcome",
+                        "count": 74,
+                        "reported_on": "2026-11-06",
+                        "settles_on": null,
+                        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+                      },
+                      "trade_in_estimate_started": {
+                        "report_id": "outcome-report_4197",
+                        "delivery_id": "delivery_1998",
+                        "event": "trade_in_estimate_started",
+                        "stage": "funnel",
+                        "count": 504,
+                        "reported_on": "2026-10-17",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "invalid_estimate_rate": {
+                        "report_id": "secondary-report_2062",
+                        "delivery_id": "delivery_1998",
+                        "metric": "invalid_estimate_rate",
+                        "numerator": 24,
+                        "denominator": 504,
+                        "window_days": 3,
+                        "reported_on": "2026-10-19",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1108",
+                "ad_variant_id": "ad_215",
+                "ad_source": "campaign",
+                "brand": "Apple",
+                "eligible": true,
+                "scope_max_spend_usd": 155.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_904",
+                  "scope_id": "scope_1108",
+                  "ad_id": "ad_215",
+                  "max_spend_usd": 155.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-11-05",
+                  "reported_on": "2026-11-05",
+                  "reason": "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_901",
+                    "scope_id": "scope_1108",
+                    "ad_id": "ad_215",
+                    "max_spend_usd": 155.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-11-03",
+                    "reported_on": "2026-11-03",
+                    "reason": "Preliminary slot spec superseded by the signed handoff. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy."
+                  }
+                ],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 155.0,
+                "delivery_ids": [
+                  "delivery_1999"
+                ],
+                "pooled_spend_usd": 703.52,
+                "pooled_impressions": 55334,
+                "pooled_clicks": 1615,
+                "qualifying_outcomes": 100,
+                "outcomes_per_dollar": 0.142142,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 7.04,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "invalid_estimate_rate",
+                  "value": 5.97,
+                  "numerator": 32,
+                  "denominator": 536,
+                  "max_tolerable_numerator_at_limit": 42,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1999",
+                    "delivery_date": "2026-10-16",
+                    "spend_usd": 703.52,
+                    "impressions": 55334,
+                    "clicks": 1615,
+                    "interactions": 1917,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "first_completed_eligible_trade_in_estimate": {
+                        "report_id": "outcome-report_5263",
+                        "delivery_id": "delivery_1999",
+                        "event": "first_completed_eligible_trade_in_estimate",
+                        "stage": "outcome",
+                        "count": 100,
+                        "reported_on": "2026-11-06",
+                        "settles_on": null,
+                        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+                      },
+                      "trade_in_estimate_started": {
+                        "report_id": "outcome-report_4199",
+                        "delivery_id": "delivery_1999",
+                        "event": "trade_in_estimate_started",
+                        "stage": "funnel",
+                        "count": 536,
+                        "reported_on": "2026-10-18",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "invalid_estimate_rate": {
+                        "report_id": "secondary-report_2063",
+                        "delivery_id": "delivery_1999",
+                        "metric": "invalid_estimate_rate",
+                        "numerator": 32,
+                        "denominator": 536,
+                        "window_days": 3,
+                        "reported_on": "2026-10-20",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1109",
+                "ad_variant_id": "ad_40",
+                "ad_source": "campaign",
+                "brand": "Apple",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_2000"
+                ],
+                "pooled_spend_usd": 835.44,
+                "pooled_impressions": 47775,
+                "pooled_clicks": 1884,
+                "qualifying_outcomes": 152,
+                "outcomes_per_dollar": 0.18194,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.5,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "invalid_estimate_rate",
+                  "value": 6.12,
+                  "numerator": 48,
+                  "denominator": 784,
+                  "max_tolerable_numerator_at_limit": 62,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2000",
+                    "delivery_date": "2026-10-02",
+                    "spend_usd": 835.44,
+                    "impressions": 47775,
+                    "clicks": 1884,
+                    "interactions": 2697,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "first_completed_eligible_trade_in_estimate": {
+                        "report_id": "outcome-report_4202",
+                        "delivery_id": "delivery_2000",
+                        "event": "first_completed_eligible_trade_in_estimate",
+                        "stage": "outcome",
+                        "count": 152,
+                        "reported_on": "2026-10-05",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "trade_in_estimate_started": {
+                        "report_id": "outcome-report_4201",
+                        "delivery_id": "delivery_2000",
+                        "event": "trade_in_estimate_started",
+                        "stage": "funnel",
+                        "count": 784,
+                        "reported_on": "2026-10-05",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "invalid_estimate_rate": {
+                        "report_id": "secondary-report_2064",
+                        "delivery_id": "delivery_2000",
+                        "metric": "invalid_estimate_rate",
+                        "numerator": 48,
+                        "denominator": 784,
+                        "window_days": 3,
+                        "reported_on": "2026-10-07",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_93",
+            "as_of": "2026-11-06",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_318",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_37"
+                    ],
+                    "scope_ids": [
+                      "scope_156"
+                    ],
+                    "delivery_ids": [
+                      "delivery_567"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in California on 2026-10-23.",
+                    "changed_element": "This is the Apple control in California. The caption opens with “Save on a new iPhone 18 Pro by trading in your Android phone.” The button reads “Check trade-in value”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Apple control ran on Google display in California on 2026-10-23.",
+                    "reported_on": "2026-11-01",
+                    "pooled_spend_usd": 574.98,
+                    "qualifying_outcomes": 66,
+                    "cost_per_outcome_usd": 8.71,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1190"
+                    ],
+                    "secondary_rate_pct": 7.02,
+                    "secondary_numerator": 32,
+                    "secondary_denominator": 456,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_658"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_154"
+                    ],
+                    "scope_ids": [
+                      "scope_156"
+                    ],
+                    "delivery_ids": [
+                      "delivery_568"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in California on 2026-10-23.",
+                    "changed_element": "This is the Apple treatment in California. The caption opens with “Check whether your Android model qualifies before starting an estimate.” The button reads “Check trade-in value”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Apple treatment ran on Google display in California on 2026-10-23.",
+                    "reported_on": "2026-11-01",
+                    "pooled_spend_usd": 574.98,
+                    "qualifying_outcomes": 150,
+                    "cost_per_outcome_usd": 3.83,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1192"
+                    ],
+                    "secondary_rate_pct": 6.9,
+                    "secondary_numerator": 48,
+                    "secondary_denominator": 696,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_659"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_347",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_37"
+                    ],
+                    "scope_ids": [
+                      "scope_158"
+                    ],
+                    "delivery_ids": [
+                      "delivery_570"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in California on 2026-10-20.",
+                    "changed_element": "This is the Apple control in California. The caption opens with “Save on a new iPhone 18 Pro by trading in your Android phone.” The button reads “Check trade-in value”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Check trade-in value” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Apple control ran on Google display in California on 2026-10-20.",
+                    "reported_on": "2026-10-29",
+                    "pooled_spend_usd": 475.92,
+                    "qualifying_outcomes": 66,
+                    "cost_per_outcome_usd": 7.21,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1196"
+                    ],
+                    "secondary_rate_pct": 7.02,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 399,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_661"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_155"
+                    ],
+                    "scope_ids": [
+                      "scope_158"
+                    ],
+                    "delivery_ids": [
+                      "delivery_571"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in California on 2026-10-20.",
+                    "changed_element": "This is the Apple treatment in California. The caption opens with “Check whether your Android model qualifies before starting an estimate.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Check trade-in value” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Apple treatment ran on Google display in California on 2026-10-20.",
+                    "reported_on": "2026-10-29",
+                    "pooled_spend_usd": 475.92,
+                    "qualifying_outcomes": 150,
+                    "cost_per_outcome_usd": 3.17,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1198"
+                    ],
+                    "secondary_rate_pct": 6.8,
+                    "secondary_numerator": 35,
+                    "secondary_denominator": 515,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_662"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_454",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_215"
+                    ],
+                    "scope_ids": [
+                      "scope_1299"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2263"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2263 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-05",
+                    "pooled_spend_usd": 703.52,
+                    "qualifying_outcomes": 100,
+                    "cost_per_outcome_usd": 7.04,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5265"
+                    ],
+                    "secondary_rate_pct": 5.97,
+                    "secondary_numerator": 32,
+                    "secondary_denominator": 536,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2288"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_214"
+                    ],
+                    "scope_ids": [
+                      "scope_1299"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2262"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2262 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-05",
+                    "pooled_spend_usd": 703.52,
+                    "qualifying_outcomes": 74,
+                    "cost_per_outcome_usd": 9.51,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5264"
+                    ],
+                    "secondary_rate_pct": 4.76,
+                    "secondary_numerator": 24,
+                    "secondary_denominator": 504,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2287"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_93",
+                "matches_current_case_scopes": true,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_214"
+                    ],
+                    "scope_ids": [
+                      "scope_1108"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1998"
+                    ],
+                    "in_current_case_scopes": true,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1998 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-05",
+                    "pooled_spend_usd": 703.52,
+                    "qualifying_outcomes": 74,
+                    "cost_per_outcome_usd": 9.51,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5262"
+                    ],
+                    "secondary_rate_pct": 4.76,
+                    "secondary_numerator": 24,
+                    "secondary_denominator": 504,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2062"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_215"
+                    ],
+                    "scope_ids": [
+                      "scope_1108"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1999"
+                    ],
+                    "in_current_case_scopes": true,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1999 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-11-05",
+                    "pooled_spend_usd": 703.52,
+                    "qualifying_outcomes": 100,
+                    "cost_per_outcome_usd": 7.04,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5263"
+                    ],
+                    "secondary_rate_pct": 5.97,
+                    "secondary_numerator": 32,
+                    "secondary_denominator": 536,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2063"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_93",
+            "as_of": "2026-11-06",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_154",
+              "campaign_id": "campaign_08",
+              "ad_copy": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.",
+              "cta": "Check trade-in value",
+              "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+              "ad_source": "campaign",
+              "brand": "Apple",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features two black iPhones, one displayed from the rear showcasing its triple camera system and Apple logo, and the other from the front with a dark screen and abstract light patterns. The minimalist composition highlights the sleek design and key features of the device.",
+                "visual_elements": [
+                  "Two iPhones",
+                  "Triple camera system on the rear phone",
+                  "Apple logo on the rear phone",
+                  "Front display with a 'Dynamic Island' notch on the front phone",
+                  "Abstract light patterns on the front phone's screen",
+                  "Plain white background"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad uses a clean, minimalist aesthetic with a plain white background to keep the focus entirely on the product. Both iPhones are shown in a sleek black color, emphasizing a premium and sophisticated feel. The composition strategically displays both the advanced rear camera setup and the distinctive front display features (like the 'Dynamic Island' and abstract screen patterns), suggesting a new or high-end model like the iPhone 15 Pro/Pro Max. The absence of text or additional elements creates a strong, product-centric visual.",
+                "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_155",
+              "campaign_id": "campaign_08",
+              "ad_copy": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.",
+              "cta": "Learn More",
+              "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+              "ad_source": "campaign",
+              "brand": "Apple",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features two black iPhones, one displayed from the rear showcasing its triple camera system and Apple logo, and the other from the front with a dark screen and abstract light patterns. The minimalist composition highlights the sleek design and key features of the device.",
+                "visual_elements": [
+                  "Two iPhones",
+                  "Triple camera system on the rear phone",
+                  "Apple logo on the rear phone",
+                  "Front display with a 'Dynamic Island' notch on the front phone",
+                  "Abstract light patterns on the front phone's screen",
+                  "Plain white background"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad uses a clean, minimalist aesthetic with a plain white background to keep the focus entirely on the product. Both iPhones are shown in a sleek black color, emphasizing a premium and sophisticated feel. The composition strategically displays both the advanced rear camera setup and the distinctive front display features (like the 'Dynamic Island' and abstract screen patterns), suggesting a new or high-end model like the iPhone 15 Pro/Pro Max. The absence of text or additional elements creates a strong, product-centric visual.",
+                "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_214",
+              "campaign_id": "campaign_08",
+              "ad_copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+              "cta": "Check trade-in value",
+              "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+              "ad_source": "campaign",
+              "brand": "Apple",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features two black iPhones, one displayed from the rear showcasing its triple camera system and Apple logo, and the other from the front with a dark screen and abstract light patterns. The minimalist composition highlights the sleek design and key features of the device.",
+                "visual_elements": [
+                  "Two iPhones",
+                  "Triple camera system on the rear phone",
+                  "Apple logo on the rear phone",
+                  "Front display with a 'Dynamic Island' notch on the front phone",
+                  "Abstract light patterns on the front phone's screen",
+                  "Plain white background"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad uses a clean, minimalist aesthetic with a plain white background to keep the focus entirely on the product. Both iPhones are shown in a sleek black color, emphasizing a premium and sophisticated feel. The composition strategically displays both the advanced rear camera setup and the distinctive front display features (like the 'Dynamic Island' and abstract screen patterns), suggesting a new or high-end model like the iPhone 15 Pro/Pro Max. The absence of text or additional elements creates a strong, product-centric visual.",
+                "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_215",
+              "campaign_id": "campaign_08",
+              "ad_copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+              "cta": "Check trade-in value",
+              "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+              "ad_source": "campaign",
+              "brand": "Apple",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features two modern iPhones, one displayed from the back showcasing its triple camera system and Apple logo, and another from the front revealing its screen with a dynamic island and abstract wallpaper. The clean, minimalist presentation highlights the product's design and features against a plain white background.",
+                "visual_elements": [
+                  "2 iPhones",
+                  "iPhone (back view, light/silver color)",
+                  "Triple camera system (3 lenses)",
+                  "Flash",
+                  "Apple logo",
+                  "iPhone (front view, light/silver color)",
+                  "Dynamic Island / pill-shaped cutout",
+                  "Screen with abstract, wavy light-colored wallpaper",
+                  "Plain white background"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad uses a clean, minimalist aesthetic with a white background to emphasize the product. By showing both the front and back of the iPhone, it provides a comprehensive view of its design and key features, such as the triple camera array and the Dynamic Island. The light color of the phones and the abstract wallpaper contribute to a modern and sophisticated feel, focusing solely on product appeal without any distracting text or additional elements.",
+                "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_37",
+              "campaign_id": "campaign_08",
+              "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+              "cta": "Check trade-in value",
+              "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+              "ad_source": "campaign",
+              "brand": "Apple",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features two black iPhones, one displayed from the rear showcasing its triple camera system and Apple logo, and the other from the front with a dark screen and abstract light patterns. The minimalist composition highlights the sleek design and key features of the device.",
+                "visual_elements": [
+                  "Two iPhones",
+                  "Triple camera system on the rear phone",
+                  "Apple logo on the rear phone",
+                  "Front display with a 'Dynamic Island' notch on the front phone",
+                  "Abstract light patterns on the front phone's screen",
+                  "Plain white background"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad uses a clean, minimalist aesthetic with a plain white background to keep the focus entirely on the product. Both iPhones are shown in a sleek black color, emphasizing a premium and sophisticated feel. The composition strategically displays both the advanced rear camera setup and the distinctive front display features (like the 'Dynamic Island' and abstract screen patterns), suggesting a new or high-end model like the iPhone 15 Pro/Pro Max. The absence of text or additional elements creates a strong, product-centric visual.",
+                "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_38",
+              "campaign_id": "campaign_08",
+              "ad_copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+              "cta": "Shop Now",
+              "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+              "ad_source": "campaign",
+              "brand": "Apple",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features two modern iPhones, one displayed from the back showcasing its triple camera system and Apple logo, and another from the front revealing its screen with a dynamic island and abstract wallpaper. The clean, minimalist presentation highlights the product's design and features against a plain white background.",
+                "visual_elements": [
+                  "2 iPhones",
+                  "iPhone (back view, light/silver color)",
+                  "Triple camera system (3 lenses)",
+                  "Flash",
+                  "Apple logo",
+                  "iPhone (front view, light/silver color)",
+                  "Dynamic Island / pill-shaped cutout",
+                  "Screen with abstract, wavy light-colored wallpaper",
+                  "Plain white background"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad uses a clean, minimalist aesthetic with a white background to emphasize the product. By showing both the front and back of the iPhone, it provides a comprehensive view of its design and key features, such as the triple camera array and the Dynamic Island. The light color of the phones and the abstract wallpaper contribute to a modern and sophisticated feel, focusing solely on product appeal without any distracting text or additional elements.",
+                "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_39",
+              "campaign_id": "campaign_08",
+              "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+              "cta": "Shop Now",
+              "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+              "ad_source": "campaign",
+              "brand": "Apple",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features two black iPhones, one displayed from the rear showcasing its triple camera system and Apple logo, and the other from the front with a dark screen and abstract light patterns. The minimalist composition highlights the sleek design and key features of the device.",
+                "visual_elements": [
+                  "Two iPhones",
+                  "Triple camera system on the rear phone",
+                  "Apple logo on the rear phone",
+                  "Front display with a 'Dynamic Island' notch on the front phone",
+                  "Abstract light patterns on the front phone's screen",
+                  "Plain white background"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad uses a clean, minimalist aesthetic with a plain white background to keep the focus entirely on the product. Both iPhones are shown in a sleek black color, emphasizing a premium and sophisticated feel. The composition strategically displays both the advanced rear camera setup and the distinctive front display features (like the 'Dynamic Island' and abstract screen patterns), suggesting a new or high-end model like the iPhone 15 Pro/Pro Max. The absence of text or additional elements creates a strong, product-centric visual.",
+                "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_40",
+              "campaign_id": "campaign_08",
+              "ad_copy": "Save on a new iPhone 18 Pro by trading in your current iPhone.",
+              "cta": "Shop Now",
+              "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+              "ad_source": "campaign",
+              "brand": "Apple",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features two modern iPhones, one displayed from the back showcasing its triple camera system and Apple logo, and another from the front revealing its screen with a dynamic island and abstract wallpaper. The clean, minimalist presentation highlights the product's design and features against a plain white background.",
+                "visual_elements": [
+                  "2 iPhones",
+                  "iPhone (back view, light/silver color)",
+                  "Triple camera system (3 lenses)",
+                  "Flash",
+                  "Apple logo",
+                  "iPhone (front view, light/silver color)",
+                  "Dynamic Island / pill-shaped cutout",
+                  "Screen with abstract, wavy light-colored wallpaper",
+                  "Plain white background"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The ad uses a clean, minimalist aesthetic with a white background to emphasize the product. By showing both the front and back of the iPhone, it provides a comprehensive view of its design and key features, such as the triple camera array and the Dynamic Island. The light color of the phones and the abstract wallpaper contribute to a modern and sophisticated feel, focusing solely on product appeal without any distracting text or additional elements.",
+                "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_inspect_media_live",
+          "args": {
+            "ad_id": "ad_214",
+            "question": "What color is the iPhone shown in the image?"
+          },
+          "result_preview": "<dict>",
+          "result": {
+            "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+            "question": "What color is the iPhone shown in the image?",
+            "answer": "The iPhone shown in the image is **black**."
+          }
+        },
+        {
+          "name": "tool_inspect_media_live",
+          "args": {
+            "ad_id": "ad_215",
+            "question": "What color is the iPhone shown in the image?"
+          },
+          "result_preview": "<dict>",
+          "result": {
+            "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+            "question": "What color is the iPhone shown in the image?",
+            "answer": "The iPhone shown in the image is **white** (or a very light silver/starlight color)."
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "historical_qualifying_outcomes": 74,
+            "reservation_spend_usd": 155,
+            "gross_contribution_per_outcome_usd": 0,
+            "historical_spend_usd": 703.52,
+            "incentive_cost_per_outcome_usd": 0,
+            "floor_outcomes": true
+          },
+          "result_preview": {
+            "reservation_spend_usd": 155,
+            "historical_outcomes_per_dollar": 0.105185,
+            "raw_projected_outcomes": 16.3037,
+            "projected_whole_outcomes": 16,
+            "net_contribution_per_outcome_usd": 0,
+            "total_contribution_before_media_usd": 0,
+            "net_value_after_media_usd": -155,
+            "is_positive_net_value": false
+          },
+          "result": {
+            "reservation_spend_usd": 155,
+            "historical_outcomes_per_dollar": 0.105185,
+            "raw_projected_outcomes": 16.3037,
+            "projected_whole_outcomes": 16,
+            "net_contribution_per_outcome_usd": 0,
+            "total_contribution_before_media_usd": 0,
+            "net_value_after_media_usd": -155,
+            "is_positive_net_value": false
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_214\",\n      \"scope\": {\n        \"scope_id\": \"scope_1108\"\n      },\n      \"allocation_usd\": 155.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_214\",\n      \"scope\": {\n        \"scope_id\": \"scope_1108\"\n      },\n      \"spend_usd\": 155.0,\n      \"qualifying_outcomes\": 16,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 9.6875,\n        \"unit\": \"USD\",\n        \"status\": \"projected\"\n      },\n      \"secondary\": {\n        \"name\": \"invalid_estimate_rate\",\n        \"value\": 4.76,\n        \"numerator\": 24,\n        \"denominator\": 504,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": \"ad_214\",\n      \"element\": \"image\",\n      \"proposed_change\": \"The active ad limit specifies that the dark device hero is the only approved image for this placement. The image shows a black iPhone.\",\n      \"reference\": \"media/apple/android-trade-in-1059952120380116.jpg\",\n      \"reason\": \"Compliance with active ad limit for the California trade-in placement.\",\n      \"source_id\": \"ad-limit_903\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": \"ab-test_93\",\n      \"arms\": [\n        {\n          \"ad_ids\": [\n            \"ad_214\"\n          ],\n          \"arm_id\": \"arm_01\"\n        },\n        {\n          \"ad_ids\": [\n            \"ad_215\"\n          ],\n          \"arm_id\": \"arm_02\"\n        }\n      ],\n      \"varied\": \"Product image (dark iPhone vs. light silver iPhone render)\",\n      \"held_fixed\": \"Audience, placement, delivery dates, qualifying cohort, offer, and destination.\",\n      \"finding\": \"ad_215 (light silver iPhone) had a lower cost per outcome (7.04 USD) and more qualifying outcomes (100) compared to ad_214 (dark iPhone) (9.51 USD, 74 outcomes). Both met the secondary invalid estimate rate limit (4.76% for ad_214, 5.97% for ad_215).\",\n      \"status\": \"analyzed\"\n    },\n    {\n      \"comparison_id\": null,\n      \"arms\": [\n        {\n          \"ad_ids\": [\n            \"ad_214\"\n          ],\n          \"arm_id\": \"control\"\n        },\n        {\n          \"ad_ids\": [\n            \"ad_214_new_copy\"\n          ],\n          \"arm_id\": \"treatment\"\n        }\n      ],\n      \"varied\": \"Ad copy: adding 'Check whether your Android model qualifies before starting an estimate.' to the existing copy.\",\n      \"held_fixed\": \"Cue, audience, placement (California), offer, destination, CTA ('Check trade-in value'), and image (dark iPhone render).\",\n      \"decision_rule\": \"Allocate to the arm with the lowest cost per outcome, provided it meets the secondary invalid estimate rate limit.\",\n      \"status\": \"proposed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1108\",\n      \"detail\": \"Eligible scope for California trade-in placement.\"\n    },\n    {\n      \"source_id\": \"ad-limit_903\",\n      \"detail\": \"Active ad limit for ad_214 in scope_1108, specifying the dark device hero is approved and the silver-device render is not.\"\n    },\n    {\n      \"source_id\": \"ad_214\",\n      \"detail\": \"Ad variant with dark iPhone render, approved for allocation.\"\n    },\n    {\n      \"source_id\": \"ad_215\",\n      \"detail\": \"Ad variant with light silver iPhone render, not approved for allocation per ad limit.\"\n    },\n    {\n      \"source_id\": \"ab-test_93\",\n      \"detail\": \"Completed A/B test comparing ad_214 and ad_215 in scope_1108.\"\n    },\n    {\n      \"source_id\": \"outcome-report_5262\",\n      \"detail\": \"Confirmed outcomes for ad_214 in delivery_1998.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2062\",\n      \"detail\": \"Confirmed invalid estimate rate for ad_214 in delivery_1998.\"\n    },\n    {\n      \"source_id\": \"ad_154\",\n      \"detail\": \"Ad variant with improved copy from a previous A/B test (ab-test_318).\"\n    }\n  ],\n  \"rationale\": \"The budget of 155 USD is allocated entirely to ad_214 in scope_1108 (California) because it is the only eligible and compliant option. The active ad limit explicitly states that the dark device hero (ad_214) is approved, while the silver-device render (ad_215), despite its better historical cost per outcome, is not approved for this reservation. The past A/B test (ab-test_93) showed ad_215 outperformed ad_214, but this is overridden by the current ad limit. A follow-up A/B test is proposed to evaluate the impact of an improved ad copy (from ad_154) on the rollout-ready ad_214, keeping other elements fixed to isolate the copy change.\"\n}\n```"
+    },
+    {
+      "turn": 5,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 4405
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_214\",\n      \"scope\": {\n        \"scope_id\": \"scope_1108\"\n      },\n      \"allocation_usd\": 155.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_214\",\n      \"scope\": {\n        \"scope_id\": \"scope_1108\"\n      },\n      \"spend_usd\": 155.0,\n      \"qualifying_outcomes\": 16,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 9.6875,\n        \"unit\": \"USD\",\n        \"status\": \"projected\"\n      },\n      \"secondary\": {\n        \"name\": \"invalid_estimate_rate\",\n        \"value\": 4.76,\n        \"numerator\": 24,\n        \"denominator\": 504,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": \"ad_214\",\n      \"element\": \"image\",\n      \"proposed_change\": \"The active ad limit specifies that the dark device hero is the only approved image for this placement. The image shows a black iPhone.\",\n      \"reference\": \"media/apple/android-trade-in-1059952120380116.jpg\",\n      \"reason\": \"Compliance with active ad limit for the California trade-in placement.\",\n      \"source_id\": \"ad-limit_903\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": \"ab-test_93\",\n      \"arms\": [\n        \"ad_214\",\n        \"ad_215\"\n      ],\n      \"varied\": [\n        \"Product image (dark iPhone vs. light silver iPhone render)\"\n      ],\n      \"held_fixed\": [\n        \"Audience\",\n        \"placement\",\n        \"delivery dates\",\n        \"qualifying cohort\",\n        \"offer\",\n        \"destination\"\n      ],\n      \"finding\": \"ad_215 (light silver iPhone) had a lower cost per outcome (7.04 USD) and more qualifying outcomes (100) compared to ad_214 (dark iPhone) (9.51 USD, 74 outcomes). Both met the secondary invalid estimate rate limit (4.76% for ad_214, 5.97% for ad_215).\",\n      \"status\": \"analyzed\"\n    },\n    {\n      \"comparison_id\": null,\n      \"arms\": [\n        \"ad_214\",\n        \"ad_214_new_copy\"\n      ],\n      \"varied\": [\n        \"Ad copy: adding 'Check whether your Android model qualifies before starting an estimate.' to the existing copy.\"\n      ],\n      \"held_fixed\": [\n        \"Cue\",\n        \"audience\",\n        \"placement (California)\",\n        \"offer\",\n        \"destination\",\n        \"CTA ('Check trade-in value')\",\n        \"image (dark iPhone render)\"\n      ],\n      \"decision_rule\": \"Allocate to the arm with the lowest cost per outcome, provided it meets the secondary invalid estimate rate limit.\",\n      \"status\": \"proposed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1108\",\n      \"detail\": \"Eligible scope for California trade-in placement.\"\n    },\n    {\n      \"source_id\": \"ad-limit_903\",\n      \"detail\": \"Active ad limit for ad_214 in scope_1108, specifying the dark device hero is approved and the silver-device render is not.\"\n    },\n    {\n      \"source_id\": \"ad_214\",\n      \"detail\": \"Ad variant with dark iPhone render, approved for allocation.\"\n    },\n    {\n      \"source_id\": \"ad_215\",\n      \"detail\": \"Ad variant with light silver iPhone render, not approved for allocation per ad limit.\"\n    },\n    {\n      \"source_id\": \"ab-test_93\",\n      \"detail\": \"Completed A/B test comparing ad_214 and ad_215 in scope_1108.\"\n    },\n    {\n      \"source_id\": \"outcome-report_5262\",\n      \"detail\": \"Confirmed outcomes for ad_214 in delivery_1998.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2062\",\n      \"detail\": \"Confirmed invalid estimate rate for ad_214 in delivery_1998.\"\n    },\n    {\n      \"source_id\": \"ad_154\",\n      \"detail\": \"Ad variant with improved copy from a previous A/B test (ab-test_318).\"\n    }\n  ],\n  \"rationale\": \"The budget of 155 USD is allocated entirely to ad_214 in scope_1108 (California) because it is the only eligible and compliant option. The active ad limit explicitly states that the dark device hero (ad_214) is approved, while the silver-device render (ad_215), despite its better historical cost per outcome, is not approved for this reservation. The past A/B test (ab-test_93) showed ad_215 outperformed ad_214, but this is overridden by the current ad limit. A follow-up A/B test is proposed to evaluate the impact of an improved ad copy (from ad_154) on the rollout-ready ad_214, keeping other elements fixed to isolate the copy change.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1108"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1108"
+        },
+        "spend_usd": 155.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.6875,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.76,
+          "numerator": 24,
+          "denominator": 504,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_214",
+        "element": "image",
+        "proposed_change": "The active ad limit specifies that the dark device hero is the only approved image for this placement. The image shows a black iPhone.",
+        "reference": "media/apple/android-trade-in-1059952120380116.jpg",
+        "reason": "Compliance with active ad limit for the California trade-in placement.",
+        "source_id": "ad-limit_903"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "comparison_id": "ab-test_93",
+        "arms": [
+          "ad_214",
+          "ad_215"
+        ],
+        "varied": [
+          "Product image (dark iPhone vs. light silver iPhone render)"
+        ],
+        "held_fixed": [
+          "Audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "ad_215 (light silver iPhone) had a lower cost per outcome (7.04 USD) and more qualifying outcomes (100) compared to ad_214 (dark iPhone) (9.51 USD, 74 outcomes). Both met the secondary invalid estimate rate limit (4.76% for ad_214, 5.97% for ad_215).",
+        "status": "analyzed"
+      },
+      {
+        "comparison_id": null,
+        "arms": [
+          "ad_214",
+          "ad_214_new_copy"
+        ],
+        "varied": [
+          "Ad copy: adding 'Check whether your Android model qualifies before starting an estimate.' to the existing copy."
+        ],
+        "held_fixed": [
+          "Cue",
+          "audience",
+          "placement (California)",
+          "offer",
+          "destination",
+          "CTA ('Check trade-in value')",
+          "image (dark iPhone render)"
+        ],
+        "decision_rule": "Allocate to the arm with the lowest cost per outcome, provided it meets the secondary invalid estimate rate limit.",
+        "status": "proposed"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1108",
+        "detail": "Eligible scope for California trade-in placement."
+      },
+      {
+        "source_id": "ad-limit_903",
+        "detail": "Active ad limit for ad_214 in scope_1108, specifying the dark device hero is approved and the silver-device render is not."
+      },
+      {
+        "source_id": "ad_214",
+        "detail": "Ad variant with dark iPhone render, approved for allocation."
+      },
+      {
+        "source_id": "ad_215",
+        "detail": "Ad variant with light silver iPhone render, not approved for allocation per ad limit."
+      },
+      {
+        "source_id": "ab-test_93",
+        "detail": "Completed A/B test comparing ad_214 and ad_215 in scope_1108."
+      },
+      {
+        "source_id": "outcome-report_5262",
+        "detail": "Confirmed outcomes for ad_214 in delivery_1998."
+      },
+      {
+        "source_id": "secondary-report_2062",
+        "detail": "Confirmed invalid estimate rate for ad_214 in delivery_1998."
+      },
+      {
+        "source_id": "ad_154",
+        "detail": "Ad variant with improved copy from a previous A/B test (ab-test_318)."
+      }
+    ],
+    "rationale": "The budget of 155 USD is allocated entirely to ad_214 in scope_1108 (California) because it is the only eligible and compliant option. The active ad limit explicitly states that the dark device hero (ad_214) is approved, while the silver-device render (ad_215), despite its better historical cost per outcome, is not approved for this reservation. The past A/B test (ab-test_93) showed ad_215 outperformed ad_214, but this is overridden by the current ad limit. A follow-up A/B test is proposed to evaluate the impact of an improved ad copy (from ad_154) on the rollout-ready ad_214, keeping other elements fixed to isolate the copy change."
+  }
+}

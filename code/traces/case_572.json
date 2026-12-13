@@ -1,0 +1,610 @@
+{
+  "case_id": "case_572",
+  "campaign_id": "campaign_28",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-08-27",
+  "latency_sec": 17.01,
+  "usage": {
+    "calls": 2,
+    "input_tokens": 10707,
+    "output_tokens": 3133,
+    "total_tokens": 13840,
+    "cost_usd": 0.0110446
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_28",
+            "filename": "linkedin.md",
+            "content": "# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\n\n- **Campaign ID** `campaign_28`\n\n## What the campaign is about\n\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first campaign published.\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\n\n## Budget\n\n- **Total budget** USD 510.\n- **Testing allowance** Up to USD 250 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_572",
+            "as_of": "2026-08-27",
+            "scopes": [
+              {
+                "scope_id": "scope_1337",
+                "case_id": "case_572",
+                "country": "US",
+                "region": "Texas",
+                "audience": "Marketing leads who have yet to publish their first sandbox ad",
+                "platform": "LinkedIn",
+                "channel": "linkedin_feed",
+                "device": "desktop",
+                "os": "macOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 120.0
+              },
+              {
+                "scope_id": "scope_1338",
+                "case_id": "case_572",
+                "country": "US",
+                "region": "New York",
+                "audience": "Marketing leads who have yet to publish their first sandbox ad",
+                "platform": "LinkedIn",
+                "channel": "linkedin_feed",
+                "device": "desktop",
+                "os": "macOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1337",
+                "ad_variant_id": "ad_131",
+                "ad_source": "campaign",
+                "brand": "LinkedIn",
+                "eligible": true,
+                "scope_max_spend_usd": 120.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 120.0,
+                "delivery_ids": [
+                  "delivery_2315"
+                ],
+                "pooled_spend_usd": 457.8,
+                "pooled_impressions": 35707,
+                "pooled_clicks": 1206,
+                "qualifying_outcomes": 54,
+                "outcomes_per_dollar": 0.117955,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 8.48,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_sandbox_publish_failure_rate",
+                  "value": 7.84,
+                  "numerator": 24,
+                  "denominator": 306,
+                  "max_tolerable_numerator_at_limit": 30,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2315",
+                    "delivery_date": "2025-10-29",
+                    "spend_usd": 457.8,
+                    "impressions": 35707,
+                    "clicks": 1206,
+                    "interactions": 1458,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "verified_first_sandbox_campaign_published": {
+                        "report_id": "outcome-report_4863",
+                        "delivery_id": "delivery_2315",
+                        "event": "verified_first_sandbox_campaign_published",
+                        "stage": "outcome",
+                        "count": 54,
+                        "reported_on": "2025-11-02",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "sandbox_campaign_draft_created": {
+                        "report_id": "outcome-report_4862",
+                        "delivery_id": "delivery_2315",
+                        "event": "sandbox_campaign_draft_created",
+                        "stage": "funnel",
+                        "count": 306,
+                        "reported_on": "2025-10-31",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "first_sandbox_publish_failure_rate": {
+                        "report_id": "secondary-report_2332",
+                        "delivery_id": "delivery_2315",
+                        "metric": "first_sandbox_publish_failure_rate",
+                        "numerator": 24,
+                        "denominator": 306,
+                        "window_days": 3,
+                        "reported_on": "2025-11-02",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1337",
+                "ad_variant_id": "ad_132",
+                "ad_source": "campaign",
+                "brand": "LinkedIn",
+                "eligible": true,
+                "scope_max_spend_usd": 120.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 120.0,
+                "delivery_ids": [
+                  "delivery_2316"
+                ],
+                "pooled_spend_usd": 457.8,
+                "pooled_impressions": 31059,
+                "pooled_clicks": 1218,
+                "qualifying_outcomes": 54,
+                "outcomes_per_dollar": 0.117955,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 8.48,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_sandbox_publish_failure_rate",
+                  "value": 6.35,
+                  "numerator": 24,
+                  "denominator": 378,
+                  "max_tolerable_numerator_at_limit": 37,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2316",
+                    "delivery_date": "2025-10-29",
+                    "spend_usd": 457.8,
+                    "impressions": 31059,
+                    "clicks": 1218,
+                    "interactions": 1380,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "verified_first_sandbox_campaign_published": {
+                        "report_id": "outcome-report_4865",
+                        "delivery_id": "delivery_2316",
+                        "event": "verified_first_sandbox_campaign_published",
+                        "stage": "outcome",
+                        "count": 54,
+                        "reported_on": "2025-11-02",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "sandbox_campaign_draft_created": {
+                        "report_id": "outcome-report_4864",
+                        "delivery_id": "delivery_2316",
+                        "event": "sandbox_campaign_draft_created",
+                        "stage": "funnel",
+                        "count": 378,
+                        "reported_on": "2025-10-31",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "first_sandbox_publish_failure_rate": {
+                        "report_id": "secondary-report_2333",
+                        "delivery_id": "delivery_2316",
+                        "metric": "first_sandbox_publish_failure_rate",
+                        "numerator": 24,
+                        "denominator": 378,
+                        "window_days": 3,
+                        "reported_on": "2025-11-03",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1338",
+                "ad_variant_id": "ad_134",
+                "ad_source": "campaign",
+                "brand": "LinkedIn",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_2317"
+                ],
+                "pooled_spend_usd": 557.58,
+                "pooled_impressions": 37372,
+                "pooled_clicks": 2346,
+                "qualifying_outcomes": 90,
+                "outcomes_per_dollar": 0.161412,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.2,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_sandbox_publish_failure_rate",
+                  "value": 7.75,
+                  "numerator": 66,
+                  "denominator": 852,
+                  "max_tolerable_numerator_at_limit": 85,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2317",
+                    "delivery_date": "2025-10-15",
+                    "spend_usd": 557.58,
+                    "impressions": 37372,
+                    "clicks": 2346,
+                    "interactions": 2694,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "verified_first_sandbox_campaign_published": {
+                        "report_id": "outcome-report_4867",
+                        "delivery_id": "delivery_2317",
+                        "event": "verified_first_sandbox_campaign_published",
+                        "stage": "outcome",
+                        "count": 90,
+                        "reported_on": "2025-10-19",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "sandbox_campaign_draft_created": {
+                        "report_id": "outcome-report_4866",
+                        "delivery_id": "delivery_2317",
+                        "event": "sandbox_campaign_draft_created",
+                        "stage": "funnel",
+                        "count": 852,
+                        "reported_on": "2025-10-18",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "first_sandbox_publish_failure_rate": {
+                        "report_id": "secondary-report_2334",
+                        "delivery_id": "delivery_2317",
+                        "metric": "first_sandbox_publish_failure_rate",
+                        "numerator": 66,
+                        "denominator": 852,
+                        "window_days": 3,
+                        "reported_on": "2025-10-19",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_572",
+            "as_of": "2026-08-27",
+            "ab_tests": []
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_572",
+            "as_of": "2026-08-27",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": true
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_131",
+              "campaign_id": "campaign_28",
+              "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+              "cta": "Learn More",
+              "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+              "ad_source": "campaign",
+              "brand": "LinkedIn",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad for LinkedIn features a man in a relaxed, yet somewhat contorted, position on a modern green chair, working on a laptop. The prominent text \"Cut the bull$pend.\" suggests a message about financial efficiency or avoiding unnecessary expenses. The ad aims to connect LinkedIn's services with smart spending in a professional context.",
+                "visual_elements": [
+                  "One Asian male, appearing to be in his 30s-40s, wearing a red sweater, collared shirt, dark pants, and dark shoes",
+                  "One dark-colored laptop, open and being used by the man",
+                  "One large, modern, curved, green upholstered lounge chair",
+                  "Background of a modern office or interior space with light walls, a window, and a wooden ceiling with exposed beams",
+                  "The man is positioned with his legs elevated on the chair, holding the laptop, creating a dynamic and slightly unusual composition"
+                ],
+                "on_screen_text": [
+                  "Cut the bull$pend.",
+                  "LinkedIn"
+                ],
+                "creative_notes": "The ad uses a clever play on words with \"bull$pend\" to visually emphasize the financial aspect of the message. The man's somewhat awkward yet focused posture adds a touch of relatable humor or intensity to the concept of cutting unnecessary spending. The white text is highly legible against the dark green chair, and the LinkedIn logo is clearly displayed, reinforcing brand identity. The overall aesthetic is modern and professional, aligning with LinkedIn's brand.",
+                "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_132",
+              "campaign_id": "campaign_28",
+              "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+              "cta": "Try the campaign exercise",
+              "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+              "ad_source": "campaign",
+              "brand": "LinkedIn",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a woman in an office setting, looking up with a slightly exasperated expression, surrounded by steam or smoke. The ad uses a clever wordplay headline to convey a message about reducing wasteful spending, branded by LinkedIn.",
+                "visual_elements": [
+                  "woman with light brown hair",
+                  "reddish-brown long-sleeved top",
+                  "long necklace",
+                  "white ceramic mug (1)",
+                  "glass flask with dark liquid (1)",
+                  "wooden tray (1)",
+                  "coffee beans",
+                  "small light-colored object on stone-like surface (1)",
+                  "steam/smoke",
+                  "office background with glass partitions",
+                  "faintly visible person in background"
+                ],
+                "on_screen_text": [
+                  "Cut the",
+                  "bull$pend.",
+                  "LinkedIn"
+                ],
+                "creative_notes": "The ad employs a strong visual metaphor with the steam/smoke and the somewhat elaborate coffee setup, possibly symbolizing 'hot air' or inefficient processes. The headline 'Cut the bull$pend.' uses a dollar sign for impactful wordplay, directly addressing wasteful spending. The woman's expression and upward gaze add a relatable, slightly exasperated human element to the message. The LinkedIn logo is prominently displayed, clearly associating the platform with the solution to 'bullspend'.",
+                "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_133",
+              "campaign_id": "campaign_28",
+              "ad_copy": "Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.",
+              "cta": "Learn More",
+              "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+              "ad_source": "campaign",
+              "brand": "LinkedIn",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad for LinkedIn features a man in a relaxed, yet somewhat contorted, position on a modern green chair, working on a laptop. The prominent text \"Cut the bull$pend.\" suggests a message about financial efficiency or avoiding unnecessary expenses. The ad aims to connect LinkedIn's services with smart spending in a professional context.",
+                "visual_elements": [
+                  "One Asian male, appearing to be in his 30s-40s, wearing a red sweater, collared shirt, dark pants, and dark shoes",
+                  "One dark-colored laptop, open and being used by the man",
+                  "One large, modern, curved, green upholstered lounge chair",
+                  "Background of a modern office or interior space with light walls, a window, and a wooden ceiling with exposed beams",
+                  "The man is positioned with his legs elevated on the chair, holding the laptop, creating a dynamic and slightly unusual composition"
+                ],
+                "on_screen_text": [
+                  "Cut the bull$pend.",
+                  "LinkedIn"
+                ],
+                "creative_notes": "The ad uses a clever play on words with \"bull$pend\" to visually emphasize the financial aspect of the message. The man's somewhat awkward yet focused posture adds a touch of relatable humor or intensity to the concept of cutting unnecessary spending. The white text is highly legible against the dark green chair, and the LinkedIn logo is clearly displayed, reinforcing brand identity. The overall aesthetic is modern and professional, aligning with LinkedIn's brand.",
+                "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_134",
+              "campaign_id": "campaign_28",
+              "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+              "cta": "Learn More",
+              "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+              "ad_source": "campaign",
+              "brand": "LinkedIn",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a woman in an office setting, looking up with a slightly exasperated expression, surrounded by steam or smoke. The ad uses a clever wordplay headline to convey a message about reducing wasteful spending, branded by LinkedIn.",
+                "visual_elements": [
+                  "woman with light brown hair",
+                  "reddish-brown long-sleeved top",
+                  "long necklace",
+                  "white ceramic mug (1)",
+                  "glass flask with dark liquid (1)",
+                  "wooden tray (1)",
+                  "coffee beans",
+                  "small light-colored object on stone-like surface (1)",
+                  "steam/smoke",
+                  "office background with glass partitions",
+                  "faintly visible person in background"
+                ],
+                "on_screen_text": [
+                  "Cut the",
+                  "bull$pend.",
+                  "LinkedIn"
+                ],
+                "creative_notes": "The ad employs a strong visual metaphor with the steam/smoke and the somewhat elaborate coffee setup, possibly symbolizing 'hot air' or inefficient processes. The headline 'Cut the bull$pend.' uses a dollar sign for impactful wordplay, directly addressing wasteful spending. The woman's expression and upward gaze add a relatable, slightly exasperated human element to the message. The LinkedIn logo is prominently displayed, clearly associating the platform with the solution to 'bullspend'.",
+                "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_184",
+              "campaign_id": "campaign_28",
+              "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+              "cta": "Learn More",
+              "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+              "ad_source": "campaign",
+              "brand": "LinkedIn",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad for LinkedIn features a man in a relaxed, yet somewhat contorted, position on a modern green chair, working on a laptop. The prominent text \"Cut the bull$pend.\" suggests a message about financial efficiency or avoiding unnecessary expenses. The ad aims to connect LinkedIn's services with smart spending in a professional context.",
+                "visual_elements": [
+                  "One Asian male, appearing to be in his 30s-40s, wearing a red sweater, collared shirt, dark pants, and dark shoes",
+                  "One dark-colored laptop, open and being used by the man",
+                  "One large, modern, curved, green upholstered lounge chair",
+                  "Background of a modern office or interior space with light walls, a window, and a wooden ceiling with exposed beams",
+                  "The man is positioned with his legs elevated on the chair, holding the laptop, creating a dynamic and slightly unusual composition"
+                ],
+                "on_screen_text": [
+                  "Cut the bull$pend.",
+                  "LinkedIn"
+                ],
+                "creative_notes": "The ad uses a clever play on words with \"bull$pend\" to visually emphasize the financial aspect of the message. The man's somewhat awkward yet focused posture adds a touch of relatable humor or intensity to the concept of cutting unnecessary spending. The white text is highly legible against the dark green chair, and the LinkedIn logo is clearly displayed, reinforcing brand identity. The overall aesthetic is modern and professional, aligning with LinkedIn's brand.",
+                "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_1337\"\n      },\n      \"allocation_usd\": 120.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_1337\"\n      },\n      \"spend_usd\": 120.0,\n      \"qualifying_outcomes\": 14,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 8.48,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_sandbox_publish_failure_rate\",\n        \"value\": 7.84,\n        \"numerator\": 24,\n        \"denominator\": 306,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"element\": \"ad_copy\",\n      \"proposed_change\": \"Retain the copy: 'New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.'\",\n      \"reason\": \"Placement approval requires the shipped creative to use first sandbox publish walkthrough copy. This ad copy directly addresses the 'draft-to-publish' step and the sandbox exercise.\",\n      \"reference\": \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\",\n      \"source_id\": \"ad_131\"\n    },\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"element\": \"media_analysis.on_screen_text\",\n      \"proposed_change\": \"Remove or replace the on-screen text 'Cut the bull$pend.'\",\n      \"reason\": \"The current on-screen text 'Cut the bull$pend.' is not relevant to the 'first sandbox publish walkthrough copy' requirement and could be confusing or distracting from the core message.\",\n      \"reference\": \"Cut the bull$pend.\",\n      \"source_id\": \"ad_131\"\n    },\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"element\": \"ad_copy\",\n      \"proposed_change\": \"Ensure the 'draft-to-publish' step appears before any high-level benefit in the creative messaging.\",\n      \"reason\": \"The request specifically asks if the 'draft-to-publish' step should appear before the high-level benefit. Given the focus on a walkthrough, prioritizing the instructional step is appropriate.\",\n      \"reference\": \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\",\n      \"source_id\": \"ad_131\"\n    }\n  ],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1337\",\n      \"detail\": \"Eligible scope for allocation.\"\n    },\n    {\n      \"source_id\": \"ad_131\",\n      \"detail\": \"Selected ad variant due to meeting all eligibility, secondary metric, and creative copy requirements, and having the lowest cost per outcome among compliant options.\"\n    },\n    {\n      \"source_id\": \"outcome-report_4863\",\n      \"detail\": \"Confirmed primary outcome data for ad_131.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2332\",\n      \"detail\": \"Confirmed secondary metric data for ad_131, meeting the <=10% failure rate limit.\"\n    },\n    {\n      \"source_id\": \"ad_131\",\n      \"detail\": \"Ad copy contains 'first sandbox publish walkthrough copy'.\"\n    },\n    {\n      \"source_id\": \"ad_132\",\n      \"detail\": \"Ad copy does not contain 'first sandbox publish walkthrough copy'.\"\n    },\n    {\n      \"source_id\": \"scope_1338\",\n      \"detail\": \"Ineligible scope for allocation.\"\n    }\n  ],\n  \"rationale\": \"Ad `ad_131` in `scope_1337` is the only eligible option that meets all criteria. It has a confirmed cost per outcome of $8.48 and a first sandbox publish failure rate of 7.84%, which is within the 10% limit. Its ad copy explicitly mentions the 'sandbox exercise' and 'take your first campaign from draft to published', fulfilling the creative requirement for 'first sandbox publish walkthrough copy'. The entire budget of $120 is allocated to `ad_131`, projected to yield 14 qualifying outcomes. Creative recommendations include retaining the walkthrough copy and removing the irrelevant 'Cut the bull$pend.' on-screen text, ensuring the draft-to-publish step is prioritized.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "spend_usd": 120.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.84,
+          "numerator": 24,
+          "denominator": 306,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "element": "ad_copy",
+        "proposed_change": "Retain the copy: 'New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.'",
+        "reason": "Placement approval requires the shipped creative to use first sandbox publish walkthrough copy. This ad copy directly addresses the 'draft-to-publish' step and the sandbox exercise.",
+        "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "source_id": "ad_131"
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "element": "media_analysis.on_screen_text",
+        "proposed_change": "Remove or replace the on-screen text 'Cut the bull$pend.'",
+        "reason": "The current on-screen text 'Cut the bull$pend.' is not relevant to the 'first sandbox publish walkthrough copy' requirement and could be confusing or distracting from the core message.",
+        "reference": "Cut the bull$pend.",
+        "source_id": "ad_131"
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "element": "ad_copy",
+        "proposed_change": "Ensure the 'draft-to-publish' step appears before any high-level benefit in the creative messaging.",
+        "reason": "The request specifically asks if the 'draft-to-publish' step should appear before the high-level benefit. Given the focus on a walkthrough, prioritizing the instructional step is appropriate.",
+        "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "source_id": "ad_131"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1337",
+        "detail": "Eligible scope for allocation."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Selected ad variant due to meeting all eligibility, secondary metric, and creative copy requirements, and having the lowest cost per outcome among compliant options."
+      },
+      {
+        "source_id": "outcome-report_4863",
+        "detail": "Confirmed primary outcome data for ad_131."
+      },
+      {
+        "source_id": "secondary-report_2332",
+        "detail": "Confirmed secondary metric data for ad_131, meeting the <=10% failure rate limit."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Ad copy contains 'first sandbox publish walkthrough copy'."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Ad copy does not contain 'first sandbox publish walkthrough copy'."
+      },
+      {
+        "source_id": "scope_1338",
+        "detail": "Ineligible scope for allocation."
+      }
+    ],
+    "rationale": "Ad `ad_131` in `scope_1337` is the only eligible option that meets all criteria. It has a confirmed cost per outcome of $8.48 and a first sandbox publish failure rate of 7.84%, which is within the 10% limit. Its ad copy explicitly mentions the 'sandbox exercise' and 'take your first campaign from draft to published', fulfilling the creative requirement for 'first sandbox publish walkthrough copy'. The entire budget of $120 is allocated to `ad_131`, projected to yield 14 qualifying outcomes. Creative recommendations include retaining the walkthrough copy and removing the irrelevant 'Cut the bull$pend.' on-screen text, ensuring the draft-to-publish step is prioritized."
+  }
+}

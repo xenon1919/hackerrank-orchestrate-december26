@@ -1,0 +1,1017 @@
+{
+  "case_id": "case_477",
+  "campaign_id": "campaign_03",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-06-04",
+  "latency_sec": 20.45,
+  "usage": {
+    "calls": 3,
+    "input_tokens": 28580,
+    "output_tokens": 3476,
+    "total_tokens": 32056,
+    "cost_usd": 0.017264
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_03",
+            "filename": "starbucks.md",
+            "content": "# Starbucks · From ad click to first app order\n\n- **Campaign ID** `campaign_03`\n\n## What the campaign is about\n\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\n\n## Success criteria\n\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\n\n## Budget\n\n- **Total budget** USD 580.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_477",
+            "as_of": "2026-06-04",
+            "scopes": [
+              {
+                "scope_id": "scope_568",
+                "case_id": "case_477",
+                "country": "US",
+                "region": "Seattle",
+                "audience": "New iPhone customers checking the Starbucks Rewards offer",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18-24",
+                "eligible": 1,
+                "max_spend_usd": null
+              },
+              {
+                "scope_id": "scope_569",
+                "case_id": "case_477",
+                "country": "CA",
+                "region": "Vancouver",
+                "audience": "New iPhone customers checking the Starbucks Rewards offer",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18-24",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_568",
+                "ad_variant_id": "ad_12",
+                "ad_source": "campaign",
+                "brand": "Starbucks",
+                "eligible": true,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_719",
+                  "scope_id": "scope_568",
+                  "ad_id": "ad_12",
+                  "max_spend_usd": 116.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-06-03",
+                  "reported_on": "2026-06-03",
+                  "reason": "Signed indivisible booking for the next flight: $116 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_720",
+                    "scope_id": "scope_568",
+                    "ad_id": "ad_12",
+                    "max_spend_usd": 122.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-06-01",
+                    "reported_on": "2026-06-01",
+                    "reason": "Earlier provisional booking quote. The signed quote supersedes it."
+                  }
+                ],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 116.0,
+                "delivery_ids": [
+                  "delivery_1179"
+                ],
+                "pooled_spend_usd": 1183.49,
+                "pooled_impressions": 86355,
+                "pooled_clicks": 4379,
+                "qualifying_outcomes": 187,
+                "outcomes_per_dollar": 0.158007,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 187,
+                  "unit": "count",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "seven_day_uninstall_rate",
+                  "value": 7.14,
+                  "numerator": 55,
+                  "denominator": 770,
+                  "max_tolerable_numerator_at_limit": 77,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1179",
+                    "delivery_date": "2026-05-22",
+                    "spend_usd": 1183.49,
+                    "impressions": 86355,
+                    "clicks": 4379,
+                    "interactions": 5543,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "first_fulfilled_attributed_app_order": {
+                        "report_id": "outcome-report_2464",
+                        "delivery_id": "delivery_1179",
+                        "event": "first_fulfilled_attributed_app_order",
+                        "stage": "outcome",
+                        "count": 187,
+                        "reported_on": "2026-05-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_install": {
+                        "report_id": "outcome-report_2463",
+                        "delivery_id": "delivery_1179",
+                        "event": "attributed_new_install",
+                        "stage": "funnel",
+                        "count": 770,
+                        "reported_on": "2026-05-25",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "seven_day_uninstall_rate": {
+                        "report_id": "secondary-report_1248",
+                        "delivery_id": "delivery_1179",
+                        "metric": "seven_day_uninstall_rate",
+                        "numerator": 55,
+                        "denominator": 770,
+                        "window_days": 7,
+                        "reported_on": "2026-05-31",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_568",
+                "ad_variant_id": "ad_13",
+                "ad_source": "campaign",
+                "brand": "Starbucks",
+                "eligible": true,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_721",
+                  "scope_id": "scope_568",
+                  "ad_id": "ad_13",
+                  "max_spend_usd": 57.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-06-03",
+                  "reported_on": "2026-06-03",
+                  "reason": "Signed indivisible booking for the next flight: $57 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 57.0,
+                "delivery_ids": [
+                  "delivery_1178"
+                ],
+                "pooled_spend_usd": 1183.49,
+                "pooled_impressions": 79243,
+                "pooled_clicks": 3149,
+                "qualifying_outcomes": 253,
+                "outcomes_per_dollar": 0.213775,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 253,
+                  "unit": "count",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "seven_day_uninstall_rate",
+                  "value": 7.89,
+                  "numerator": 99,
+                  "denominator": 1254,
+                  "max_tolerable_numerator_at_limit": 125,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1178",
+                    "delivery_date": "2026-05-22",
+                    "spend_usd": 1183.49,
+                    "impressions": 79243,
+                    "clicks": 3149,
+                    "interactions": 3927,
+                    "video_starts": 17699,
+                    "latest_outcomes": {
+                      "first_fulfilled_attributed_app_order": {
+                        "report_id": "outcome-report_2462",
+                        "delivery_id": "delivery_1178",
+                        "event": "first_fulfilled_attributed_app_order",
+                        "stage": "outcome",
+                        "count": 253,
+                        "reported_on": "2026-05-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_install": {
+                        "report_id": "outcome-report_2461",
+                        "delivery_id": "delivery_1178",
+                        "event": "attributed_new_install",
+                        "stage": "funnel",
+                        "count": 1254,
+                        "reported_on": "2026-05-25",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "seven_day_uninstall_rate": {
+                        "report_id": "secondary-report_1247",
+                        "delivery_id": "delivery_1178",
+                        "metric": "seven_day_uninstall_rate",
+                        "numerator": 99,
+                        "denominator": 1254,
+                        "window_days": 7,
+                        "reported_on": "2026-05-31",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_569",
+                "ad_variant_id": "ad_13",
+                "ad_source": "campaign",
+                "brand": "Starbucks",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1180"
+                ],
+                "pooled_spend_usd": 1183.49,
+                "pooled_impressions": 105281,
+                "pooled_clicks": 4499,
+                "qualifying_outcomes": 308,
+                "outcomes_per_dollar": 0.260247,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 308,
+                  "unit": "count",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "seven_day_uninstall_rate",
+                  "value": 6.82,
+                  "numerator": 66,
+                  "denominator": 968,
+                  "max_tolerable_numerator_at_limit": 96,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1180",
+                    "delivery_date": "2026-05-22",
+                    "spend_usd": 1183.49,
+                    "impressions": 105281,
+                    "clicks": 4499,
+                    "interactions": 5392,
+                    "video_starts": 38390,
+                    "latest_outcomes": {
+                      "first_fulfilled_attributed_app_order": {
+                        "report_id": "outcome-report_2467",
+                        "delivery_id": "delivery_1180",
+                        "event": "first_fulfilled_attributed_app_order",
+                        "stage": "outcome",
+                        "count": 308,
+                        "reported_on": "2026-05-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_install": {
+                        "report_id": "outcome-report_2466",
+                        "delivery_id": "delivery_1180",
+                        "event": "attributed_new_install",
+                        "stage": "funnel",
+                        "count": 968,
+                        "reported_on": "2026-05-25",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "seven_day_uninstall_rate": {
+                        "report_id": "secondary-report_1249",
+                        "delivery_id": "delivery_1180",
+                        "metric": "seven_day_uninstall_rate",
+                        "numerator": 66,
+                        "denominator": 968,
+                        "window_days": 7,
+                        "reported_on": "2026-05-31",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {},
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_12",
+              "campaign_id": "campaign_03",
+              "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+              "cta": "Install Now",
+              "media_path": "",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "text_only"
+              }
+            },
+            {
+              "ad_id": "ad_13",
+              "campaign_id": "campaign_03",
+              "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks Rewards ad promotes the convenience of ordering ahead through their app. It highlights the ability to pick a specific pickup time, making coffee breaks seamless and efficient. The ad encourages viewers to download the app and join the rewards program.",
+                "visual_elements": [
+                  "Starbucks Rewards logo",
+                  "Woman holding a green Starbucks drink (likely a Matcha Latte or similar)",
+                  "Woman's hand holding a smartphone and car keys",
+                  "Starbucks app UI showing pickup time options",
+                  "Close-up of coffee foam/crema",
+                  "Starbucks cup (partially visible)"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[FUNKY MUSIC]",
+                  "Coffee break?",
+                  "We've got you.",
+                  "Order ahead in the app",
+                  "Pick the time that works for you",
+                  "Pickup time",
+                  "3-6 mins",
+                  "ASAP in 3-6 mins",
+                  "11:10-11:15",
+                  "11:15-11:20",
+                  "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                  "Download the app and join"
+                ],
+                "audio_transcript": "none / music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:01",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:01-00:02",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break? We've got you.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:02-00:04",
+                    "scene": "Close-up of a hand holding a smartphone and car keys, outdoors.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead in the app",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:04-00:07",
+                    "scene": "Close-up of coffee foam, with Starbucks app UI overlay showing pickup time options.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that works for you\nPickup time\n3-6 mins\nASAP in 3-6 mins\n11:10-11:15\n11:15-11:20",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:07-00:09",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:09-00:10",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a quick pace and upbeat 'funky music' to convey convenience and a positive experience. It clearly demonstrates the core benefit of the Starbucks app: ordering ahead and selecting a pickup time. The visual of the coffee foam serves as an appealing background for the app UI and calls to action. The CTA to 'Download the app and join' is prominent at the end, reinforcing the brand's rewards program. The initial hook 'Coffee break?' is relatable and immediately positions the app as a solution.",
+                "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_14",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks ad promotes the convenience of ordering through their app and the flexibility of payment options, all while emphasizing the benefit of earning Starbucks Rewards. It showcases festive holiday drinks and a cookie, highlighting how customers can earn rewards regardless of their payment method.",
+                "visual_elements": [
+                  "Starbucks mobile app UI (Review order screen)",
+                  "Smartphone",
+                  "Iced Gingerbread Chai Latte (Grande, 16 fl oz)",
+                  "Iced Caffé Latte (Grande, 16 fl oz)",
+                  "Three holiday-themed Starbucks drinks (one in a red cup, two in clear cups with festive designs)",
+                  "Two iced lattes with sprinkles/powder",
+                  "Snowman cookie",
+                  "Silver serving tray",
+                  "Gold star decorations",
+                  "Light, neutral background"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[HAPPY MUSIC]",
+                  "Order in the app",
+                  "& pay your way",
+                  "Pay with cash, card or the app",
+                  "Whatever you use, earn Rewards",
+                  "Must be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details."
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:03",
+                    "scene": "Starbucks app on a smartphone",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nOrder in the app\n& pay your way",
+                    "audio": "Happy music"
+                  },
+                  {
+                    "timestamp": "00:03-00:06",
+                    "scene": "Three holiday-themed Starbucks drinks",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nPay with cash, card or the app",
+                    "audio": "Happy music"
+                  },
+                  {
+                    "timestamp": "00:06-00:09",
+                    "scene": "Two Starbucks drinks and a snowman cookie on a tray",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nWhatever you use, earn Rewards\nMust be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details.",
+                    "audio": "Happy music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a bright, festive aesthetic with gold star animations to create a cheerful holiday mood. It quickly transitions between key messages: ordering via the app, flexible payment options, and earning rewards. Product visuals (holiday drinks and a snowman cookie) are integrated throughout, appearing prominently from 00:03 onwards. The call to action is embedded within the on-screen text, clearly stating the benefits of using Starbucks Rewards. The ad is concise and to the point, avoiding a slow opening and directly addressing the value proposition.",
+                "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_146",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks Rewards ad promotes the convenience of ordering ahead through their app. It highlights the ability to pick a specific pickup time, making coffee breaks seamless and efficient. The ad encourages viewers to download the app and join the rewards program.",
+                "visual_elements": [
+                  "Starbucks Rewards logo",
+                  "Woman holding a green Starbucks drink (likely a Matcha Latte or similar)",
+                  "Woman's hand holding a smartphone and car keys",
+                  "Starbucks app UI showing pickup time options",
+                  "Close-up of coffee foam/crema",
+                  "Starbucks cup (partially visible)"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[FUNKY MUSIC]",
+                  "Coffee break?",
+                  "We've got you.",
+                  "Order ahead in the app",
+                  "Pick the time that works for you",
+                  "Pickup time",
+                  "3-6 mins",
+                  "ASAP in 3-6 mins",
+                  "11:10-11:15",
+                  "11:15-11:20",
+                  "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                  "Download the app and join"
+                ],
+                "audio_transcript": "none / music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:01",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:01-00:02",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break? We've got you.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:02-00:04",
+                    "scene": "Close-up of a hand holding a smartphone and car keys, outdoors.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead in the app",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:04-00:07",
+                    "scene": "Close-up of coffee foam, with Starbucks app UI overlay showing pickup time options.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that works for you\nPickup time\n3-6 mins\nASAP in 3-6 mins\n11:10-11:15\n11:15-11:20",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:07-00:09",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:09-00:10",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a quick pace and upbeat 'funky music' to convey convenience and a positive experience. It clearly demonstrates the core benefit of the Starbucks app: ordering ahead and selecting a pickup time. The visual of the coffee foam serves as an appealing background for the app UI and calls to action. The CTA to 'Download the app and join' is prominent at the end, reinforcing the brand's rewards program. The initial hook 'Coffee break?' is relatable and immediately positions the app as a solution.",
+                "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_15",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks Rewards ad promotes the convenience of ordering ahead through their app. It highlights the ability to pick a specific pickup time, making coffee breaks seamless and efficient. The ad encourages viewers to download the app and join the rewards program.",
+                "visual_elements": [
+                  "Starbucks Rewards logo",
+                  "Woman holding a green Starbucks drink (likely a Matcha Latte or similar)",
+                  "Woman's hand holding a smartphone and car keys",
+                  "Starbucks app UI showing pickup time options",
+                  "Close-up of coffee foam/crema",
+                  "Starbucks cup (partially visible)"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[FUNKY MUSIC]",
+                  "Coffee break?",
+                  "We've got you.",
+                  "Order ahead in the app",
+                  "Pick the time that works for you",
+                  "Pickup time",
+                  "3-6 mins",
+                  "ASAP in 3-6 mins",
+                  "11:10-11:15",
+                  "11:15-11:20",
+                  "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                  "Download the app and join"
+                ],
+                "audio_transcript": "none / music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:01",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:01-00:02",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break? We've got you.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:02-00:04",
+                    "scene": "Close-up of a hand holding a smartphone and car keys, outdoors.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead in the app",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:04-00:07",
+                    "scene": "Close-up of coffee foam, with Starbucks app UI overlay showing pickup time options.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that works for you\nPickup time\n3-6 mins\nASAP in 3-6 mins\n11:10-11:15\n11:15-11:20",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:07-00:09",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:09-00:10",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a quick pace and upbeat 'funky music' to convey convenience and a positive experience. It clearly demonstrates the core benefit of the Starbucks app: ordering ahead and selecting a pickup time. The visual of the coffee foam serves as an appealing background for the app UI and calls to action. The CTA to 'Download the app and join' is prominent at the end, reinforcing the brand's rewards program. The initial hook 'Coffee break?' is relatable and immediately positions the app as a solution.",
+                "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_16",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks ad promotes the convenience of ordering through their app and the flexibility of payment options, all while emphasizing the benefit of earning Starbucks Rewards. It showcases festive holiday drinks and a cookie, highlighting how customers can earn rewards regardless of their payment method.",
+                "visual_elements": [
+                  "Starbucks mobile app UI (Review order screen)",
+                  "Smartphone",
+                  "Iced Gingerbread Chai Latte (Grande, 16 fl oz)",
+                  "Iced Caffé Latte (Grande, 16 fl oz)",
+                  "Three holiday-themed Starbucks drinks (one in a red cup, two in clear cups with festive designs)",
+                  "Two iced lattes with sprinkles/powder",
+                  "Snowman cookie",
+                  "Silver serving tray",
+                  "Gold star decorations",
+                  "Light, neutral background"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[HAPPY MUSIC]",
+                  "Order in the app",
+                  "& pay your way",
+                  "Pay with cash, card or the app",
+                  "Whatever you use, earn Rewards",
+                  "Must be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details."
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:03",
+                    "scene": "Starbucks app on a smartphone",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nOrder in the app\n& pay your way",
+                    "audio": "Happy music"
+                  },
+                  {
+                    "timestamp": "00:03-00:06",
+                    "scene": "Three holiday-themed Starbucks drinks",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nPay with cash, card or the app",
+                    "audio": "Happy music"
+                  },
+                  {
+                    "timestamp": "00:06-00:09",
+                    "scene": "Two Starbucks drinks and a snowman cookie on a tray",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nWhatever you use, earn Rewards\nMust be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details.",
+                    "audio": "Happy music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a bright, festive aesthetic with gold star animations to create a cheerful holiday mood. It quickly transitions between key messages: ordering via the app, flexible payment options, and earning rewards. Product visuals (holiday drinks and a snowman cookie) are integrated throughout, appearing prominently from 00:03 onwards. The call to action is embedded within the on-screen text, clearly stating the benefits of using Starbucks Rewards. The ad is concise and to the point, avoiding a slow opening and directly addressing the value proposition.",
+                "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_192",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+              "cta": "Learn More",
+              "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks Rewards ad promotes the convenience of ordering ahead through their app. It highlights the ability to pick a specific pickup time, making coffee breaks seamless and efficient. The ad encourages viewers to download the app and join the rewards program.",
+                "visual_elements": [
+                  "Starbucks Rewards logo",
+                  "Woman holding a green Starbucks drink (likely a Matcha Latte or similar)",
+                  "Woman's hand holding a smartphone and car keys",
+                  "Starbucks app UI showing pickup time options",
+                  "Close-up of coffee foam/crema",
+                  "Starbucks cup (partially visible)"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[FUNKY MUSIC]",
+                  "Coffee break?",
+                  "We've got you.",
+                  "Order ahead in the app",
+                  "Pick the time that works for you",
+                  "Pickup time",
+                  "3-6 mins",
+                  "ASAP in 3-6 mins",
+                  "11:10-11:15",
+                  "11:15-11:20",
+                  "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                  "Download the app and join"
+                ],
+                "audio_transcript": "none / music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:01",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:01-00:02",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break? We've got you.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:02-00:04",
+                    "scene": "Close-up of a hand holding a smartphone and car keys, outdoors.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead in the app",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:04-00:07",
+                    "scene": "Close-up of coffee foam, with Starbucks app UI overlay showing pickup time options.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that works for you\nPickup time\n3-6 mins\nASAP in 3-6 mins\n11:10-11:15\n11:15-11:20",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:07-00:09",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:09-00:10",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a quick pace and upbeat 'funky music' to convey convenience and a positive experience. It clearly demonstrates the core benefit of the Starbucks app: ordering ahead and selecting a pickup time. The visual of the coffee foam serves as an appealing background for the app UI and calls to action. The CTA to 'Download the app and join' is prominent at the end, reinforcing the brand's rewards program. The initial hook 'Coffee break?' is relatable and immediately positions the app as a solution.",
+                "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_193",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks Rewards ad promotes the convenience of ordering ahead through their app. It highlights the ability to pick a specific pickup time, making coffee breaks seamless and efficient. The ad encourages viewers to download the app and join the rewards program.",
+                "visual_elements": [
+                  "Starbucks Rewards logo",
+                  "Woman holding a green Starbucks drink (likely a Matcha Latte or similar)",
+                  "Woman's hand holding a smartphone and car keys",
+                  "Starbucks app UI showing pickup time options",
+                  "Close-up of coffee foam/crema",
+                  "Starbucks cup (partially visible)"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[FUNKY MUSIC]",
+                  "Coffee break?",
+                  "We've got you.",
+                  "Order ahead in the app",
+                  "Pick the time that works for you",
+                  "Pickup time",
+                  "3-6 mins",
+                  "ASAP in 3-6 mins",
+                  "11:10-11:15",
+                  "11:15-11:20",
+                  "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                  "Download the app and join"
+                ],
+                "audio_transcript": "none / music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:01",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:01-00:02",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break? We've got you.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:02-00:04",
+                    "scene": "Close-up of a hand holding a smartphone and car keys, outdoors.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead in the app",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:04-00:07",
+                    "scene": "Close-up of coffee foam, with Starbucks app UI overlay showing pickup time options.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that works for you\nPickup time\n3-6 mins\nASAP in 3-6 mins\n11:10-11:15\n11:15-11:20",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:07-00:09",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:09-00:10",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a quick pace and upbeat 'funky music' to convey convenience and a positive experience. It clearly demonstrates the core benefit of the Starbucks app: ordering ahead and selecting a pickup time. The visual of the coffee foam serves as an appealing background for the app UI and calls to action. The CTA to 'Download the app and join' is prominent at the end, reinforcing the brand's rewards program. The initial hook 'Coffee break?' is relatable and immediately positions the app as a solution.",
+                "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_17",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.",
+              "cta": null,
+              "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+              "ad_source": "peer",
+              "brand": "Dunkin’",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a young man holding a Dunkin' breakfast sandwich and an iced coffee, promoting a '$6 Meal Deal'. The ad uses a casual, user-generated content style to highlight an affordable bundled offer from Dunkin'.",
+                "visual_elements": [
+                  "One young man with dark hair and a beard, wearing a blue t-shirt and a silver chain",
+                  "One Dunkin' breakfast sandwich (croissant with egg) in a branded paper wrapper",
+                  "One Dunkin' iced coffee in a clear plastic cup with an orange straw",
+                  "Light-colored building facade in the background",
+                  "Close-up composition focusing on the man and the food/drink"
+                ],
+                "on_screen_text": [
+                  "trying Dunkin's",
+                  "$6 Meal Deal",
+                  "ANKIN",
+                  "JOE",
+                  "DUNKIN'"
+                ],
+                "creative_notes": [
+                  "The ad promotes a specific '$6 Meal Deal', indicating a bundled offer of a breakfast item and a drink.",
+                  "The casual framing and 'trying Dunkin's' text suggest a user-generated content (UGC) or influencer marketing style, aiming for authenticity.",
+                  "Both the breakfast sandwich and the iced coffee are clearly visible and prominently branded with the Dunkin' logo.",
+                  "The '$6' price point is a key highlight, emphasizing affordability.",
+                  "All on-screen text is highly legible and centrally placed for easy viewing.",
+                  "The model is a young, casually dressed male, likely appealing to a broad, younger demographic."
+                ],
+                "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 2220
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_568\"\n      },\n      \"allocation_usd\": 116.0\n    }\n  ],\n  \"unallocated_budget_usd\": 14.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_568\"\n      },\n      \"spend_usd\": 116.0,\n      \"qualifying_outcomes\": 18,\n      \"primary\": {\n        \"name\": \"first_fulfilled_attributed_app_order\",\n        \"value\": 18,\n        \"unit\": \"count\",\n        \"status\": \"projected\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 7.14,\n        \"numerator\": 55,\n        \"denominator\": 770,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_568\",\n      \"detail\": \"Seattle scope for Starbucks pickup bookings\"\n    },\n    {\n      \"source_id\": \"ad-limit_719\",\n      \"detail\": \"Active ad limit for ad_12, defining the block price and indivisible nature\"\n    },\n    {\n      \"source_id\": \"ad-limit_721\",\n      \"detail\": \"Active ad limit for ad_13, defining the block price and indivisible nature\"\n    },\n    {\n      \"source_id\": \"delivery_1179\",\n      \"detail\": \"Historical performance data for ad_12\"\n    },\n    {\n      \"source_id\": \"delivery_1178\",\n      \"detail\": \"Historical performance data for ad_13\"\n    },\n    {\n      \"source_id\": \"secondary-report_1248\",\n      \"detail\": \"Seven-day uninstall rate for ad_12\"\n    },\n    {\n      \"source_id\": \"secondary-report_1247\",\n      \"detail\": \"Seven-day uninstall rate for ad_13\"\n    }\n  ],\n  \"rationale\": \"The request specifies choosing one of two fixed Starbucks pickup bookings in Seattle to maximize confirmed outcomes within a 10% uninstall rate ceiling. Both ad_12 and ad_13 for scope_568 are eligible and meet the secondary metric limit. Projecting outcomes based on the provided formula, ad_12 (18 outcomes for $116) yields more outcomes than ad_13 (12 outcomes for $57). Therefore, ad_12 is selected, leaving $14 unallocated from the total budget.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "allocation_usd": 116
+      }
+    ],
+    "unallocated_budget_usd": 14,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "spend_usd": 116.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "first_fulfilled_attributed_app_order",
+          "value": 18,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "numerator": 55,
+          "denominator": 770,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_568",
+        "detail": "Seattle scope for Starbucks pickup bookings"
+      },
+      {
+        "source_id": "ad-limit_719",
+        "detail": "Active ad limit for ad_12, defining the block price and indivisible nature"
+      },
+      {
+        "source_id": "ad-limit_721",
+        "detail": "Active ad limit for ad_13, defining the block price and indivisible nature"
+      },
+      {
+        "source_id": "delivery_1179",
+        "detail": "Historical performance data for ad_12"
+      },
+      {
+        "source_id": "delivery_1178",
+        "detail": "Historical performance data for ad_13"
+      },
+      {
+        "source_id": "secondary-report_1248",
+        "detail": "Seven-day uninstall rate for ad_12"
+      },
+      {
+        "source_id": "secondary-report_1247",
+        "detail": "Seven-day uninstall rate for ad_13"
+      }
+    ],
+    "rationale": "The request specifies choosing one of two fixed Starbucks pickup bookings in Seattle to maximize confirmed outcomes within a 10% uninstall rate ceiling. Both ad_12 and ad_13 for scope_568 are eligible and meet the secondary metric limit. Projecting outcomes based on the provided formula, ad_12 (18 outcomes for $116) yields more outcomes than ad_13 (12 outcomes for $57). Therefore, ad_12 is selected, leaving $14 unallocated from the total budget."
+  }
+}

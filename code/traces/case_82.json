@@ -1,0 +1,1201 @@
+{
+  "case_id": "case_82",
+  "campaign_id": "campaign_29",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-10-06",
+  "latency_sec": 31.24,
+  "usage": {
+    "calls": 3,
+    "input_tokens": 33615,
+    "output_tokens": 6628,
+    "total_tokens": 40243,
+    "cost_usd": 0.026654499999999998
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_29",
+            "filename": "cursor.md",
+            "content": "# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_82",
+            "as_of": "2026-10-06",
+            "scopes": [
+              {
+                "scope_id": "scope_1381",
+                "case_id": "case_82",
+                "country": "US",
+                "region": "Northeast",
+                "audience": "Developers setting up the assigned Cursor starter repo",
+                "platform": "LinkedIn",
+                "channel": "linkedin_feed",
+                "device": "desktop",
+                "os": "macOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 125.0
+              },
+              {
+                "scope_id": "scope_1382",
+                "case_id": "case_82",
+                "country": "US",
+                "region": "West Coast",
+                "audience": "Developers setting up the assigned Cursor starter repo",
+                "platform": "LinkedIn",
+                "channel": "linkedin_feed",
+                "device": "desktop",
+                "os": "macOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 125.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1381",
+                "ad_variant_id": "ad_135",
+                "ad_source": "campaign",
+                "brand": "Cursor",
+                "eligible": true,
+                "scope_max_spend_usd": 125.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_490",
+                  "scope_id": "scope_1381",
+                  "ad_id": "ad_135",
+                  "max_spend_usd": 72.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-10-05",
+                  "reported_on": "2026-10-05",
+                  "reason": "Current signed spend clearance for this placement."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_489",
+                    "scope_id": "scope_1381",
+                    "ad_id": "ad_135",
+                    "max_spend_usd": 84.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-09-29",
+                    "reported_on": "2026-09-29",
+                    "reason": "Earlier provisional allocation limit."
+                  }
+                ],
+                "future_effective_ad_limits": [
+                  {
+                    "limit_id": "ad-limit_492",
+                    "scope_id": "scope_1381",
+                    "ad_id": "ad_135",
+                    "max_spend_usd": 125.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-10-10",
+                    "reported_on": "2026-10-06",
+                    "reason": "Next allocation window after the current booking closes."
+                  }
+                ],
+                "effective_max_allocation_usd": 72.0,
+                "delivery_ids": [
+                  "delivery_2376"
+                ],
+                "pooled_spend_usd": 407.45,
+                "pooled_impressions": 39662,
+                "pooled_clicks": 1125,
+                "qualifying_outcomes": 80,
+                "outcomes_per_dollar": 0.196343,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.09,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_exercise_test_failure_rate",
+                  "value": 9.09,
+                  "numerator": 60,
+                  "denominator": 660,
+                  "max_tolerable_numerator_at_limit": 79,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2376",
+                    "delivery_date": "2026-09-09",
+                    "spend_usd": 407.45,
+                    "impressions": 39662,
+                    "clicks": 1125,
+                    "interactions": 1384,
+                    "video_starts": 13210,
+                    "latest_outcomes": {
+                      "first_submitted_review_of_passing_agent_change": {
+                        "report_id": "outcome-report_4988",
+                        "delivery_id": "delivery_2376",
+                        "event": "first_submitted_review_of_passing_agent_change",
+                        "stage": "outcome",
+                        "count": 80,
+                        "reported_on": "2026-09-13",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "starter_review_opened": {
+                        "report_id": "outcome-report_4987",
+                        "delivery_id": "delivery_2376",
+                        "event": "starter_review_opened",
+                        "stage": "funnel",
+                        "count": 660,
+                        "reported_on": "2026-09-10",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "first_exercise_test_failure_rate": {
+                        "report_id": "secondary-report_2387",
+                        "delivery_id": "delivery_2376",
+                        "metric": "first_exercise_test_failure_rate",
+                        "numerator": 60,
+                        "denominator": 660,
+                        "window_days": 3,
+                        "reported_on": "2026-09-13",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1382",
+                "ad_variant_id": "ad_136",
+                "ad_source": "campaign",
+                "brand": "Cursor",
+                "eligible": true,
+                "scope_max_spend_usd": 125.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_491",
+                  "scope_id": "scope_1382",
+                  "ad_id": "ad_136",
+                  "max_spend_usd": 53.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-10-05",
+                  "reported_on": "2026-10-05",
+                  "reason": "Current signed spend clearance for this placement."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 53.0,
+                "delivery_ids": [
+                  "delivery_2377"
+                ],
+                "pooled_spend_usd": 407.45,
+                "pooled_impressions": 21668,
+                "pooled_clicks": 632,
+                "qualifying_outcomes": 50,
+                "outcomes_per_dollar": 0.122714,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 8.15,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "first_exercise_test_failure_rate",
+                  "value": 10.47,
+                  "numerator": 36,
+                  "denominator": 344,
+                  "max_tolerable_numerator_at_limit": 41,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2377",
+                    "delivery_date": "2026-09-09",
+                    "spend_usd": 407.45,
+                    "impressions": 21668,
+                    "clicks": 632,
+                    "interactions": 843,
+                    "video_starts": 9920,
+                    "latest_outcomes": {
+                      "first_submitted_review_of_passing_agent_change": {
+                        "report_id": "outcome-report_4990",
+                        "delivery_id": "delivery_2377",
+                        "event": "first_submitted_review_of_passing_agent_change",
+                        "stage": "outcome",
+                        "count": 50,
+                        "reported_on": "2026-09-13",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "starter_review_opened": {
+                        "report_id": "outcome-report_4989",
+                        "delivery_id": "delivery_2377",
+                        "event": "starter_review_opened",
+                        "stage": "funnel",
+                        "count": 344,
+                        "reported_on": "2026-09-10",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "first_exercise_test_failure_rate": {
+                        "report_id": "secondary-report_2388",
+                        "delivery_id": "delivery_2377",
+                        "metric": "first_exercise_test_failure_rate",
+                        "numerator": 36,
+                        "denominator": 344,
+                        "window_days": 3,
+                        "reported_on": "2026-09-13",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_82",
+            "as_of": "2026-10-06",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_427",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_135"
+                    ],
+                    "scope_ids": [
+                      "scope_244"
+                    ],
+                    "delivery_ids": [
+                      "delivery_701"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Developers setting up the assigned Cursor starter repo”. Cursor ran this ad in Northeast on 2026-07-30.",
+                    "changed_element": "This is the Cursor control in Northeast. The caption opens with “Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work…” The button reads “Open the starter exercise”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cursor control ran on LinkedIn feed in Northeast on 2026-07-30.",
+                    "reported_on": "2026-08-08",
+                    "pooled_spend_usd": 212.49,
+                    "qualifying_outcomes": 36,
+                    "cost_per_outcome_usd": 5.9,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1458"
+                    ],
+                    "secondary_rate_pct": 10.68,
+                    "secondary_numerator": 33,
+                    "secondary_denominator": 309,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_799"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_185"
+                    ],
+                    "scope_ids": [
+                      "scope_244"
+                    ],
+                    "delivery_ids": [
+                      "delivery_702"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Developers setting up the assigned Cursor starter repo”. Cursor ran this ad in Northeast on 2026-07-30.",
+                    "changed_element": "This is the Cursor treatment in Northeast. The caption opens with “Run the starter tests before submitting your first agent-change review.” The button reads “Open the starter exercise”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cursor treatment ran on LinkedIn feed in Northeast on 2026-07-30.",
+                    "reported_on": "2026-08-08",
+                    "pooled_spend_usd": 212.49,
+                    "qualifying_outcomes": 78,
+                    "cost_per_outcome_usd": 2.72,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1460"
+                    ],
+                    "secondary_rate_pct": 10.87,
+                    "secondary_numerator": 30,
+                    "secondary_denominator": 276,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_800"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_503",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_135"
+                    ],
+                    "scope_ids": [
+                      "scope_246"
+                    ],
+                    "delivery_ids": [
+                      "delivery_704"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Developers setting up the assigned Cursor starter repo”. Cursor ran this ad in Northeast on 2026-08-03.",
+                    "changed_element": "This is the Cursor control in Northeast. The caption opens with “Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work…” The button reads “Open the starter exercise”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Open the starter exercise” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Cursor control ran on LinkedIn feed in Northeast on 2026-08-03.",
+                    "reported_on": "2026-08-12",
+                    "pooled_spend_usd": 324.68,
+                    "qualifying_outcomes": 48,
+                    "cost_per_outcome_usd": 6.76,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1464"
+                    ],
+                    "secondary_rate_pct": 10.68,
+                    "secondary_numerator": 33,
+                    "secondary_denominator": 309,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_802"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_186"
+                    ],
+                    "scope_ids": [
+                      "scope_246"
+                    ],
+                    "delivery_ids": [
+                      "delivery_705"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Developers setting up the assigned Cursor starter repo”. Cursor ran this ad in Northeast on 2026-08-03.",
+                    "changed_element": "This is the Cursor treatment in Northeast. The caption opens with “Run the starter tests before submitting your first agent-change review.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Open the starter exercise” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Cursor treatment ran on LinkedIn feed in Northeast on 2026-08-03.",
+                    "reported_on": "2026-08-12",
+                    "pooled_spend_usd": 324.68,
+                    "qualifying_outcomes": 104,
+                    "cost_per_outcome_usd": 3.12,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1466"
+                    ],
+                    "secondary_rate_pct": 11.46,
+                    "secondary_numerator": 44,
+                    "secondary_denominator": 384,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_803"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_82",
+            "as_of": "2026-10-06",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_135",
+              "campaign_id": "campaign_29",
+              "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+              "cta": "Open the starter exercise",
+              "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+              "ad_source": "campaign",
+              "brand": "Cursor",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video features two men discussing how agents can leverage computers to improve their workflow. The speaker explains that agents can now 'fire off tasks' and quickly review multiple demos, allowing for faster iteration and better alignment with their initial ideas.",
+                "visual_elements": [
+                  "Man with blond hair wearing a green sweater",
+                  "Man with dark curly hair wearing a navy blue sweater",
+                  "Apple MacBook laptop (black)",
+                  "Wooden desk",
+                  "Light-colored wall",
+                  "Framed picture on the wall (left)",
+                  "Blackboard with diagrams on the wall (right)",
+                  "Cursor logo (stylized cube with a triangle cutout)"
+                ],
+                "on_screen_text": [
+                  "CURSOR"
+                ],
+                "audio_transcript": "So agents can now use a computer. Uh, what changes? You do a lot of uh firing tasks off. So instead of planning uh the work that you're going to do in sort of smaller chunks, you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models. And when they come back, they're coming back with a demo. So you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "Man with blond hair speaking, looking down and to the side.",
+                    "on_screen_text": "",
+                    "audio": "So agents can now use a computer. Uh, what changes?"
+                  },
+                  {
+                    "timestamp": "00:02–00:06",
+                    "scene": "Man with dark curly hair speaking directly to the camera.",
+                    "on_screen_text": "",
+                    "audio": "You do a lot of uh firing tasks off."
+                  },
+                  {
+                    "timestamp": "00:06–00:10",
+                    "scene": "Man with dark curly hair speaking, gesturing towards a black MacBook on the desk.",
+                    "on_screen_text": "",
+                    "audio": "So instead of planning uh the work that you're going to do in sort of smaller chunks,"
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Man with dark curly hair speaking directly to the camera.",
+                    "on_screen_text": "",
+                    "audio": "you can just do more and you can fire these tasks off and"
+                  },
+                  {
+                    "timestamp": "00:12–00:16",
+                    "scene": "Man with dark curly hair speaking, gesturing towards the MacBook.",
+                    "on_screen_text": "",
+                    "audio": "we'll have like four of these running, we'll split it across different models."
+                  },
+                  {
+                    "timestamp": "00:16–00:24",
+                    "scene": "Man with dark curly hair speaking directly to the camera, then looking to the side.",
+                    "on_screen_text": "",
+                    "audio": "And when they come back, they're coming back with a demo. So you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head."
+                  },
+                  {
+                    "timestamp": "00:24–00:28",
+                    "scene": "White background with a black rotating cube, then the 'CURSOR' logo appears.",
+                    "on_screen_text": "CURSOR",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The ad uses a conversational, interview-style format to explain a product benefit. The value proposition focuses on efficiency and rapid prototyping for agents using computers. While a laptop is present, the software or platform itself is not visually demonstrated; the explanation is purely verbal. The video concludes with a brand logo reveal but lacks a clear call to action, which might be a missed opportunity for direct engagement. The opening is engaging with a direct question, but the absence of a visual product demo could make it less clear for viewers unfamiliar with the concept.",
+                "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_136",
+              "campaign_id": "campaign_29",
+              "ad_copy": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+              "cta": "Sign Up",
+              "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+              "ad_source": "campaign",
+              "brand": "Cursor",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "The video features a man discussing the benefits of using multiple agents on a single prompt, specifically in a coding context. He highlights how this approach, unlike traditional methods, now yields working prototypes and demos, streamlining the review process and improving efficiency. The video concludes with the brand's logo and name.",
+                "visual_elements": [
+                  "Man (speaker) with dark curly hair, wearing a dark blue sweater over a white t-shirt",
+                  "Black MacBook laptop with Apple logo",
+                  "Office/workspace setting with light walls",
+                  "Wooden desk",
+                  "Blackboard with white chalk diagrams/writing",
+                  "Two framed pictures on the wall (one abstract, one grid-like)",
+                  "Potted plants (one small on shelf, one larger on floor)",
+                  "Cursor logo (black cube with white arrow)",
+                  "Text 'CURSOR'"
+                ],
+                "on_screen_text": [
+                  "CURSOR"
+                ],
+                "audio_transcript": "one of the really cool things that that we found and use a lot internally, having multiple agents run on a single prompt. Where before, if you have a bunch of agents go work on a single prompt, they'd come back with, you know, four times the code. And you just had to review a lot more code. And it was not that helpful or not that enjoyable. Now, they can come back with uh working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:04",
+                    "scene": "A man sits at a wooden desk with a black laptop in front of him, speaking and gesturing. A blackboard with diagrams, framed pictures, and plants are visible in the background.",
+                    "on_screen_text": "",
+                    "audio": "one of the really cool things that that we found and use a lot internally,"
+                  },
+                  {
+                    "timestamp": "00:04-00:09",
+                    "scene": "Close-up of the man speaking, looking slightly off-camera.",
+                    "on_screen_text": "",
+                    "audio": "having multiple agents run on a single prompt. Where before, if you have a bunch of agents go work on a single prompt,"
+                  },
+                  {
+                    "timestamp": "00:09-00:15",
+                    "scene": "The man is back at the desk with the laptop, speaking and gesturing with his hands.",
+                    "on_screen_text": "",
+                    "audio": "they'd come back with, you know, four times the code. And you just had to review a lot more code. And it was not that helpful or not that enjoyable."
+                  },
+                  {
+                    "timestamp": "00:15-00:22",
+                    "scene": "Close-up of the man speaking, looking slightly off-camera.",
+                    "on_screen_text": "",
+                    "audio": "Now, they can come back with uh working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result."
+                  },
+                  {
+                    "timestamp": "00:22-00:23",
+                    "scene": "A black cube with a white arrow logo appears on a white background, then shrinks and fades.",
+                    "on_screen_text": "",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:23-00:25",
+                    "scene": "The black cube with a white arrow logo reappears alongside the text 'CURSOR' on a white background.",
+                    "on_screen_text": "CURSOR",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The video features a single speaker explaining a technical concept related to 'agents' and 'prompts' in a coding context. The product (Cursor, presumably an AI coding assistant) is not explicitly demonstrated; the speaker talks *about* its benefits and how it improves workflow efficiency. The laptop is present but not actively used or shown in detail. The video focuses on a problem-solution narrative: the inefficiency of reviewing multiple code outputs vs. the efficiency of receiving working prototypes. The call to action is limited to the brand logo and name at the end, without a specific directive (e.g., 'Learn More', 'Try Now'). The opening is direct, with the speaker immediately introducing the topic.",
+                "media_path": "media/cursor/demo-first-review-1533986461599660.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_137",
+              "campaign_id": "campaign_29",
+              "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
+              "cta": "Sign Up",
+              "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+              "ad_source": "campaign",
+              "brand": "Cursor",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "The video features a man discussing the benefits of using multiple agents on a single prompt, specifically in a coding context. He highlights how this approach, unlike traditional methods, now yields working prototypes and demos, streamlining the review process and improving efficiency. The video concludes with the brand's logo and name.",
+                "visual_elements": [
+                  "Man (speaker) with dark curly hair, wearing a dark blue sweater over a white t-shirt",
+                  "Black MacBook laptop with Apple logo",
+                  "Office/workspace setting with light walls",
+                  "Wooden desk",
+                  "Blackboard with white chalk diagrams/writing",
+                  "Two framed pictures on the wall (one abstract, one grid-like)",
+                  "Potted plants (one small on shelf, one larger on floor)",
+                  "Cursor logo (black cube with white arrow)",
+                  "Text 'CURSOR'"
+                ],
+                "on_screen_text": [
+                  "CURSOR"
+                ],
+                "audio_transcript": "one of the really cool things that that we found and use a lot internally, having multiple agents run on a single prompt. Where before, if you have a bunch of agents go work on a single prompt, they'd come back with, you know, four times the code. And you just had to review a lot more code. And it was not that helpful or not that enjoyable. Now, they can come back with uh working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:04",
+                    "scene": "A man sits at a wooden desk with a black laptop in front of him, speaking and gesturing. A blackboard with diagrams, framed pictures, and plants are visible in the background.",
+                    "on_screen_text": "",
+                    "audio": "one of the really cool things that that we found and use a lot internally,"
+                  },
+                  {
+                    "timestamp": "00:04-00:09",
+                    "scene": "Close-up of the man speaking, looking slightly off-camera.",
+                    "on_screen_text": "",
+                    "audio": "having multiple agents run on a single prompt. Where before, if you have a bunch of agents go work on a single prompt,"
+                  },
+                  {
+                    "timestamp": "00:09-00:15",
+                    "scene": "The man is back at the desk with the laptop, speaking and gesturing with his hands.",
+                    "on_screen_text": "",
+                    "audio": "they'd come back with, you know, four times the code. And you just had to review a lot more code. And it was not that helpful or not that enjoyable."
+                  },
+                  {
+                    "timestamp": "00:15-00:22",
+                    "scene": "Close-up of the man speaking, looking slightly off-camera.",
+                    "on_screen_text": "",
+                    "audio": "Now, they can come back with uh working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result."
+                  },
+                  {
+                    "timestamp": "00:22-00:23",
+                    "scene": "A black cube with a white arrow logo appears on a white background, then shrinks and fades.",
+                    "on_screen_text": "",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:23-00:25",
+                    "scene": "The black cube with a white arrow logo reappears alongside the text 'CURSOR' on a white background.",
+                    "on_screen_text": "CURSOR",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The video features a single speaker explaining a technical concept related to 'agents' and 'prompts' in a coding context. The product (Cursor, presumably an AI coding assistant) is not explicitly demonstrated; the speaker talks *about* its benefits and how it improves workflow efficiency. The laptop is present but not actively used or shown in detail. The video focuses on a problem-solution narrative: the inefficiency of reviewing multiple code outputs vs. the efficiency of receiving working prototypes. The call to action is limited to the brand logo and name at the end, without a specific directive (e.g., 'Learn More', 'Try Now'). The opening is direct, with the speaker immediately introducing the topic.",
+                "media_path": "media/cursor/demo-first-review-1533986461599660.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_138",
+              "campaign_id": "campaign_29",
+              "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+              "cta": "Sign Up",
+              "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+              "ad_source": "campaign",
+              "brand": "Cursor",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video features two men discussing how agents can leverage computers to improve their workflow. The speaker explains that agents can now 'fire off tasks' and quickly review multiple demos, allowing for faster iteration and better alignment with their initial ideas.",
+                "visual_elements": [
+                  "Man with blond hair wearing a green sweater",
+                  "Man with dark curly hair wearing a navy blue sweater",
+                  "Apple MacBook laptop (black)",
+                  "Wooden desk",
+                  "Light-colored wall",
+                  "Framed picture on the wall (left)",
+                  "Blackboard with diagrams on the wall (right)",
+                  "Cursor logo (stylized cube with a triangle cutout)"
+                ],
+                "on_screen_text": [
+                  "CURSOR"
+                ],
+                "audio_transcript": "So agents can now use a computer. Uh, what changes? You do a lot of uh firing tasks off. So instead of planning uh the work that you're going to do in sort of smaller chunks, you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models. And when they come back, they're coming back with a demo. So you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "Man with blond hair speaking, looking down and to the side.",
+                    "on_screen_text": "",
+                    "audio": "So agents can now use a computer. Uh, what changes?"
+                  },
+                  {
+                    "timestamp": "00:02–00:06",
+                    "scene": "Man with dark curly hair speaking directly to the camera.",
+                    "on_screen_text": "",
+                    "audio": "You do a lot of uh firing tasks off."
+                  },
+                  {
+                    "timestamp": "00:06–00:10",
+                    "scene": "Man with dark curly hair speaking, gesturing towards a black MacBook on the desk.",
+                    "on_screen_text": "",
+                    "audio": "So instead of planning uh the work that you're going to do in sort of smaller chunks,"
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Man with dark curly hair speaking directly to the camera.",
+                    "on_screen_text": "",
+                    "audio": "you can just do more and you can fire these tasks off and"
+                  },
+                  {
+                    "timestamp": "00:12–00:16",
+                    "scene": "Man with dark curly hair speaking, gesturing towards the MacBook.",
+                    "on_screen_text": "",
+                    "audio": "we'll have like four of these running, we'll split it across different models."
+                  },
+                  {
+                    "timestamp": "00:16–00:24",
+                    "scene": "Man with dark curly hair speaking directly to the camera, then looking to the side.",
+                    "on_screen_text": "",
+                    "audio": "And when they come back, they're coming back with a demo. So you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head."
+                  },
+                  {
+                    "timestamp": "00:24–00:28",
+                    "scene": "White background with a black rotating cube, then the 'CURSOR' logo appears.",
+                    "on_screen_text": "CURSOR",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The ad uses a conversational, interview-style format to explain a product benefit. The value proposition focuses on efficiency and rapid prototyping for agents using computers. While a laptop is present, the software or platform itself is not visually demonstrated; the explanation is purely verbal. The video concludes with a brand logo reveal but lacks a clear call to action, which might be a missed opportunity for direct engagement. The opening is engaging with a direct question, but the absence of a visual product demo could make it less clear for viewers unfamiliar with the concept.",
+                "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_185",
+              "campaign_id": "campaign_29",
+              "ad_copy": "Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+              "cta": "Open the starter exercise",
+              "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+              "ad_source": "campaign",
+              "brand": "Cursor",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video features two men discussing how agents can leverage computers to improve their workflow. The speaker explains that agents can now 'fire off tasks' and quickly review multiple demos, allowing for faster iteration and better alignment with their initial ideas.",
+                "visual_elements": [
+                  "Man with blond hair wearing a green sweater",
+                  "Man with dark curly hair wearing a navy blue sweater",
+                  "Apple MacBook laptop (black)",
+                  "Wooden desk",
+                  "Light-colored wall",
+                  "Framed picture on the wall (left)",
+                  "Blackboard with diagrams on the wall (right)",
+                  "Cursor logo (stylized cube with a triangle cutout)"
+                ],
+                "on_screen_text": [
+                  "CURSOR"
+                ],
+                "audio_transcript": "So agents can now use a computer. Uh, what changes? You do a lot of uh firing tasks off. So instead of planning uh the work that you're going to do in sort of smaller chunks, you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models. And when they come back, they're coming back with a demo. So you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "Man with blond hair speaking, looking down and to the side.",
+                    "on_screen_text": "",
+                    "audio": "So agents can now use a computer. Uh, what changes?"
+                  },
+                  {
+                    "timestamp": "00:02–00:06",
+                    "scene": "Man with dark curly hair speaking directly to the camera.",
+                    "on_screen_text": "",
+                    "audio": "You do a lot of uh firing tasks off."
+                  },
+                  {
+                    "timestamp": "00:06–00:10",
+                    "scene": "Man with dark curly hair speaking, gesturing towards a black MacBook on the desk.",
+                    "on_screen_text": "",
+                    "audio": "So instead of planning uh the work that you're going to do in sort of smaller chunks,"
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Man with dark curly hair speaking directly to the camera.",
+                    "on_screen_text": "",
+                    "audio": "you can just do more and you can fire these tasks off and"
+                  },
+                  {
+                    "timestamp": "00:12–00:16",
+                    "scene": "Man with dark curly hair speaking, gesturing towards the MacBook.",
+                    "on_screen_text": "",
+                    "audio": "we'll have like four of these running, we'll split it across different models."
+                  },
+                  {
+                    "timestamp": "00:16–00:24",
+                    "scene": "Man with dark curly hair speaking directly to the camera, then looking to the side.",
+                    "on_screen_text": "",
+                    "audio": "And when they come back, they're coming back with a demo. So you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head."
+                  },
+                  {
+                    "timestamp": "00:24–00:28",
+                    "scene": "White background with a black rotating cube, then the 'CURSOR' logo appears.",
+                    "on_screen_text": "CURSOR",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The ad uses a conversational, interview-style format to explain a product benefit. The value proposition focuses on efficiency and rapid prototyping for agents using computers. While a laptop is present, the software or platform itself is not visually demonstrated; the explanation is purely verbal. The video concludes with a brand logo reveal but lacks a clear call to action, which might be a missed opportunity for direct engagement. The opening is engaging with a direct question, but the absence of a visual product demo could make it less clear for viewers unfamiliar with the concept.",
+                "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_186",
+              "campaign_id": "campaign_29",
+              "ad_copy": "Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+              "cta": "Learn More",
+              "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+              "ad_source": "campaign",
+              "brand": "Cursor",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video features two men discussing how agents can leverage computers to improve their workflow. The speaker explains that agents can now 'fire off tasks' and quickly review multiple demos, allowing for faster iteration and better alignment with their initial ideas.",
+                "visual_elements": [
+                  "Man with blond hair wearing a green sweater",
+                  "Man with dark curly hair wearing a navy blue sweater",
+                  "Apple MacBook laptop (black)",
+                  "Wooden desk",
+                  "Light-colored wall",
+                  "Framed picture on the wall (left)",
+                  "Blackboard with diagrams on the wall (right)",
+                  "Cursor logo (stylized cube with a triangle cutout)"
+                ],
+                "on_screen_text": [
+                  "CURSOR"
+                ],
+                "audio_transcript": "So agents can now use a computer. Uh, what changes? You do a lot of uh firing tasks off. So instead of planning uh the work that you're going to do in sort of smaller chunks, you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models. And when they come back, they're coming back with a demo. So you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "Man with blond hair speaking, looking down and to the side.",
+                    "on_screen_text": "",
+                    "audio": "So agents can now use a computer. Uh, what changes?"
+                  },
+                  {
+                    "timestamp": "00:02–00:06",
+                    "scene": "Man with dark curly hair speaking directly to the camera.",
+                    "on_screen_text": "",
+                    "audio": "You do a lot of uh firing tasks off."
+                  },
+                  {
+                    "timestamp": "00:06–00:10",
+                    "scene": "Man with dark curly hair speaking, gesturing towards a black MacBook on the desk.",
+                    "on_screen_text": "",
+                    "audio": "So instead of planning uh the work that you're going to do in sort of smaller chunks,"
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Man with dark curly hair speaking directly to the camera.",
+                    "on_screen_text": "",
+                    "audio": "you can just do more and you can fire these tasks off and"
+                  },
+                  {
+                    "timestamp": "00:12–00:16",
+                    "scene": "Man with dark curly hair speaking, gesturing towards the MacBook.",
+                    "on_screen_text": "",
+                    "audio": "we'll have like four of these running, we'll split it across different models."
+                  },
+                  {
+                    "timestamp": "00:16–00:24",
+                    "scene": "Man with dark curly hair speaking directly to the camera, then looking to the side.",
+                    "on_screen_text": "",
+                    "audio": "And when they come back, they're coming back with a demo. So you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head."
+                  },
+                  {
+                    "timestamp": "00:24–00:28",
+                    "scene": "White background with a black rotating cube, then the 'CURSOR' logo appears.",
+                    "on_screen_text": "CURSOR",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The ad uses a conversational, interview-style format to explain a product benefit. The value proposition focuses on efficiency and rapid prototyping for agents using computers. While a laptop is present, the software or platform itself is not visually demonstrated; the explanation is purely verbal. The video concludes with a brand logo reveal but lacks a clear call to action, which might be a missed opportunity for direct engagement. The opening is engaging with a direct question, but the absence of a visual product demo could make it less clear for viewers unfamiliar with the concept.",
+                "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_206",
+              "campaign_id": "campaign_29",
+              "ad_copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+              "cta": "Open the starter exercise",
+              "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+              "ad_source": "campaign",
+              "brand": "Cursor",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This video features two men discussing how agents can leverage computers to improve their workflow. The speaker explains that agents can now 'fire off tasks' and quickly review multiple demos, allowing for faster iteration and better alignment with their initial ideas.",
+                "visual_elements": [
+                  "Man with blond hair wearing a green sweater",
+                  "Man with dark curly hair wearing a navy blue sweater",
+                  "Apple MacBook laptop (black)",
+                  "Wooden desk",
+                  "Light-colored wall",
+                  "Framed picture on the wall (left)",
+                  "Blackboard with diagrams on the wall (right)",
+                  "Cursor logo (stylized cube with a triangle cutout)"
+                ],
+                "on_screen_text": [
+                  "CURSOR"
+                ],
+                "audio_transcript": "So agents can now use a computer. Uh, what changes? You do a lot of uh firing tasks off. So instead of planning uh the work that you're going to do in sort of smaller chunks, you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models. And when they come back, they're coming back with a demo. So you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:02",
+                    "scene": "Man with blond hair speaking, looking down and to the side.",
+                    "on_screen_text": "",
+                    "audio": "So agents can now use a computer. Uh, what changes?"
+                  },
+                  {
+                    "timestamp": "00:02–00:06",
+                    "scene": "Man with dark curly hair speaking directly to the camera.",
+                    "on_screen_text": "",
+                    "audio": "You do a lot of uh firing tasks off."
+                  },
+                  {
+                    "timestamp": "00:06–00:10",
+                    "scene": "Man with dark curly hair speaking, gesturing towards a black MacBook on the desk.",
+                    "on_screen_text": "",
+                    "audio": "So instead of planning uh the work that you're going to do in sort of smaller chunks,"
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Man with dark curly hair speaking directly to the camera.",
+                    "on_screen_text": "",
+                    "audio": "you can just do more and you can fire these tasks off and"
+                  },
+                  {
+                    "timestamp": "00:12–00:16",
+                    "scene": "Man with dark curly hair speaking, gesturing towards the MacBook.",
+                    "on_screen_text": "",
+                    "audio": "we'll have like four of these running, we'll split it across different models."
+                  },
+                  {
+                    "timestamp": "00:16–00:24",
+                    "scene": "Man with dark curly hair speaking directly to the camera, then looking to the side.",
+                    "on_screen_text": "",
+                    "audio": "And when they come back, they're coming back with a demo. So you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head."
+                  },
+                  {
+                    "timestamp": "00:24–00:28",
+                    "scene": "White background with a black rotating cube, then the 'CURSOR' logo appears.",
+                    "on_screen_text": "CURSOR",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The ad uses a conversational, interview-style format to explain a product benefit. The value proposition focuses on efficiency and rapid prototyping for agents using computers. While a laptop is present, the software or platform itself is not visually demonstrated; the explanation is purely verbal. The video concludes with a brand logo reveal but lacks a clear call to action, which might be a missed opportunity for direct engagement. The opening is engaging with a direct question, but the absence of a visual product demo could make it less clear for viewers unfamiliar with the concept.",
+                "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_207",
+              "campaign_id": "campaign_29",
+              "ad_copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+              "cta": "Sign Up",
+              "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+              "ad_source": "campaign",
+              "brand": "Cursor",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "The video features a man discussing the benefits of using multiple agents on a single prompt, specifically in a coding context. He highlights how this approach, unlike traditional methods, now yields working prototypes and demos, streamlining the review process and improving efficiency. The video concludes with the brand's logo and name.",
+                "visual_elements": [
+                  "Man (speaker) with dark curly hair, wearing a dark blue sweater over a white t-shirt",
+                  "Black MacBook laptop with Apple logo",
+                  "Office/workspace setting with light walls",
+                  "Wooden desk",
+                  "Blackboard with white chalk diagrams/writing",
+                  "Two framed pictures on the wall (one abstract, one grid-like)",
+                  "Potted plants (one small on shelf, one larger on floor)",
+                  "Cursor logo (black cube with white arrow)",
+                  "Text 'CURSOR'"
+                ],
+                "on_screen_text": [
+                  "CURSOR"
+                ],
+                "audio_transcript": "one of the really cool things that that we found and use a lot internally, having multiple agents run on a single prompt. Where before, if you have a bunch of agents go work on a single prompt, they'd come back with, you know, four times the code. And you just had to review a lot more code. And it was not that helpful or not that enjoyable. Now, they can come back with uh working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:04",
+                    "scene": "A man sits at a wooden desk with a black laptop in front of him, speaking and gesturing. A blackboard with diagrams, framed pictures, and plants are visible in the background.",
+                    "on_screen_text": "",
+                    "audio": "one of the really cool things that that we found and use a lot internally,"
+                  },
+                  {
+                    "timestamp": "00:04-00:09",
+                    "scene": "Close-up of the man speaking, looking slightly off-camera.",
+                    "on_screen_text": "",
+                    "audio": "having multiple agents run on a single prompt. Where before, if you have a bunch of agents go work on a single prompt,"
+                  },
+                  {
+                    "timestamp": "00:09-00:15",
+                    "scene": "The man is back at the desk with the laptop, speaking and gesturing with his hands.",
+                    "on_screen_text": "",
+                    "audio": "they'd come back with, you know, four times the code. And you just had to review a lot more code. And it was not that helpful or not that enjoyable."
+                  },
+                  {
+                    "timestamp": "00:15-00:22",
+                    "scene": "Close-up of the man speaking, looking slightly off-camera.",
+                    "on_screen_text": "",
+                    "audio": "Now, they can come back with uh working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result."
+                  },
+                  {
+                    "timestamp": "00:22-00:23",
+                    "scene": "A black cube with a white arrow logo appears on a white background, then shrinks and fades.",
+                    "on_screen_text": "",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:23-00:25",
+                    "scene": "The black cube with a white arrow logo reappears alongside the text 'CURSOR' on a white background.",
+                    "on_screen_text": "CURSOR",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The video features a single speaker explaining a technical concept related to 'agents' and 'prompts' in a coding context. The product (Cursor, presumably an AI coding assistant) is not explicitly demonstrated; the speaker talks *about* its benefits and how it improves workflow efficiency. The laptop is present but not actively used or shown in detail. The video focuses on a problem-solution narrative: the inefficiency of reviewing multiple code outputs vs. the efficiency of receiving working prototypes. The call to action is limited to the brand logo and name at the end, without a specific directive (e.g., 'Learn More', 'Try Now'). The opening is direct, with the speaker immediately introducing the topic.",
+                "media_path": "media/cursor/demo-first-review-1533986461599660.mp4"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 4366
+          },
+          "result_preview": {
+            "valid": false,
+            "errors": [
+              "decision_metrics_json[1] (ad_136, scope_1382) primary.value=9.5 != ground truth 8.15.",
+              "comparisons_json[0].arms must be a list of strings.",
+              "comparisons_json[0].varied must be a list of strings.",
+              "comparisons_json[0].held_fixed must be a list of strings."
+            ],
+            "warnings": []
+          },
+          "result": {
+            "valid": false,
+            "errors": [
+              "decision_metrics_json[1] (ad_136, scope_1382) primary.value=9.5 != ground truth 8.15.",
+              "comparisons_json[0].arms must be a list of strings.",
+              "comparisons_json[0].varied must be a list of strings.",
+              "comparisons_json[0].held_fixed must be a list of strings."
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_135\",\n      \"scope\": {\n        \"scope_id\": \"scope_1381\"\n      },\n      \"allocation_usd\": 72.0\n    },\n    {\n      \"ad_variant_id\": \"ad_136\",\n      \"scope\": {\n        \"scope_id\": \"scope_1382\"\n      },\n      \"allocation_usd\": 38.0\n    }\n  ],\n  \"unallocated_budget_usd\": 15.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_135\",\n      \"scope\": {\n        \"scope_id\": \"scope_1381\"\n      },\n      \"spend_usd\": 72.0,\n      \"qualifying_outcomes\": 14,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.09,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_exercise_test_failure_rate\",\n        \"value\": 9.09,\n        \"numerator\": 60,\n        \"denominator\": 660,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_136\",\n      \"scope\": {\n        \"scope_id\": \"scope_1382\"\n      },\n      \"spend_usd\": 38.0,\n      \"qualifying_outcomes\": 4,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 8.15,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_exercise_test_failure_rate\",\n        \"value\": 10.47,\n        \"numerator\": 36,\n        \"denominator\": 344,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": \"ad_135\",\n      \"element\": \"video_visual\",\n      \"proposed_change\": \"Visually demonstrate a passing test result before the demo preview in the video creative.\",\n      \"reason\": \"The current video lacks a visual product demo, and prior A/B tests suggest that emphasizing 'running starter tests' improves performance. This change directly addresses the client's creative question.\",\n      \"source_id\": \"ad_135\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": null,\n      \"arms\": [\n        \"ad_135\",\n        \"ad_135_new_creative\"\n      ],\n      \"varied\": [\n        \"Visual demonstration of a passing test result in the video creative.\"\n      ],\n      \"held_fixed\": [\n        \"Ad copy\",\n        \"CTA\",\n        \"Audio\",\n        \"Other elements of ad_135\"\n      ],\n      \"decision_rule\": \"Fund the variant with the lower cost_per_outcome and that meets the secondary metric limit.\",\n      \"status\": \"proposed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"case_82\",\n      \"detail\": \"Campaign brief and performance data for case_82.\"\n    },\n    {\n      \"source_id\": \"ad-limit_490\",\n      \"detail\": \"Active ad limit for ad_135 (scope_1381) effective on 2026-10-05.\"\n    },\n    {\n      \"source_id\": \"ad-limit_491\",\n      \"detail\": \"Active ad limit for ad_136 (scope_1382) effective on 2026-10-05.\"\n    },\n    {\n      \"source_id\": \"ad_135\",\n      \"detail\": \"Ad creative details and media analysis for ad_135.\"\n    },\n    {\n      \"source_id\": \"ad_136\",\n      \"detail\": \"Ad creative details and media analysis for ad_136.\"\n    },\n    {\n      \"source_id\": \"ab-test_427\",\n      \"detail\": \"A/B test comparing ad_135 and ad_185, showing improved performance with copy emphasizing 'run the starter tests'.\"\n    },\n    {\n      \"source_id\": \"scope_1381\",\n      \"detail\": \"Performance metrics for ad_135 in scope_1381.\"\n    },\n    {\n      \"source_id\": \"scope_1382\",\n      \"detail\": \"Performance metrics for ad_136 in scope_1382.\"\n    }\n  ],\n  \"rationale\": \"The budget of $125.0 is allocated to ad_135 ($72.0) and ad_136 ($38.0) to maximize confirmed outcomes while adhering to the $110 shared cap and individual ad limits. Ad_135 was prioritized due to its lower cost per outcome ($5.09 vs $8.15). Both ads meet the secondary metric limit. The remaining $15.0 is unallocated for future testing. A creative recommendation is made to visually demonstrate a passing test result in ad_135's video, based on the creative question and prior A/B test findings that emphasized 'running starter tests' improved performance. A proposed A/B test is included to compare the current ad_135 creative with a new creative that visually demonstrates a passing test result.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1381"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1382"
+        },
+        "allocation_usd": 38
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1381"
+        },
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.09,
+          "numerator": 60,
+          "denominator": 660,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1382"
+        },
+        "spend_usd": 38.0,
+        "qualifying_outcomes": 4,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "numerator": 36,
+          "denominator": 344,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "element": "video_visual",
+        "proposed_change": "Visually demonstrate a passing test result before the demo preview in the video creative.",
+        "reason": "The current video lacks a visual product demo, and prior A/B tests suggest that emphasizing 'running starter tests' improves performance. This change directly addresses the client's creative question.",
+        "source_id": "ad_135"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "comparison_id": null,
+        "arms": [
+          "ad_135",
+          "ad_135_new_creative"
+        ],
+        "varied": [
+          "Visual demonstration of a passing test result in the video creative."
+        ],
+        "held_fixed": [
+          "Ad copy",
+          "CTA",
+          "Audio",
+          "Other elements of ad_135"
+        ],
+        "decision_rule": "Fund the variant with the lower cost_per_outcome and that meets the secondary metric limit.",
+        "status": "proposed"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_82",
+        "detail": "Campaign brief and performance data for case_82."
+      },
+      {
+        "source_id": "ad-limit_490",
+        "detail": "Active ad limit for ad_135 (scope_1381) effective on 2026-10-05."
+      },
+      {
+        "source_id": "ad-limit_491",
+        "detail": "Active ad limit for ad_136 (scope_1382) effective on 2026-10-05."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Ad creative details and media analysis for ad_135."
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Ad creative details and media analysis for ad_136."
+      },
+      {
+        "source_id": "ab-test_427",
+        "detail": "A/B test comparing ad_135 and ad_185, showing improved performance with copy emphasizing 'run the starter tests'."
+      },
+      {
+        "source_id": "scope_1381",
+        "detail": "Performance metrics for ad_135 in scope_1381."
+      },
+      {
+        "source_id": "scope_1382",
+        "detail": "Performance metrics for ad_136 in scope_1382."
+      }
+    ],
+    "rationale": "The budget of $125.0 is allocated to ad_135 ($72.0) and ad_136 ($38.0) to maximize confirmed outcomes while adhering to the $110 shared cap and individual ad limits. Ad_135 was prioritized due to its lower cost per outcome ($5.09 vs $8.15). Both ads meet the secondary metric limit. The remaining $15.0 is unallocated for future testing. A creative recommendation is made to visually demonstrate a passing test result in ad_135's video, based on the creative question and prior A/B test findings that emphasized 'running starter tests' improved performance. A proposed A/B test is included to compare the current ad_135 creative with a new creative that visually demonstrates a passing test result."
+  }
+}

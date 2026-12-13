@@ -1,0 +1,981 @@
+{
+  "case_id": "case_434",
+  "campaign_id": "campaign_14",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-09-18",
+  "latency_sec": 23.14,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 38347,
+    "output_tokens": 4537,
+    "total_tokens": 42884,
+    "cost_usd": 0.0228466
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_14",
+            "filename": "draftkings.md",
+            "content": "# DraftKings · Get football fans through their first app session\n\n- **Campaign ID** `campaign_14`\n\n## What the campaign is about\n\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\n\n## Success criteria\n\n- **Primary metric** Cost per eligible first app open.\n- **Qualifying outcome** One attributed first app open after an eligible new install.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_434",
+            "as_of": "2026-09-18",
+            "scopes": [
+              {
+                "scope_id": "scope_915",
+                "case_id": "case_434",
+                "country": "US",
+                "region": "designated area A",
+                "audience": "Eligible first-time app users following football",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              },
+              {
+                "scope_id": "scope_916",
+                "case_id": "case_434",
+                "country": "US",
+                "region": "designated area A",
+                "audience": "Eligible first-time app users following football",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 140.0
+              },
+              {
+                "scope_id": "scope_917",
+                "case_id": "case_434",
+                "country": "US",
+                "region": "designated area B",
+                "audience": "Eligible first-time app users following football",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              },
+              {
+                "scope_id": "scope_918",
+                "case_id": "case_434",
+                "country": "US",
+                "region": "designated area B",
+                "audience": "Eligible first-time app users following football",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 140.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_915",
+                "ad_variant_id": "ad_63",
+                "ad_source": "campaign",
+                "brand": "DraftKings",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1716"
+                ],
+                "pooled_spend_usd": 1107.47,
+                "pooled_impressions": 90030,
+                "pooled_clicks": 3812,
+                "qualifying_outcomes": 221,
+                "outcomes_per_dollar": 0.199554,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.01,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "install_eligibility_rejection_rate",
+                  "value": 2.67,
+                  "numerator": 28,
+                  "denominator": 1050,
+                  "max_tolerable_numerator_at_limit": 52,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 5.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1716",
+                    "delivery_date": "2026-09-06",
+                    "spend_usd": 1107.47,
+                    "impressions": 90030,
+                    "clicks": 3812,
+                    "interactions": 5122,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "eligible_attributed_first_app_open": {
+                        "report_id": "outcome-report_3607",
+                        "delivery_id": "delivery_1716",
+                        "event": "eligible_attributed_first_app_open",
+                        "stage": "outcome",
+                        "count": 221,
+                        "reported_on": "2026-09-09",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "eligible_app_install": {
+                        "report_id": "outcome-report_3606",
+                        "delivery_id": "delivery_1716",
+                        "event": "eligible_app_install",
+                        "stage": "funnel",
+                        "count": 1050,
+                        "reported_on": "2026-09-08",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "install_eligibility_rejection_rate": {
+                        "report_id": "secondary-report_1785",
+                        "delivery_id": "delivery_1716",
+                        "metric": "install_eligibility_rejection_rate",
+                        "numerator": 28,
+                        "denominator": 1050,
+                        "window_days": 3,
+                        "reported_on": "2026-09-09",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_916",
+                "ad_variant_id": "ad_63",
+                "ad_source": "campaign",
+                "brand": "DraftKings",
+                "eligible": true,
+                "scope_max_spend_usd": 140.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 140.0,
+                "delivery_ids": [
+                  "delivery_1717"
+                ],
+                "pooled_spend_usd": 1107.47,
+                "pooled_impressions": 80556,
+                "pooled_clicks": 1804,
+                "qualifying_outcomes": 117,
+                "outcomes_per_dollar": 0.105646,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 9.47,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "install_eligibility_rejection_rate",
+                  "value": 2.38,
+                  "numerator": 13,
+                  "denominator": 546,
+                  "max_tolerable_numerator_at_limit": 27,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 5.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1717",
+                    "delivery_date": "2026-09-06",
+                    "spend_usd": 1107.47,
+                    "impressions": 80556,
+                    "clicks": 1804,
+                    "interactions": 2380,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "eligible_attributed_first_app_open": {
+                        "report_id": "outcome-report_3609",
+                        "delivery_id": "delivery_1717",
+                        "event": "eligible_attributed_first_app_open",
+                        "stage": "outcome",
+                        "count": 117,
+                        "reported_on": "2026-09-09",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "eligible_app_install": {
+                        "report_id": "outcome-report_3608",
+                        "delivery_id": "delivery_1717",
+                        "event": "eligible_app_install",
+                        "stage": "funnel",
+                        "count": 546,
+                        "reported_on": "2026-09-08",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "install_eligibility_rejection_rate": {
+                        "report_id": "secondary-report_1786",
+                        "delivery_id": "delivery_1717",
+                        "metric": "install_eligibility_rejection_rate",
+                        "numerator": 13,
+                        "denominator": 546,
+                        "window_days": 3,
+                        "reported_on": "2026-09-11",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_917",
+                "ad_variant_id": "ad_64",
+                "ad_source": "campaign",
+                "brand": "DraftKings",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1718"
+                ],
+                "pooled_spend_usd": 1107.47,
+                "pooled_impressions": 83995,
+                "pooled_clicks": 2965,
+                "qualifying_outcomes": 156,
+                "outcomes_per_dollar": 0.140862,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 7.1,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "install_eligibility_rejection_rate",
+                  "value": 3.07,
+                  "numerator": 25,
+                  "denominator": 815,
+                  "max_tolerable_numerator_at_limit": 40,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 5.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1718",
+                    "delivery_date": "2026-09-06",
+                    "spend_usd": 1107.47,
+                    "impressions": 83995,
+                    "clicks": 2965,
+                    "interactions": 3848,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "eligible_attributed_first_app_open": {
+                        "report_id": "outcome-report_3611",
+                        "delivery_id": "delivery_1718",
+                        "event": "eligible_attributed_first_app_open",
+                        "stage": "outcome",
+                        "count": 156,
+                        "reported_on": "2026-09-09",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "eligible_app_install": {
+                        "report_id": "outcome-report_3610",
+                        "delivery_id": "delivery_1718",
+                        "event": "eligible_app_install",
+                        "stage": "funnel",
+                        "count": 815,
+                        "reported_on": "2026-09-07",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "install_eligibility_rejection_rate": {
+                        "report_id": "secondary-report_1787",
+                        "delivery_id": "delivery_1718",
+                        "metric": "install_eligibility_rejection_rate",
+                        "numerator": 25,
+                        "denominator": 815,
+                        "window_days": 3,
+                        "reported_on": "2026-09-10",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_918",
+                "ad_variant_id": "ad_64",
+                "ad_source": "campaign",
+                "brand": "DraftKings",
+                "eligible": true,
+                "scope_max_spend_usd": 140.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 140.0,
+                "delivery_ids": [
+                  "delivery_1719"
+                ],
+                "pooled_spend_usd": 1107.47,
+                "pooled_impressions": 65972,
+                "pooled_clicks": 1770,
+                "qualifying_outcomes": 195,
+                "outcomes_per_dollar": 0.176077,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.68,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "install_eligibility_rejection_rate",
+                  "value": 2.63,
+                  "numerator": 13,
+                  "denominator": 494,
+                  "max_tolerable_numerator_at_limit": 24,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 5.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1719",
+                    "delivery_date": "2026-09-06",
+                    "spend_usd": 1107.47,
+                    "impressions": 65972,
+                    "clicks": 1770,
+                    "interactions": 2261,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "eligible_attributed_first_app_open": {
+                        "report_id": "outcome-report_3613",
+                        "delivery_id": "delivery_1719",
+                        "event": "eligible_attributed_first_app_open",
+                        "stage": "outcome",
+                        "count": 195,
+                        "reported_on": "2026-09-09",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "eligible_app_install": {
+                        "report_id": "outcome-report_3612",
+                        "delivery_id": "delivery_1719",
+                        "event": "eligible_app_install",
+                        "stage": "funnel",
+                        "count": 494,
+                        "reported_on": "2026-09-08",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "install_eligibility_rejection_rate": {
+                        "report_id": "secondary-report_1788",
+                        "delivery_id": "delivery_1719",
+                        "metric": "install_eligibility_rejection_rate",
+                        "numerator": 13,
+                        "denominator": 494,
+                        "window_days": 3,
+                        "reported_on": "2026-09-10",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_434",
+            "as_of": "2026-09-18",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_486",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_63"
+                    ],
+                    "scope_ids": [
+                      "scope_183"
+                    ],
+                    "delivery_ids": [
+                      "delivery_608"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-09-04.",
+                    "changed_element": "This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Install Now” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The DraftKings control ran on Facebook feed in designated area A on 2026-09-04.",
+                    "reported_on": "2026-09-13",
+                    "pooled_spend_usd": 614.18,
+                    "qualifying_outcomes": 91,
+                    "cost_per_outcome_usd": 6.75,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1272"
+                    ],
+                    "secondary_rate_pct": 3.66,
+                    "secondary_numerator": 15,
+                    "secondary_denominator": 410,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_700"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_165"
+                    ],
+                    "scope_ids": [
+                      "scope_183"
+                    ],
+                    "delivery_ids": [
+                      "delivery_609"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-09-04.",
+                    "changed_element": "This is the DraftKings treatment in designated area A. The caption opens with “Eligible adults can open the fantasy app to see the Battle Royale format.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Install Now” to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The DraftKings treatment ran on Facebook feed in designated area A on 2026-09-04.",
+                    "reported_on": "2026-09-13",
+                    "pooled_spend_usd": 614.18,
+                    "qualifying_outcomes": 189,
+                    "cost_per_outcome_usd": 3.25,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1274"
+                    ],
+                    "secondary_rate_pct": 4.35,
+                    "secondary_numerator": 24,
+                    "secondary_denominator": 552,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_701"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_501",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_63"
+                    ],
+                    "scope_ids": [
+                      "scope_181"
+                    ],
+                    "delivery_ids": [
+                      "delivery_605"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-08-30.",
+                    "changed_element": "This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DraftKings control ran on Facebook feed in designated area A on 2026-08-30.",
+                    "reported_on": "2026-09-08",
+                    "pooled_spend_usd": 516.84,
+                    "qualifying_outcomes": 78,
+                    "cost_per_outcome_usd": 6.63,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1266"
+                    ],
+                    "secondary_rate_pct": 3.66,
+                    "secondary_numerator": 12,
+                    "secondary_denominator": 328,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_697"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_164"
+                    ],
+                    "scope_ids": [
+                      "scope_181"
+                    ],
+                    "delivery_ids": [
+                      "delivery_606"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-08-30.",
+                    "changed_element": "This is the DraftKings treatment in designated area A. The caption opens with “Eligible adults can open the fantasy app to see the Battle Royale format.” The button reads “Install Now”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DraftKings treatment ran on Facebook feed in designated area A on 2026-08-30.",
+                    "reported_on": "2026-09-08",
+                    "pooled_spend_usd": 516.84,
+                    "qualifying_outcomes": 162,
+                    "cost_per_outcome_usd": 3.19,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1268"
+                    ],
+                    "secondary_rate_pct": 3.74,
+                    "secondary_numerator": 12,
+                    "secondary_denominator": 321,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_698"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_434",
+            "as_of": "2026-09-18",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {},
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_164",
+              "campaign_id": "campaign_14",
+              "ad_copy": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+              "cta": "Install Now",
+              "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+              "ad_source": "campaign",
+              "brand": "DraftKings",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad introduces 'Battle Royale' from DraftKings, featuring bold white and orange typography against a dark, textured background. It prominently displays the DraftKings and NFL logos, along with essential responsible gambling disclaimers and age restrictions.",
+                "visual_elements": [
+                  "DraftKings logo",
+                  "NFL logo",
+                  "Dark, textured background resembling scales or armor",
+                  "Orange banner at the top",
+                  "Orange accents around the main title"
+                ],
+                "on_screen_text": [
+                  "INTRODUCING",
+                  "BATTLE ROYALE",
+                  "GAMBLING PROBLEM? CALL 1-800-GAMBLER",
+                  "or 877-8-HOPENY/text HOPENY (467369)",
+                  "(NY). Help is available for problem gambling.",
+                  "Call (888) 789-7777 or visit ccpg.org (CT).",
+                  "18+ in most eligible states, but age varies by jurisdiction.",
+                  "Eligibility restrictions apply. Void where prohibited. See",
+                  "terms at draftkings.com",
+                  "DRAFT KINGS",
+                  "Official Daily Fantasy Partner of the NFL"
+                ],
+                "creative_notes": "The ad uses a strong, high-contrast color scheme with dark grays/blacks, bright white, and vibrant orange to draw attention. The 'Battle Royale' title is large and centrally placed, with a crown icon above 'BATTLE' and orange bracket-like accents, reinforcing a competitive theme. The background texture adds depth and a premium feel. Disclaimers are clearly visible at the bottom, adhering to regulatory requirements, though in a smaller font size.",
+                "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_165",
+              "campaign_id": "campaign_14",
+              "ad_copy": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+              "cta": "Learn More",
+              "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+              "ad_source": "campaign",
+              "brand": "DraftKings",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad introduces 'Battle Royale' from DraftKings, featuring bold white and orange typography against a dark, textured background. It prominently displays the DraftKings and NFL logos, along with essential responsible gambling disclaimers and age restrictions.",
+                "visual_elements": [
+                  "DraftKings logo",
+                  "NFL logo",
+                  "Dark, textured background resembling scales or armor",
+                  "Orange banner at the top",
+                  "Orange accents around the main title"
+                ],
+                "on_screen_text": [
+                  "INTRODUCING",
+                  "BATTLE ROYALE",
+                  "GAMBLING PROBLEM? CALL 1-800-GAMBLER",
+                  "or 877-8-HOPENY/text HOPENY (467369)",
+                  "(NY). Help is available for problem gambling.",
+                  "Call (888) 789-7777 or visit ccpg.org (CT).",
+                  "18+ in most eligible states, but age varies by jurisdiction.",
+                  "Eligibility restrictions apply. Void where prohibited. See",
+                  "terms at draftkings.com",
+                  "DRAFT KINGS",
+                  "Official Daily Fantasy Partner of the NFL"
+                ],
+                "creative_notes": "The ad uses a strong, high-contrast color scheme with dark grays/blacks, bright white, and vibrant orange to draw attention. The 'Battle Royale' title is large and centrally placed, with a crown icon above 'BATTLE' and orange bracket-like accents, reinforcing a competitive theme. The background texture adds depth and a premium feel. Disclaimers are clearly visible at the bottom, adhering to regulatory requirements, though in a smaller font size.",
+                "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_63",
+              "campaign_id": "campaign_14",
+              "ad_copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+              "cta": "Install Now",
+              "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+              "ad_source": "campaign",
+              "brand": "DraftKings",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad introduces 'Battle Royale' from DraftKings, featuring bold white and orange typography against a dark, textured background. It prominently displays the DraftKings and NFL logos, along with essential responsible gambling disclaimers and age restrictions.",
+                "visual_elements": [
+                  "DraftKings logo",
+                  "NFL logo",
+                  "Dark, textured background resembling scales or armor",
+                  "Orange banner at the top",
+                  "Orange accents around the main title"
+                ],
+                "on_screen_text": [
+                  "INTRODUCING",
+                  "BATTLE ROYALE",
+                  "GAMBLING PROBLEM? CALL 1-800-GAMBLER",
+                  "or 877-8-HOPENY/text HOPENY (467369)",
+                  "(NY). Help is available for problem gambling.",
+                  "Call (888) 789-7777 or visit ccpg.org (CT).",
+                  "18+ in most eligible states, but age varies by jurisdiction.",
+                  "Eligibility restrictions apply. Void where prohibited. See",
+                  "terms at draftkings.com",
+                  "DRAFT KINGS",
+                  "Official Daily Fantasy Partner of the NFL"
+                ],
+                "creative_notes": "The ad uses a strong, high-contrast color scheme with dark grays/blacks, bright white, and vibrant orange to draw attention. The 'Battle Royale' title is large and centrally placed, with a crown icon above 'BATTLE' and orange bracket-like accents, reinforcing a competitive theme. The background texture adds depth and a premium feel. Disclaimers are clearly visible at the bottom, adhering to regulatory requirements, though in a smaller font size.",
+                "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_64",
+              "campaign_id": "campaign_14",
+              "ad_copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+              "cta": "Install Now",
+              "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+              "ad_source": "campaign",
+              "brand": "DraftKings",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This DraftKings ad promotes fantasy football by showcasing a player who won $50,000 with a single $3 lineup. It features a mobile app screenshot of the winning lineup and encourages others to play for weekly prizes.",
+                "visual_elements": [
+                  "DraftKings logo",
+                  "NFL logo",
+                  "Mobile app interface showing a fantasy football lineup",
+                  "Background resembling an American football field with yard lines (e.g., '50')",
+                  "Circular 'WINNING LINEUP!' graphic"
+                ],
+                "on_screen_text": [
+                  "DRAFT KINGS",
+                  "NFL",
+                  "Official Daily Fantasy Partner of the NFL",
+                  "THIS PLAYER WON",
+                  "$50,000",
+                  "WITH ONE $3 LINEUP",
+                  "Could your lineup be next?",
+                  "Play for BIG weekly prizes.",
+                  "Winning lineup for NFL Play-Action contest",
+                  "NFL $700K Play-Action Contest",
+                  "WINNING LINEUP!",
+                  "RANK 1",
+                  "WINNING $50,000",
+                  "PLAYER",
+                  "FPTS",
+                  "J. Watson",
+                  "29.74",
+                  "A. Jones Sr.",
+                  "22.70",
+                  "D. Swift",
+                  "17.30",
+                  "G. Watson",
+                  "35.30",
+                  "M. Halers",
+                  "32.10",
+                  "M. Golden",
+                  "23.30",
+                  "FANTASY POINTS 243.64",
+                  "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+                  "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com",
+                  "*Prize won in an NFL Classic contest on 10/11/25. As of 11/10/25, the average net winnings for NFL Classic contests with a $3 entry fee over the last 30 days is $0.47. Past performance is not an indicator of future results. See https://www.draftkings.com/average results for details on average results"
+                ],
+                "creative_notes": "The ad effectively uses social proof by highlighting a specific, large win ($50,000) from a minimal entry fee ($3). The mobile app screenshot provides visual evidence of the winning lineup, enhancing credibility. Prominent DraftKings and NFL branding reinforces legitimacy. The call to action is implied through questions like 'Could your lineup be next?' and an encouragement to 'Play for BIG weekly prizes.' The background of a football field sets the context immediately. The legal disclaimer is present but in very small, less legible text at the bottom.",
+                "media_path": "media/draftkings/football-season-app-1321092556798997.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_65",
+              "campaign_id": "campaign_14",
+              "ad_copy": "Get in on the action and take your shot to win BIG all season long!🏈 Play DraftKings DFS today!",
+              "cta": "Install Now",
+              "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+              "ad_source": "campaign",
+              "brand": "DraftKings",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This DraftKings ad promotes fantasy football by showcasing a player who won $50,000 with a single $3 lineup. It features a mobile app screenshot of the winning lineup and encourages others to play for weekly prizes.",
+                "visual_elements": [
+                  "DraftKings logo",
+                  "NFL logo",
+                  "Mobile app interface showing a fantasy football lineup",
+                  "Background resembling an American football field with yard lines (e.g., '50')",
+                  "Circular 'WINNING LINEUP!' graphic"
+                ],
+                "on_screen_text": [
+                  "DRAFT KINGS",
+                  "NFL",
+                  "Official Daily Fantasy Partner of the NFL",
+                  "THIS PLAYER WON",
+                  "$50,000",
+                  "WITH ONE $3 LINEUP",
+                  "Could your lineup be next?",
+                  "Play for BIG weekly prizes.",
+                  "Winning lineup for NFL Play-Action contest",
+                  "NFL $700K Play-Action Contest",
+                  "WINNING LINEUP!",
+                  "RANK 1",
+                  "WINNING $50,000",
+                  "PLAYER",
+                  "FPTS",
+                  "J. Watson",
+                  "29.74",
+                  "A. Jones Sr.",
+                  "22.70",
+                  "D. Swift",
+                  "17.30",
+                  "G. Watson",
+                  "35.30",
+                  "M. Halers",
+                  "32.10",
+                  "M. Golden",
+                  "23.30",
+                  "FANTASY POINTS 243.64",
+                  "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+                  "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com",
+                  "*Prize won in an NFL Classic contest on 10/11/25. As of 11/10/25, the average net winnings for NFL Classic contests with a $3 entry fee over the last 30 days is $0.47. Past performance is not an indicator of future results. See https://www.draftkings.com/average results for details on average results"
+                ],
+                "creative_notes": "The ad effectively uses social proof by highlighting a specific, large win ($50,000) from a minimal entry fee ($3). The mobile app screenshot provides visual evidence of the winning lineup, enhancing credibility. Prominent DraftKings and NFL branding reinforces legitimacy. The call to action is implied through questions like 'Could your lineup be next?' and an encouragement to 'Play for BIG weekly prizes.' The background of a football field sets the context immediately. The legal disclaimer is present but in very small, less legible text at the bottom.",
+                "media_path": "media/draftkings/football-season-app-1321092556798997.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_66",
+              "campaign_id": "campaign_14",
+              "ad_copy": "Introducing the new way to play - Battle Royale!🏈 Snake Drafts. BIG Same-Day Prizes!",
+              "cta": "Install Now",
+              "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+              "ad_source": "campaign",
+              "brand": "DraftKings",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad introduces 'Battle Royale' from DraftKings, featuring bold white and orange typography against a dark, textured background. It prominently displays the DraftKings and NFL logos, along with essential responsible gambling disclaimers and age restrictions.",
+                "visual_elements": [
+                  "DraftKings logo",
+                  "NFL logo",
+                  "Dark, textured background resembling scales or armor",
+                  "Orange banner at the top",
+                  "Orange accents around the main title"
+                ],
+                "on_screen_text": [
+                  "INTRODUCING",
+                  "BATTLE ROYALE",
+                  "GAMBLING PROBLEM? CALL 1-800-GAMBLER",
+                  "or 877-8-HOPENY/text HOPENY (467369)",
+                  "(NY). Help is available for problem gambling.",
+                  "Call (888) 789-7777 or visit ccpg.org (CT).",
+                  "18+ in most eligible states, but age varies by jurisdiction.",
+                  "Eligibility restrictions apply. Void where prohibited. See",
+                  "terms at draftkings.com",
+                  "DRAFT KINGS",
+                  "Official Daily Fantasy Partner of the NFL"
+                ],
+                "creative_notes": "The ad uses a strong, high-contrast color scheme with dark grays/blacks, bright white, and vibrant orange to draw attention. The 'Battle Royale' title is large and centrally placed, with a crown icon above 'BATTLE' and orange bracket-like accents, reinforcing a competitive theme. The background texture adds depth and a premium feel. Disclaimers are clearly visible at the bottom, adhering to regulatory requirements, though in a smaller font size.",
+                "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 1902
+          },
+          "result_preview": {
+            "valid": false,
+            "errors": [
+              "decision_metrics_json[0] (ad_64, scope_918) primary.value=5.83 != ground truth 5.68."
+            ],
+            "warnings": []
+          },
+          "result": {
+            "valid": false,
+            "errors": [
+              "decision_metrics_json[0] (ad_64, scope_918) primary.value=5.83 != ground truth 5.68."
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 1902
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_64\",\n      \"scope\": {\n        \"scope_id\": \"scope_918\"\n      },\n      \"allocation_usd\": 140.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_64\",\n      \"scope\": {\n        \"scope_id\": \"scope_918\"\n      },\n      \"spend_usd\": 140.0,\n      \"qualifying_outcomes\": 24,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.68,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"install_eligibility_rejection_rate\",\n        \"value\": 2.63,\n        \"numerator\": 13,\n        \"denominator\": 494,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 5.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_918\",\n      \"detail\": \"Eligible scope for allocation.\"\n    },\n    {\n      \"source_id\": \"ad_64\",\n      \"detail\": \"Ad variant allocated.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3613\",\n      \"detail\": \"Source of qualifying outcomes for ad_64 in scope_918.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1788\",\n      \"detail\": \"Source of secondary metric for ad_64 in scope_918.\"\n    }\n  ],\n  \"rationale\": \"The budget of $140.0 is allocated to (ad_64, scope_918) because it offers the lowest cost per outcome ($5.68) among all eligible and compliant options. This option also meets the secondary metric limit for install eligibility rejection rate (2.63% <= 5.0%). The breakdown that matters is the cost per outcome, which directly addresses the objective of finding the most efficient delivery, and the secondary metric compliance, which ensures the quality of the installs. The projected qualifying outcomes for the allocated spend are 24.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_918"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_918"
+        },
+        "spend_usd": 140.0,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.63,
+          "numerator": 13,
+          "denominator": 494,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_918",
+        "detail": "Eligible scope for allocation."
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Ad variant allocated."
+      },
+      {
+        "source_id": "outcome-report_3613",
+        "detail": "Source of qualifying outcomes for ad_64 in scope_918."
+      },
+      {
+        "source_id": "secondary-report_1788",
+        "detail": "Source of secondary metric for ad_64 in scope_918."
+      }
+    ],
+    "rationale": "The budget of $140.0 is allocated to (ad_64, scope_918) because it offers the lowest cost per outcome ($5.68) among all eligible and compliant options. This option also meets the secondary metric limit for install eligibility rejection rate (2.63% <= 5.0%). The breakdown that matters is the cost per outcome, which directly addresses the objective of finding the most efficient delivery, and the secondary metric compliance, which ensures the quality of the installs. The projected qualifying outcomes for the allocated spend are 24."
+  }
+}

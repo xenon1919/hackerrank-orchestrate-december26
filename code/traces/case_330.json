@@ -1,0 +1,1040 @@
+{
+  "case_id": "case_330",
+  "campaign_id": "campaign_04",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-12-10",
+  "latency_sec": 32.76,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 44997,
+    "output_tokens": 6951,
+    "total_tokens": 51948,
+    "cost_usd": 0.0308766
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_04",
+            "filename": "cadbury.md",
+            "content": "# Cadbury · Secret Santa Postal Service\n\n- **Campaign ID** `campaign_04`\n\n## What the campaign is about\n\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\n\n## Success criteria\n\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_330",
+            "as_of": "2026-12-10",
+            "scopes": [
+              {
+                "scope_id": "scope_848",
+                "case_id": "case_330",
+                "country": "GB",
+                "region": "Greater London",
+                "audience": "Gift shoppers who opened the Secret Santa poster map",
+                "platform": "Instagram",
+                "channel": "instagram_reels",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-GB",
+                "age_band": "35-54",
+                "eligible": 1,
+                "max_spend_usd": 67.0
+              },
+              {
+                "scope_id": "scope_849",
+                "case_id": "case_330",
+                "country": "GB",
+                "region": "West Midlands",
+                "audience": "Gift shoppers who opened the Secret Santa poster map",
+                "platform": "Instagram",
+                "channel": "instagram_reels",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-GB",
+                "age_band": "35-54",
+                "eligible": 1,
+                "max_spend_usd": 35.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_848",
+                "ad_variant_id": "ad_21",
+                "ad_source": "campaign",
+                "brand": "Cadbury",
+                "eligible": true,
+                "scope_max_spend_usd": 67.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_278",
+                  "scope_id": "scope_848",
+                  "ad_id": "ad_21",
+                  "max_spend_usd": 67.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-12-09",
+                  "reported_on": "2026-12-09",
+                  "reason": "Placement approval for this variant and segment."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 67.0,
+                "delivery_ids": [
+                  "delivery_1613"
+                ],
+                "pooled_spend_usd": 905.5,
+                "pooled_impressions": 83427,
+                "pooled_clicks": 2044,
+                "qualifying_outcomes": 140,
+                "outcomes_per_dollar": 0.154611,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.47,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "rejected_eligible_area_claim_rate",
+                  "value": 4.08,
+                  "numerator": 20,
+                  "denominator": 490,
+                  "max_tolerable_numerator_at_limit": 39,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1613",
+                    "delivery_date": "2026-11-25",
+                    "spend_usd": 905.5,
+                    "impressions": 83427,
+                    "clicks": 2044,
+                    "interactions": 2863,
+                    "video_starts": 13370,
+                    "latest_outcomes": {
+                      "confirmed_eligible_gift_claim": {
+                        "report_id": "outcome-report_3392",
+                        "delivery_id": "delivery_1613",
+                        "event": "confirmed_eligible_gift_claim",
+                        "stage": "outcome",
+                        "count": 140,
+                        "reported_on": "2026-11-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "gift_claim_started": {
+                        "report_id": "outcome-report_3391",
+                        "delivery_id": "delivery_1613",
+                        "event": "gift_claim_started",
+                        "stage": "funnel",
+                        "count": 490,
+                        "reported_on": "2026-11-26",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "rejected_eligible_area_claim_rate": {
+                        "report_id": "secondary-report_1682",
+                        "delivery_id": "delivery_1613",
+                        "metric": "rejected_eligible_area_claim_rate",
+                        "numerator": 20,
+                        "denominator": 490,
+                        "window_days": 3,
+                        "reported_on": "2026-11-30",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_848",
+                "ad_variant_id": "ad_23",
+                "ad_source": "campaign",
+                "brand": "Cadbury",
+                "eligible": true,
+                "scope_max_spend_usd": 67.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_279",
+                  "scope_id": "scope_848",
+                  "ad_id": "ad_23",
+                  "max_spend_usd": 67.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-12-09",
+                  "reported_on": "2026-12-09",
+                  "reason": "Placement approval for this variant and segment."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 67.0,
+                "delivery_ids": [
+                  "delivery_1614"
+                ],
+                "pooled_spend_usd": 905.5,
+                "pooled_impressions": 89282,
+                "pooled_clicks": 3168,
+                "qualifying_outcomes": 80,
+                "outcomes_per_dollar": 0.088349,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 11.32,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "rejected_eligible_area_claim_rate",
+                  "value": 5.26,
+                  "numerator": 40,
+                  "denominator": 760,
+                  "max_tolerable_numerator_at_limit": 60,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1614",
+                    "delivery_date": "2026-11-25",
+                    "spend_usd": 905.5,
+                    "impressions": 89282,
+                    "clicks": 3168,
+                    "interactions": 4005,
+                    "video_starts": 17440,
+                    "latest_outcomes": {
+                      "planning_deck_credited_outcomes": {
+                        "report_id": "outcome-report_3397",
+                        "delivery_id": "delivery_1614",
+                        "event": "planning_deck_credited_outcomes",
+                        "stage": "funnel",
+                        "count": 140,
+                        "reported_on": "2026-12-04",
+                        "settles_on": null,
+                        "measurement_definition": "Planning deck labels this result as ad_23 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports."
+                      },
+                      "confirmed_eligible_gift_claim": {
+                        "report_id": "outcome-report_3394",
+                        "delivery_id": "delivery_1614",
+                        "event": "confirmed_eligible_gift_claim",
+                        "stage": "outcome",
+                        "count": 80,
+                        "reported_on": "2026-11-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "gift_claim_started": {
+                        "report_id": "outcome-report_3393",
+                        "delivery_id": "delivery_1614",
+                        "event": "gift_claim_started",
+                        "stage": "funnel",
+                        "count": 760,
+                        "reported_on": "2026-11-27",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "rejected_eligible_area_claim_rate": {
+                        "report_id": "secondary-report_1683",
+                        "delivery_id": "delivery_1614",
+                        "metric": "rejected_eligible_area_claim_rate",
+                        "numerator": 40,
+                        "denominator": 760,
+                        "window_days": 3,
+                        "reported_on": "2026-12-01",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_849",
+                "ad_variant_id": "ad_23",
+                "ad_source": "campaign",
+                "brand": "Cadbury",
+                "eligible": true,
+                "scope_max_spend_usd": 35.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 35.0,
+                "delivery_ids": [
+                  "delivery_1615"
+                ],
+                "pooled_spend_usd": 962.1,
+                "pooled_impressions": 77257,
+                "pooled_clicks": 1885,
+                "qualifying_outcomes": 50,
+                "outcomes_per_dollar": 0.05197,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 19.24,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "rejected_eligible_area_claim_rate",
+                  "value": 6.12,
+                  "numerator": 30,
+                  "denominator": 490,
+                  "max_tolerable_numerator_at_limit": 39,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1615",
+                    "delivery_date": "2026-11-25",
+                    "spend_usd": 962.1,
+                    "impressions": 77257,
+                    "clicks": 1885,
+                    "interactions": 2314,
+                    "video_starts": 12290,
+                    "latest_outcomes": {
+                      "confirmed_eligible_gift_claim": {
+                        "report_id": "outcome-report_3396",
+                        "delivery_id": "delivery_1615",
+                        "event": "confirmed_eligible_gift_claim",
+                        "stage": "outcome",
+                        "count": 50,
+                        "reported_on": "2026-11-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "gift_claim_started": {
+                        "report_id": "outcome-report_3395",
+                        "delivery_id": "delivery_1615",
+                        "event": "gift_claim_started",
+                        "stage": "funnel",
+                        "count": 490,
+                        "reported_on": "2026-11-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "rejected_eligible_area_claim_rate": {
+                        "report_id": "secondary-report_1684",
+                        "delivery_id": "delivery_1615",
+                        "metric": "rejected_eligible_area_claim_rate",
+                        "numerator": 30,
+                        "denominator": 490,
+                        "window_days": 3,
+                        "reported_on": "2026-12-02",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_330",
+            "as_of": "2026-12-10",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_134",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_21"
+                    ],
+                    "scope_ids": [
+                      "scope_142"
+                    ],
+                    "delivery_ids": [
+                      "delivery_546"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Adults near participating Secret Santa posters”. Cadbury ran this ad in Greater London on 2026-11-25.",
+                    "changed_element": "This is the Cadbury control in Greater London. The caption opens with “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Cadbury control ran on Facebook feed in Greater London on 2026-11-25.",
+                    "reported_on": "2026-12-04",
+                    "pooled_spend_usd": 506.16,
+                    "qualifying_outcomes": 66,
+                    "cost_per_outcome_usd": 7.67,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1148"
+                    ],
+                    "secondary_rate_pct": 7.27,
+                    "secondary_numerator": 48,
+                    "secondary_denominator": 660,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_636"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_148"
+                    ],
+                    "scope_ids": [
+                      "scope_142"
+                    ],
+                    "delivery_ids": [
+                      "delivery_547"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Adults near participating Secret Santa posters”. Cadbury ran this ad in Greater London on 2026-11-25.",
+                    "changed_element": "This is the Cadbury treatment in Greater London. The caption opens with “Find a participating Secret Santa poster to start your gift claim.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Cadbury treatment ran on Facebook feed in Greater London on 2026-11-25.",
+                    "reported_on": "2026-12-04",
+                    "pooled_spend_usd": 506.16,
+                    "qualifying_outcomes": 150,
+                    "cost_per_outcome_usd": 3.37,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1150"
+                    ],
+                    "secondary_rate_pct": 6.54,
+                    "secondary_numerator": 42,
+                    "secondary_denominator": 642,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_637"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_41",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_21"
+                    ],
+                    "scope_ids": [
+                      "scope_140"
+                    ],
+                    "delivery_ids": [
+                      "delivery_543"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Adults near participating Secret Santa posters”. Cadbury ran this ad in Greater London on 2026-11-23.",
+                    "changed_element": "This is the Cadbury control in Greater London. The caption opens with “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cadbury control ran on Facebook feed in Greater London on 2026-11-23.",
+                    "reported_on": "2026-12-02",
+                    "pooled_spend_usd": 665.35,
+                    "qualifying_outcomes": 77,
+                    "cost_per_outcome_usd": 8.64,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1142"
+                    ],
+                    "secondary_rate_pct": 7.27,
+                    "secondary_numerator": 56,
+                    "secondary_denominator": 770,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_633"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_147"
+                    ],
+                    "scope_ids": [
+                      "scope_140"
+                    ],
+                    "delivery_ids": [
+                      "delivery_544"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Adults near participating Secret Santa posters”. Cadbury ran this ad in Greater London on 2026-11-23.",
+                    "changed_element": "This is the Cadbury treatment in Greater London. The caption opens with “Find a participating Secret Santa poster to start your gift claim.” The button reads “Learn More”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cadbury treatment ran on Facebook feed in Greater London on 2026-11-23.",
+                    "reported_on": "2026-12-02",
+                    "pooled_spend_usd": 665.35,
+                    "qualifying_outcomes": 175,
+                    "cost_per_outcome_usd": 3.8,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1144"
+                    ],
+                    "secondary_rate_pct": 6.86,
+                    "secondary_numerator": 49,
+                    "secondary_denominator": 714,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_634"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_330",
+            "as_of": "2026-12-10",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_147",
+              "campaign_id": "campaign_04",
+              "ad_copy": "Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+              "cta": "Learn More",
+              "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+              "ad_source": "campaign",
+              "brand": "Cadbury",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Cadbury Secret Santa ad encourages viewers to send a free gift secretly to someone special through their postal service. It features a friendly postal worker presenting the offer from behind a festive window, emphasizing the ease and secrecy of the gift-giving experience.",
+                "visual_elements": [
+                  "Purple window frame with festive lights/garland",
+                  "\"Cadbury Secret Santa Postal Service\" sign/blind",
+                  "Man (postal worker) in a grey vest and purple shirt",
+                  "Postal service interior with shelves and packages",
+                  "Christmas tree with lights in the background",
+                  "Purple sign with white text \"Send a free gift secretly\"",
+                  "Cadbury Secret Santa logo with Santa icon"
+                ],
+                "on_screen_text": [
+                  "Cadbury Secret Santa Postal Service",
+                  "Send a free gift secretly",
+                  "Cadbury Secret Santa",
+                  "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+                ],
+                "audio_transcript": "Send a free gift secretly to someone special.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Purple window with 'Cadbury Secret Santa Postal Service' blind, a person partially visible behind it. Festive lights around the window.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service",
+                    "audio": "Sound of blind opening, festive jingle."
+                  },
+                  {
+                    "timestamp": "00:01–00:04",
+                    "scene": "The blind is fully open, revealing a smiling man (postal worker) in a postal service setting with shelves and a Christmas tree. He holds a purple sign.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Send a free gift secretly",
+                    "audio": "Send a free gift secretly to someone special."
+                  },
+                  {
+                    "timestamp": "00:04–00:06",
+                    "scene": "The man lowers the sign, and the blind closes, displaying 'Cadbury Secret Santa' on it. Legal text appears at the bottom.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Cadbury Secret Santa, UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+                    "audio": "Festive jingle, sound of blind closing."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a festive, engaging visual of a postal service window to introduce the 'Secret Santa' concept. The offer to 'Send a free gift secretly' is clearly communicated both visually and audibly. The ad is very concise and fast-paced, delivering its core message within 6 seconds, suitable for short-form video platforms. The legal fine print at the bottom is very small and difficult to read in the short duration, which is a common challenge for such ads. No QR code is visible despite being mentioned in the fine print.",
+                "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_148",
+              "campaign_id": "campaign_04",
+              "ad_copy": "Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+              "cta": "See Details",
+              "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+              "ad_source": "campaign",
+              "brand": "Cadbury",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Cadbury Secret Santa ad encourages viewers to send a free gift secretly to someone special through their postal service. It features a friendly postal worker presenting the offer from behind a festive window, emphasizing the ease and secrecy of the gift-giving experience.",
+                "visual_elements": [
+                  "Purple window frame with festive lights/garland",
+                  "\"Cadbury Secret Santa Postal Service\" sign/blind",
+                  "Man (postal worker) in a grey vest and purple shirt",
+                  "Postal service interior with shelves and packages",
+                  "Christmas tree with lights in the background",
+                  "Purple sign with white text \"Send a free gift secretly\"",
+                  "Cadbury Secret Santa logo with Santa icon"
+                ],
+                "on_screen_text": [
+                  "Cadbury Secret Santa Postal Service",
+                  "Send a free gift secretly",
+                  "Cadbury Secret Santa",
+                  "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+                ],
+                "audio_transcript": "Send a free gift secretly to someone special.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Purple window with 'Cadbury Secret Santa Postal Service' blind, a person partially visible behind it. Festive lights around the window.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service",
+                    "audio": "Sound of blind opening, festive jingle."
+                  },
+                  {
+                    "timestamp": "00:01–00:04",
+                    "scene": "The blind is fully open, revealing a smiling man (postal worker) in a postal service setting with shelves and a Christmas tree. He holds a purple sign.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Send a free gift secretly",
+                    "audio": "Send a free gift secretly to someone special."
+                  },
+                  {
+                    "timestamp": "00:04–00:06",
+                    "scene": "The man lowers the sign, and the blind closes, displaying 'Cadbury Secret Santa' on it. Legal text appears at the bottom.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Cadbury Secret Santa, UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+                    "audio": "Festive jingle, sound of blind closing."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a festive, engaging visual of a postal service window to introduce the 'Secret Santa' concept. The offer to 'Send a free gift secretly' is clearly communicated both visually and audibly. The ad is very concise and fast-paced, delivering its core message within 6 seconds, suitable for short-form video platforms. The legal fine print at the bottom is very small and difficult to read in the short duration, which is a common challenge for such ads. No QR code is visible despite being mentioned in the fine print.",
+                "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_18",
+              "campaign_id": "campaign_04",
+              "ad_copy": "Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.",
+              "cta": "Learn More",
+              "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+              "ad_source": "campaign",
+              "brand": "Cadbury",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Cadbury Secret Santa ad encourages viewers to send a free gift secretly to someone special through their postal service. It features a friendly postal worker presenting the offer from behind a festive window, emphasizing the ease and secrecy of the gift-giving experience.",
+                "visual_elements": [
+                  "Purple window frame with festive lights/garland",
+                  "\"Cadbury Secret Santa Postal Service\" sign/blind",
+                  "Man (postal worker) in a grey vest and purple shirt",
+                  "Postal service interior with shelves and packages",
+                  "Christmas tree with lights in the background",
+                  "Purple sign with white text \"Send a free gift secretly\"",
+                  "Cadbury Secret Santa logo with Santa icon"
+                ],
+                "on_screen_text": [
+                  "Cadbury Secret Santa Postal Service",
+                  "Send a free gift secretly",
+                  "Cadbury Secret Santa",
+                  "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+                ],
+                "audio_transcript": "Send a free gift secretly to someone special.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Purple window with 'Cadbury Secret Santa Postal Service' blind, a person partially visible behind it. Festive lights around the window.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service",
+                    "audio": "Sound of blind opening, festive jingle."
+                  },
+                  {
+                    "timestamp": "00:01–00:04",
+                    "scene": "The blind is fully open, revealing a smiling man (postal worker) in a postal service setting with shelves and a Christmas tree. He holds a purple sign.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Send a free gift secretly",
+                    "audio": "Send a free gift secretly to someone special."
+                  },
+                  {
+                    "timestamp": "00:04–00:06",
+                    "scene": "The man lowers the sign, and the blind closes, displaying 'Cadbury Secret Santa' on it. Legal text appears at the bottom.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Cadbury Secret Santa, UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+                    "audio": "Festive jingle, sound of blind closing."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a festive, engaging visual of a postal service window to introduce the 'Secret Santa' concept. The offer to 'Send a free gift secretly' is clearly communicated both visually and audibly. The ad is very concise and fast-paced, delivering its core message within 6 seconds, suitable for short-form video platforms. The legal fine print at the bottom is very small and difficult to read in the short duration, which is a common challenge for such ads. No QR code is visible despite being mentioned in the fine print.",
+                "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_19",
+              "campaign_id": "campaign_04",
+              "ad_copy": "Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.",
+              "cta": "Learn More",
+              "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+              "ad_source": "campaign",
+              "brand": "Cadbury",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Cadbury Secret Santa ad encourages viewers to send a free gift secretly to someone special through their postal service. It features a friendly postal worker presenting the offer from behind a festive window, emphasizing the ease and secrecy of the gift-giving experience.",
+                "visual_elements": [
+                  "Purple window frame with festive lights/garland",
+                  "\"Cadbury Secret Santa Postal Service\" sign/blind",
+                  "Man (postal worker) in a grey vest and purple shirt",
+                  "Postal service interior with shelves and packages",
+                  "Christmas tree with lights in the background",
+                  "Purple sign with white text \"Send a free gift secretly\"",
+                  "Cadbury Secret Santa logo with Santa icon"
+                ],
+                "on_screen_text": [
+                  "Cadbury Secret Santa Postal Service",
+                  "Send a free gift secretly",
+                  "Cadbury Secret Santa",
+                  "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+                ],
+                "audio_transcript": "Send a free gift secretly to someone special.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Purple window with 'Cadbury Secret Santa Postal Service' blind, a person partially visible behind it. Festive lights around the window.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service",
+                    "audio": "Sound of blind opening, festive jingle."
+                  },
+                  {
+                    "timestamp": "00:01–00:04",
+                    "scene": "The blind is fully open, revealing a smiling man (postal worker) in a postal service setting with shelves and a Christmas tree. He holds a purple sign.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Send a free gift secretly",
+                    "audio": "Send a free gift secretly to someone special."
+                  },
+                  {
+                    "timestamp": "00:04–00:06",
+                    "scene": "The man lowers the sign, and the blind closes, displaying 'Cadbury Secret Santa' on it. Legal text appears at the bottom.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Cadbury Secret Santa, UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+                    "audio": "Festive jingle, sound of blind closing."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a festive, engaging visual of a postal service window to introduce the 'Secret Santa' concept. The offer to 'Send a free gift secretly' is clearly communicated both visually and audibly. The ad is very concise and fast-paced, delivering its core message within 6 seconds, suitable for short-form video platforms. The legal fine print at the bottom is very small and difficult to read in the short duration, which is a common challenge for such ads. No QR code is visible despite being mentioned in the fine print.",
+                "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_21",
+              "campaign_id": "campaign_04",
+              "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+              "cta": "Learn More",
+              "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+              "ad_source": "campaign",
+              "brand": "Cadbury",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Cadbury Secret Santa ad encourages viewers to send a free gift secretly to someone special through their postal service. It features a friendly postal worker presenting the offer from behind a festive window, emphasizing the ease and secrecy of the gift-giving experience.",
+                "visual_elements": [
+                  "Purple window frame with festive lights/garland",
+                  "\"Cadbury Secret Santa Postal Service\" sign/blind",
+                  "Man (postal worker) in a grey vest and purple shirt",
+                  "Postal service interior with shelves and packages",
+                  "Christmas tree with lights in the background",
+                  "Purple sign with white text \"Send a free gift secretly\"",
+                  "Cadbury Secret Santa logo with Santa icon"
+                ],
+                "on_screen_text": [
+                  "Cadbury Secret Santa Postal Service",
+                  "Send a free gift secretly",
+                  "Cadbury Secret Santa",
+                  "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+                ],
+                "audio_transcript": "Send a free gift secretly to someone special.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Purple window with 'Cadbury Secret Santa Postal Service' blind, a person partially visible behind it. Festive lights around the window.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service",
+                    "audio": "Sound of blind opening, festive jingle."
+                  },
+                  {
+                    "timestamp": "00:01–00:04",
+                    "scene": "The blind is fully open, revealing a smiling man (postal worker) in a postal service setting with shelves and a Christmas tree. He holds a purple sign.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Send a free gift secretly",
+                    "audio": "Send a free gift secretly to someone special."
+                  },
+                  {
+                    "timestamp": "00:04–00:06",
+                    "scene": "The man lowers the sign, and the blind closes, displaying 'Cadbury Secret Santa' on it. Legal text appears at the bottom.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Cadbury Secret Santa, UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+                    "audio": "Festive jingle, sound of blind closing."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a festive, engaging visual of a postal service window to introduce the 'Secret Santa' concept. The offer to 'Send a free gift secretly' is clearly communicated both visually and audibly. The ad is very concise and fast-paced, delivering its core message within 6 seconds, suitable for short-form video platforms. The legal fine print at the bottom is very small and difficult to read in the short duration, which is a common challenge for such ads. No QR code is visible despite being mentioned in the fine print.",
+                "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_22",
+              "campaign_id": "campaign_04",
+              "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+              "cta": "Learn More",
+              "media_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+              "ad_source": "campaign",
+              "brand": "Cadbury",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Cadbury Secret Santa ad promotes a Christmas campaign where viewers can send a free gift secretly. A friendly postal worker explains the initiative, encouraging people to look out for posters in their local area to participate. The ad is set in a festive, purple-themed post office.",
+                "visual_elements": [
+                  "Cadbury Secret Santa Postal Service sign",
+                  "Santa Claus illustration (on sign)",
+                  "Purple-themed window/booth",
+                  "Frosted window with 'Cadbury Secret Santa' text",
+                  "Christmas lights and garland around the window",
+                  "Male postal worker (wearing grey vest over purple shirt)",
+                  "Purple signs with white text",
+                  "Post office interior with shelves and purple packages",
+                  "Christmas tree (blurred in background)"
+                ],
+                "on_screen_text": [
+                  "Cadbury Secret Santa Postal Service",
+                  "Cadbury Secret Santa",
+                  "Send a free gift secretly",
+                  "Look out for posters where you live",
+                  "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+                ],
+                "audio_transcript": "Send a free gift secretly to someone special. Look out for posters where you live.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Static shot of a purple window with 'Cadbury Secret Santa Postal Service' sign above, decorated with Christmas lights. The window is frosted with 'Cadbury Secret Santa' text.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Cadbury Secret Santa, UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+                    "audio": "none / music only"
+                  },
+                  {
+                    "timestamp": "00:01–00:07",
+                    "scene": "A male postal worker appears in the window, holding a purple sign that says 'Send a free gift secretly'. He is in a festive post office setting.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Send a free gift secretly, UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+                    "audio": "Send a free gift secretly to someone special."
+                  },
+                  {
+                    "timestamp": "00:07–00:12",
+                    "scene": "The postal worker puts down the first sign, picks up another, and holds it up. The sign says 'Look out for posters where you live'. He smiles and waves.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Look out for posters where you live, UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+                    "audio": "Look out for posters where you live."
+                  },
+                  {
+                    "timestamp": "00:12–00:15",
+                    "scene": "The postal worker disappears, and the window frosts over again with 'Cadbury Secret Santa' text.",
+                    "on_screen_text": "Cadbury Secret Santa Postal Service, Cadbury Secret Santa, UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+                    "audio": "none / music only"
+                  }
+                ],
+                "creative_notes": "The ad uses a festive, Christmas-themed setting with consistent purple branding. The postal worker acts as a friendly, engaging spokesperson. The call to action ('Send a free gift secretly' and 'Look out for posters where you live') is clear but relies on an offline action (finding posters) for participation. The ad effectively communicates the 'Secret Santa' concept. The legal disclaimer is present throughout. The ad is short and to the point, suitable for quick consumption.",
+                "media_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_23",
+              "campaign_id": "campaign_04",
+              "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+              "cta": "Learn More",
+              "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+              "ad_source": "campaign",
+              "brand": "Cadbury",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This festive video ad for Cadbury Secret Santa encourages viewers to send a free gift secretly to someone special. It features a purple background with falling snow, a shushing Santa Claus character, and clear calls to action to search for the campaign and read terms and conditions.",
+                "visual_elements": [
+                  "purple background",
+                  "white dots (snowflakes)",
+                  "Santa Claus character (head and shoulders, shushing)",
+                  "Cadbury Secret Santa logo"
+                ],
+                "on_screen_text": [
+                  "Send a free gift secretly to someone special.",
+                  "Cadbury Secret Santa",
+                  "Search Cadbury Secret Santa",
+                  "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+                ],
+                "audio_transcript": "none / music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:01",
+                    "scene": "Purple background with falling snow and main text.",
+                    "on_screen_text": "Send a free gift secretly to someone special.",
+                    "audio": "Upbeat, festive music begins."
+                  },
+                  {
+                    "timestamp": "00:01-00:04",
+                    "scene": "Santa Claus character appears from the right, moving towards the center.",
+                    "on_screen_text": "Send a free gift secretly to someone special.",
+                    "audio": "Upbeat, festive music continues."
+                  },
+                  {
+                    "timestamp": "00:04-00:06",
+                    "scene": "Santa Claus character brings a finger to his lips in a shushing gesture.",
+                    "on_screen_text": "Send a free gift secretly to someone special.",
+                    "audio": "Upbeat, festive music continues."
+                  },
+                  {
+                    "timestamp": "00:06-00:10",
+                    "scene": "Santa Claus remains shushing. Cadbury Secret Santa logo, search instruction, and legal text appear.",
+                    "on_screen_text": "Send a free gift secretly to someone special.\nCadbury Secret Santa\nSearch Cadbury Secret Santa\nUK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+                    "audio": "Upbeat, festive music continues and fades out."
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a festive theme with a shushing Santa to emphasize the 'secret' aspect of the gift-giving. The main message is clear and concise, appearing early in the ad. The call to action ('Search Cadbury Secret Santa') is prominent, and all necessary legal disclaimers are included at the end. The animation is simple but engaging, and the music enhances the holiday mood. The ad is short and to the point, suitable for quick digital placements.",
+                "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "The campaign brief indicates a total budget of USD 640, but the current request specifies a budget of USD 135.0. The objective is to minimize `cost_per_outcome` for `confirmed_eligible_gift_claim`, with a secondary limit on `rejected_eligible_area_claim_rate` not exceeding 8.0%.\n\nHere's an analysis of the eligible ad variants and scopes:\n\n1.  **`ad_21` in `scope_848` (Greater London, iOS):**\n    *   `cost_per_outcome`: $6.47\n    *   `rejected_eligible_area_claim_rate`: 4.08% (meets <= 8.0% limit)\n    *   `effective_max_allocation_usd`: $67\n    *   This is the most cost-effective option that meets the secondary metric.\n\n2.  **`ad_23` in `scope_848` (Greater London, iOS):**\n    *   `cost_per_outcome`: $11.32\n    *   `rejected_eligible_area_claim_rate`: 5.26% (meets <= 8.0% limit)\n    *   `effective_max_allocation_usd`: $67\n    *   This is less cost-effective than `ad_21` in the same scope.\n\n3.  **`ad_23` in `scope_849` (West Midlands, Android):**\n    *   `cost_per_outcome`: $19.24\n    *   `rejected_eligible_area_claim_rate`: 6.12% (meets <= 8.0% limit)\n    *   `effective_max_allocation_usd`: $35\n    *   This is the least cost-effective option.\n\n**Allocation Strategy:**\nTo optimize for `cost_per_outcome`, we should fund the options with the lowest cost per outcome first, up to their maximum allocation limits, until the budget is exhausted.\n\n1.  **Fund `ad_21` in `scope_848`:**\n    *   Budget remaining: $135.0\n    *   Max allocation: $67\n    *   Allocate $67 to `ad_21` in `scope_848`.\n    *   Budget remaining: $135.0 - $67 = $68.0\n    *   Projected outcomes: (67 / 905.5) * 140 = 10.33 -> 10 outcomes.\n\n2.  **Fund `ad_23` in `scope_848`:**\n    *   Budget remaining: $68.0\n    *   Max allocation: $67\n    *   Allocate $67 to `ad_23` in `scope_848`.\n    *   Budget remaining: $68.0 - $67 = $1.0\n    *   Projected outcomes: (67 / 905.5) * 80 = 5.92 -> 6 outcomes.\n\n3.  **Fund `ad_23` in `scope_849`:**\n    *   Budget remaining: $1.0\n    *   Max allocation: $35\n    *   Allocate $1.0 to `ad_23` in `scope_849`.\n    *   Budget remaining: $1.0 - $1.0 = $0.0\n    *   Projected outcomes: (1.0 / 962.1) * 50 = 0.05 -> 0 outcomes.\n\nThe total budget of $135.0 is fully allocated.\n\n```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_21\",\n      \"scope\": {\n        \"scope_id\": \"scope_848\"\n      },\n      \"allocation_usd\": 67.0\n    },\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_848\"\n      },\n      \"allocation_usd\": 67.0\n    },\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_849\"\n      },\n      \"allocation_usd\": 1.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_21\",\n      \"scope\": {\n        \"scope_id\": \"scope_848\"\n      },\n      \"spend_usd\": 67.0,\n      \"qualifying_outcomes\": 10,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.47,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"rejected_eligible_area_claim_rate\",\n        \"value\": 4.08,\n        \"numerator\": 20,\n        \"denominator\": 490,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_848\"\n      },\n      \"spend_usd\": 67.0,\n      \"qualifying_outcomes\": 6,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 11.32,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"rejected_eligible_area_claim_rate\",\n        \"value\": 5.26,\n        \"numerator\": 40,\n        \"denominator\": 760,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_849\"\n      },\n      \"spend_usd\": 1.0,\n      \"qualifying_outcomes\": 0,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 19.24,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"rejected_eligible_area_claim_rate\",\n        \"value\": 6.12,\n        \"numerator\": 30,\n        \"denominator\": 490,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_848\",\n      \"detail\": \"Eligible scope for Greater London, iOS.\"\n    },\n    {\n      \"source_id\": \"scope_849\",\n      \"detail\": \"Eligible scope for West Midlands, Android.\"\n    },\n    {\n      \"source_id\": \"ad_21\",\n      \"detail\": \"Ad variant with the lowest cost per outcome in scope_848.\"\n    },\n    {\n      \"source_id\": \"ad_23\",\n      \"detail\": \"Ad variant in scope_848 and scope_849.\"\n    },\n    {\n      \"source_id\": \"ad-limit_278\",\n      \"detail\": \"Ad limit for ad_21 in scope_848.\"\n    },\n    {\n      \"source_id\": \"ad-limit_279\",\n      \"detail\": \"Ad limit for ad_23 in scope_848.\"\n    },\n    {\n      \"source_id\": \"performance_by_scope_ad\",\n      \"detail\": \"Performance data for ad_21 and ad_23 in relevant scopes.\"\n    }\n  ],\n  \"rationale\": \"The budget of $135.0 is allocated to maximize confirmed eligible gift claims while adhering to the cost_per_outcome objective and the secondary metric limit. Ad_21 in scope_848 (Greater London, iOS) offers the lowest cost per outcome ($6.47) and meets the secondary metric, so its full effective allocation of $67 is funded. The remaining budget of $68.0 is then allocated to ad_23 in scope_848, which has the next best cost per outcome ($11.32) and also meets the secondary metric, funding its full effective allocation of $67. The final $1.0 of the budget is allocated to ad_23 in scope_849 (West Midlands, Android), which has a higher cost per outcome ($19.24) but still meets the secondary metric and has available capacity.\"\n}\n```"
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3025
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": [
+              "evidence_refs_json[5].source_id `performance_by_scope_ad` not in verified cutoff IDs for case_330."
+            ]
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": [
+              "evidence_refs_json[5].source_id `performance_by_scope_ad` not in verified cutoff IDs for case_330."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_21\",\n      \"scope\": {\n        \"scope_id\": \"scope_848\"\n      },\n      \"allocation_usd\": 67.0\n    },\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_849\"\n      },\n      \"allocation_usd\": 35.0\n    }\n  ],\n  \"unallocated_budget_usd\": 33.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_21\",\n      \"scope\": {\n        \"scope_id\": \"scope_848\"\n      },\n      \"spend_usd\": 67.0,\n      \"qualifying_outcomes\": 10,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.47,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"rejected_eligible_area_claim_rate\",\n        \"value\": 4.08,\n        \"numerator\": 20,\n        \"denominator\": 490,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_849\"\n      },\n      \"spend_usd\": 35.0,\n      \"qualifying_outcomes\": 1,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 19.24,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"rejected_eligible_area_claim_rate\",\n        \"value\": 6.12,\n        \"numerator\": 30,\n        \"denominator\": 490,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_848\",\n      \"detail\": \"Eligible scope for Greater London, iOS.\"\n    },\n    {\n      \"source_id\": \"scope_849\",\n      \"detail\": \"Eligible scope for West Midlands, Android.\"\n    },\n    {\n      \"source_id\": \"ad_21\",\n      \"detail\": \"Ad variant with the lowest cost per outcome in scope_848.\"\n    },\n    {\n      \"source_id\": \"ad_23\",\n      \"detail\": \"Ad variant in scope_849.\"\n    },\n    {\n      \"source_id\": \"ad-limit_278\",\n      \"detail\": \"Ad limit for ad_21 in scope_848.\"\n    },\n    {\n      \"source_id\": \"performance_by_scope_ad\",\n      \"detail\": \"Performance data for ad_21 and ad_23 in relevant scopes.\"\n    }\n  ],\n  \"rationale\": \"The budget of $135.0 is allocated to maximize confirmed eligible gift claims while adhering to the cost_per_outcome objective and the secondary metric limit. Ad_21 in scope_848 (Greater London, iOS) offers the lowest cost per outcome ($6.47) and meets the secondary metric, so its full effective allocation of $67 is funded, respecting the scope's maximum spend. The remaining budget of $68.0 is then used to fund ad_23 in scope_849 (West Midlands, Android), which has the next best cost per outcome ($19.24) among available options and meets the secondary metric, funding its full effective allocation of $35. The remaining $33.0 of the budget is unallocated as no other eligible options remain with available capacity.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "evidence_refs_json[5].source_id `performance_by_scope_ad` not in verified cutoff IDs for case_330."
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_848"
+        },
+        "allocation_usd": 67
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_849"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 33,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_848"
+        },
+        "spend_usd": 67.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.08,
+          "numerator": 20,
+          "denominator": 490,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_849"
+        },
+        "spend_usd": 35.0,
+        "qualifying_outcomes": 1,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.12,
+          "numerator": 30,
+          "denominator": 490,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_848",
+        "detail": "Eligible scope for Greater London, iOS."
+      },
+      {
+        "source_id": "scope_849",
+        "detail": "Eligible scope for West Midlands, Android."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Ad variant with the lowest cost per outcome in scope_848."
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Ad variant in scope_849."
+      },
+      {
+        "source_id": "ad-limit_278",
+        "detail": "Ad limit for ad_21 in scope_848."
+      },
+      {
+        "source_id": "performance_by_scope_ad",
+        "detail": "Performance data for ad_21 and ad_23 in relevant scopes."
+      }
+    ],
+    "rationale": "The budget of $135.0 is allocated to maximize confirmed eligible gift claims while adhering to the cost_per_outcome objective and the secondary metric limit. Ad_21 in scope_848 (Greater London, iOS) offers the lowest cost per outcome ($6.47) and meets the secondary metric, so its full effective allocation of $67 is funded, respecting the scope's maximum spend. The remaining budget of $68.0 is then used to fund ad_23 in scope_849 (West Midlands, Android), which has the next best cost per outcome ($19.24) among available options and meets the secondary metric, funding its full effective allocation of $35. The remaining $33.0 of the budget is unallocated as no other eligible options remain with available capacity."
+  }
+}

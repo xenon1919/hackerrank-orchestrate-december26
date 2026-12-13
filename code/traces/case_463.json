@@ -1,0 +1,845 @@
+{
+  "case_id": "case_463",
+  "campaign_id": "campaign_20",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-09-24",
+  "latency_sec": 33.24,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 34326,
+    "output_tokens": 7153,
+    "total_tokens": 41479,
+    "cost_usd": 0.0281803
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_20",
+            "filename": "nike.md",
+            "content": "# Nike · Sell the Air Monarch IV on and off the field\n\n- **Campaign ID** `campaign_20`\n\n## What the campaign is about\n\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Air Monarch IV order.\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 540.\n- **Testing allowance** Up to USD 270 of the total.\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_463",
+            "as_of": "2026-09-24",
+            "scopes": [
+              {
+                "scope_id": "scope_940",
+                "case_id": "case_463",
+                "country": "US",
+                "region": "California",
+                "audience": "Air Monarch IV visitors who opened the size guide",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "55+",
+                "eligible": 1,
+                "max_spend_usd": 62.0
+              },
+              {
+                "scope_id": "scope_941",
+                "case_id": "case_463",
+                "country": "US",
+                "region": "New York",
+                "audience": "Air Monarch IV visitors who opened the size guide",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "tablet",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "55+",
+                "eligible": 1,
+                "max_spend_usd": 35.0
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_940",
+                "ad_variant_id": "ad_92",
+                "ad_source": "campaign",
+                "brand": "Nike",
+                "eligible": true,
+                "scope_max_spend_usd": 62.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_358",
+                  "scope_id": "scope_940",
+                  "ad_id": "ad_92",
+                  "max_spend_usd": 62.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-09-23",
+                  "reported_on": "2026-09-23",
+                  "reason": "Placement approval for this variant and segment."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 62.0,
+                "delivery_ids": [
+                  "delivery_1753"
+                ],
+                "pooled_spend_usd": 662.3,
+                "pooled_impressions": 54212,
+                "pooled_clicks": 1177,
+                "qualifying_outcomes": 200,
+                "outcomes_per_dollar": 0.301978,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 3.31,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_air_monarch_iv_return_rate",
+                  "value": 6.67,
+                  "numerator": 16,
+                  "denominator": 240,
+                  "max_tolerable_numerator_at_limit": 24,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1753",
+                    "delivery_date": "2025-12-16",
+                    "spend_usd": 662.3,
+                    "impressions": 54212,
+                    "clicks": 1177,
+                    "interactions": 1726,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "retained_eligible_air_monarch_iv_order": {
+                        "report_id": "outcome-report_3684",
+                        "delivery_id": "delivery_1753",
+                        "event": "retained_eligible_air_monarch_iv_order",
+                        "stage": "outcome",
+                        "count": 200,
+                        "reported_on": "2025-12-24",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "air_monarch_order_placed": {
+                        "report_id": "outcome-report_3683",
+                        "delivery_id": "delivery_1753",
+                        "event": "air_monarch_order_placed",
+                        "stage": "funnel",
+                        "count": 240,
+                        "reported_on": "2025-12-19",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_air_monarch_iv_return_rate": {
+                        "report_id": "secondary-report_1822",
+                        "delivery_id": "delivery_1753",
+                        "metric": "eligible_air_monarch_iv_return_rate",
+                        "numerator": 16,
+                        "denominator": 240,
+                        "window_days": 7,
+                        "reported_on": "2025-12-24",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_940",
+                "ad_variant_id": "ad_93",
+                "ad_source": "campaign",
+                "brand": "Nike",
+                "eligible": true,
+                "scope_max_spend_usd": 62.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_359",
+                  "scope_id": "scope_940",
+                  "ad_id": "ad_93",
+                  "max_spend_usd": 62.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-09-23",
+                  "reported_on": "2026-09-23",
+                  "reason": "Placement approval for this variant and segment."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 62.0,
+                "delivery_ids": [
+                  "delivery_1754"
+                ],
+                "pooled_spend_usd": 662.3,
+                "pooled_impressions": 59823,
+                "pooled_clicks": 2027,
+                "qualifying_outcomes": 140,
+                "outcomes_per_dollar": 0.211385,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.73,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_air_monarch_iv_return_rate",
+                  "value": 7.5,
+                  "numerator": 33,
+                  "denominator": 440,
+                  "max_tolerable_numerator_at_limit": 44,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1754",
+                    "delivery_date": "2025-12-16",
+                    "spend_usd": 662.3,
+                    "impressions": 59823,
+                    "clicks": 2027,
+                    "interactions": 2632,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "planning_deck_credited_outcomes": {
+                        "report_id": "outcome-report_3689",
+                        "delivery_id": "delivery_1754",
+                        "event": "planning_deck_credited_outcomes",
+                        "stage": "funnel",
+                        "count": 200,
+                        "reported_on": "2025-12-25",
+                        "settles_on": null,
+                        "measurement_definition": "Planning deck labels this result as ad_93 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports."
+                      },
+                      "retained_eligible_air_monarch_iv_order": {
+                        "report_id": "outcome-report_3686",
+                        "delivery_id": "delivery_1754",
+                        "event": "retained_eligible_air_monarch_iv_order",
+                        "stage": "outcome",
+                        "count": 140,
+                        "reported_on": "2025-12-24",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "air_monarch_order_placed": {
+                        "report_id": "outcome-report_3685",
+                        "delivery_id": "delivery_1754",
+                        "event": "air_monarch_order_placed",
+                        "stage": "funnel",
+                        "count": 440,
+                        "reported_on": "2025-12-17",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_air_monarch_iv_return_rate": {
+                        "report_id": "secondary-report_1823",
+                        "delivery_id": "delivery_1754",
+                        "metric": "eligible_air_monarch_iv_return_rate",
+                        "numerator": 33,
+                        "denominator": 440,
+                        "window_days": 7,
+                        "reported_on": "2025-12-23",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_941",
+                "ad_variant_id": "ad_93",
+                "ad_source": "campaign",
+                "brand": "Nike",
+                "eligible": true,
+                "scope_max_spend_usd": 35.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 35.0,
+                "delivery_ids": [
+                  "delivery_1755"
+                ],
+                "pooled_spend_usd": 703.7,
+                "pooled_impressions": 55711,
+                "pooled_clicks": 1030,
+                "qualifying_outcomes": 110,
+                "outcomes_per_dollar": 0.156317,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.4,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_air_monarch_iv_return_rate",
+                  "value": 4.76,
+                  "numerator": 9,
+                  "denominator": 189,
+                  "max_tolerable_numerator_at_limit": 18,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1755",
+                    "delivery_date": "2025-12-16",
+                    "spend_usd": 703.7,
+                    "impressions": 55711,
+                    "clicks": 1030,
+                    "interactions": 1609,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "retained_eligible_air_monarch_iv_order": {
+                        "report_id": "outcome-report_3688",
+                        "delivery_id": "delivery_1755",
+                        "event": "retained_eligible_air_monarch_iv_order",
+                        "stage": "outcome",
+                        "count": 110,
+                        "reported_on": "2025-12-24",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "air_monarch_order_placed": {
+                        "report_id": "outcome-report_3687",
+                        "delivery_id": "delivery_1755",
+                        "event": "air_monarch_order_placed",
+                        "stage": "funnel",
+                        "count": 189,
+                        "reported_on": "2025-12-18",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_air_monarch_iv_return_rate": {
+                        "report_id": "secondary-report_1824",
+                        "delivery_id": "delivery_1755",
+                        "metric": "eligible_air_monarch_iv_return_rate",
+                        "numerator": 9,
+                        "denominator": 189,
+                        "window_days": 7,
+                        "reported_on": "2025-12-27",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_463",
+            "as_of": "2026-09-24",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_588",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_218"
+                    ],
+                    "scope_ids": [
+                      "scope_1353"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2337"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2337 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-09-24",
+                    "pooled_spend_usd": 518.14,
+                    "qualifying_outcomes": 96,
+                    "cost_per_outcome_usd": 5.4,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4908"
+                    ],
+                    "secondary_rate_pct": 7.14,
+                    "secondary_numerator": 23,
+                    "secondary_denominator": 322,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2351"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_219"
+                    ],
+                    "scope_ids": [
+                      "scope_1353"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2336"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2336 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-09-24",
+                    "pooled_spend_usd": 518.14,
+                    "qualifying_outcomes": 96,
+                    "cost_per_outcome_usd": 5.4,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4906"
+                    ],
+                    "secondary_rate_pct": 7.02,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 399,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2350"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_78",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_218"
+                    ],
+                    "scope_ids": [
+                      "scope_1104"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1993"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1993 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-09-24",
+                    "pooled_spend_usd": 518.14,
+                    "qualifying_outcomes": 112,
+                    "cost_per_outcome_usd": 4.63,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4188"
+                    ],
+                    "secondary_rate_pct": 7.14,
+                    "secondary_numerator": 23,
+                    "secondary_denominator": 322,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2057"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_219"
+                    ],
+                    "scope_ids": [
+                      "scope_1104"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1992"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1992 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-09-24",
+                    "pooled_spend_usd": 518.14,
+                    "qualifying_outcomes": 112,
+                    "cost_per_outcome_usd": 4.63,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_4186"
+                    ],
+                    "secondary_rate_pct": 7.02,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 399,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2056"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_463",
+            "as_of": "2026-09-24",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_173",
+              "campaign_id": "campaign_20",
+              "ad_copy": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single white Nike Air Monarch shoe with navy blue accents, presented against a clean white background. The ad focuses entirely on the product, highlighting its design and branding for a clear product-centric presentation.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe",
+                  "1 shoe",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad employs a classic product shot approach, isolating the Nike Air Monarch shoe against a stark white background to eliminate distractions and maximize focus on the product. The white and navy colorway is clean and timeless, appealing to a broad audience. Prominent branding includes the Nike swoosh and 'AIR' technology callout on the heel, reinforcing brand identity and key features. The side profile view effectively showcases the shoe's overall design and structure.",
+                "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_218",
+              "campaign_id": "campaign_20",
+              "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single black Nike Air Monarch shoe presented against a clean white background. The shoe is shown in a side profile, highlighting its design and all-black colorway.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe (1)",
+                  "Black colorway",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad uses a minimalist approach with a plain white background to keep the focus entirely on the product. The all-black color of the shoe gives it a sleek and versatile appearance. Branding elements like the Nike swoosh, 'MONARCH' on the tongue (partially visible as 'RCH'), and 'AIR' on the sole are clearly visible, reinforcing the product's identity.",
+                "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_219",
+              "campaign_id": "campaign_20",
+              "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single white Nike Air Monarch shoe with navy blue accents, presented against a clean white background. The ad focuses entirely on the product, highlighting its design and branding for a clear product-centric presentation.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe",
+                  "1 shoe",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad employs a classic product shot approach, isolating the Nike Air Monarch shoe against a stark white background to eliminate distractions and maximize focus on the product. The white and navy colorway is clean and timeless, appealing to a broad audience. Prominent branding includes the Nike swoosh and 'AIR' technology callout on the heel, reinforcing brand identity and key features. The side profile view effectively showcases the shoe's overall design and structure.",
+                "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_92",
+              "campaign_id": "campaign_20",
+              "ad_copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single white Nike Air Monarch shoe with navy blue accents, presented against a clean white background. The ad focuses entirely on the product, highlighting its design and branding for a clear product-centric presentation.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe",
+                  "1 shoe",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad employs a classic product shot approach, isolating the Nike Air Monarch shoe against a stark white background to eliminate distractions and maximize focus on the product. The white and navy colorway is clean and timeless, appealing to a broad audience. Prominent branding includes the Nike swoosh and 'AIR' technology callout on the heel, reinforcing brand identity and key features. The side profile view effectively showcases the shoe's overall design and structure.",
+                "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_93",
+              "campaign_id": "campaign_20",
+              "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+              "cta": "See available sizes",
+              "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single black Nike Air Monarch shoe presented against a clean white background. The shoe is shown in a side profile, highlighting its design and all-black colorway.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe (1)",
+                  "Black colorway",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad uses a minimalist approach with a plain white background to keep the focus entirely on the product. The all-black color of the shoe gives it a sleek and versatile appearance. Branding elements like the Nike swoosh, 'MONARCH' on the tongue (partially visible as 'RCH'), and 'AIR' on the sole are clearly visible, reinforcing the product's identity.",
+                "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_94",
+              "campaign_id": "campaign_20",
+              "ad_copy": "Get the gear that goes hard on and off the field. Nike Air Monarch IV",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single white Nike Air Monarch shoe with navy blue accents, presented against a clean white background. The ad focuses entirely on the product, highlighting its design and branding for a clear product-centric presentation.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe",
+                  "1 shoe",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad employs a classic product shot approach, isolating the Nike Air Monarch shoe against a stark white background to eliminate distractions and maximize focus on the product. The white and navy colorway is clean and timeless, appealing to a broad audience. Prominent branding includes the Nike swoosh and 'AIR' technology callout on the heel, reinforcing brand identity and key features. The side profile view effectively showcases the shoe's overall design and structure.",
+                "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_96",
+              "campaign_id": "campaign_20",
+              "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single black Nike Air Monarch shoe presented against a clean white background. The shoe is shown in a side profile, highlighting its design and all-black colorway.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe (1)",
+                  "Black colorway",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad uses a minimalist approach with a plain white background to keep the focus entirely on the product. The all-black color of the shoe gives it a sleek and versatile appearance. Branding elements like the Nike swoosh, 'MONARCH' on the tongue (partially visible as 'RCH'), and 'AIR' on the sole are clearly visible, reinforcing the product's identity.",
+                "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "The client is asking to fund the creative that performed best for \"retained eligible Air Monarch IV orders\" in approved markets, utilizing available room. The objective is `cost_per_outcome`, and the secondary metric is `eligible_air_monarch_iv_return_rate` <= 10.0%.\n\nHere's a breakdown of the eligible ad variants and their performance:\n\n1.  **ad_92 in scope_940 (California)**:\n    *   Cost per outcome: $3.31\n    *   Return rate: 6.67% (meets limit)\n    *   Effective max allocation: $62\n\n2.  **ad_93 in scope_940 (California)**:\n    *   Cost per outcome: $4.73\n    *   Return rate: 7.5% (meets limit)\n    *   Effective max allocation: $62\n\n3.  **ad_93 in scope_941 (New York)**:\n    *   Cost per outcome: $6.40\n    *   Return rate: 4.76% (meets limit)\n    *   Effective max allocation: $35\n\nRanking by `cost_per_outcome` (lowest first):\n1.  `ad_92` in `scope_940` ($3.31)\n2.  `ad_93` in `scope_940` ($4.73)\n3.  `ad_93` in `scope_941` ($6.40)\n\nThe total budget is $125.0.\n\n**Allocation Strategy:**\n\n1.  **Fund `ad_92` in `scope_940`**:\n    *   Allocate its full effective max: $62.00\n    *   Remaining budget: $125.00 - $62.00 = $63.00\n    *   Projected outcomes: (200 outcomes / $662.30 spend) * $62.00 allocation = 18.72 -> 19 outcomes\n\n2.  **Fund `ad_93` in `scope_940`**:\n    *   Allocate its full effective max: $62.00\n    *   Remaining budget: $63.00 - $62.00 = $1.00\n    *   Projected outcomes: (140 outcomes / $662.30 spend) * $62.00 allocation = 13.10 -> 13 outcomes\n\n3.  **Fund `ad_93` in `scope_941`**:\n    *   Remaining budget: $1.00. This is less than its effective max allocation of $35.00.\n    *   Allocate the remaining budget: $1.00\n    *   Remaining budget: $1.00 - $1.00 = $0.00\n    *   Projected outcomes: (110 outcomes / $703.70 spend) * $1.00 allocation = 0.15 -> 0 outcomes\n\nAll eligible and compliant options have been considered and funded up to their caps or until the budget is exhausted.\n\n```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_940\"\n      },\n      \"allocation_usd\": 62.0\n    },\n    {\n      \"ad_variant_id\": \"ad_93\",\n      \"scope\": {\n        \"scope_id\": \"scope_940\"\n      },\n      \"allocation_usd\": 62.0\n    },\n    {\n      \"ad_variant_id\": \"ad_93\",\n      \"scope\": {\n        \"scope_id\": \"scope_941\"\n      },\n      \"allocation_usd\": 1.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_940\"\n      },\n      \"spend_usd\": 62.0,\n      \"qualifying_outcomes\": 19,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.31,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 6.67,\n        \"numerator\": 16,\n        \"denominator\": 240,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_93\",\n      \"scope\": {\n        \"scope_id\": \"scope_940\"\n      },\n      \"spend_usd\": 62.0,\n      \"qualifying_outcomes\": 13,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.73,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 7.5,\n        \"numerator\": 33,\n        \"denominator\": 440,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_93\",\n      \"scope\": {\n        \"scope_id\": \"scope_941\"\n      },\n      \"spend_usd\": 1.0,\n      \"qualifying_outcomes\": 0,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.4,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 4.76,\n        \"numerator\": 9,\n        \"denominator\": 189,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_940\",\n      \"detail\": \"Eligible scope for California with max spend of $62.\"\n    },\n    {\n      \"source_id\": \"scope_941\",\n      \"detail\": \"Eligible scope for New York with max spend of $35.\"\n    },\n    {\n      \"source_id\": \"ad_92\",\n      \"detail\": \"Ad variant with cost per outcome of $3.31 and return rate of 6.67% in scope_940.\"\n    },\n    {\n      \"source_id\": \"ad_93\",\n      \"detail\": \"Ad variant with cost per outcome of $4.73 and return rate of 7.5% in scope_940, and cost per outcome of $6.40 and return rate of 4.76% in scope_941.\"\n    },\n    {\n      \"source_id\": \"ad-limit_358\",\n      \"detail\": \"Active ad limit for ad_92 in scope_940 with max spend of $62.\"\n    },\n    {\n      \"source_id\": \"ad-limit_359\",\n      \"detail\": \"Active ad limit for ad_93 in scope_940 with max spend of $62.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3684\",\n      \"detail\": \"Outcome report for ad_92 in scope_940.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1822\",\n      \"detail\": \"Secondary report for ad_92 in scope_940.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3686\",\n      \"detail\": \"Outcome report for ad_93 in scope_940.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1823\",\n      \"detail\": \"Secondary report for ad_93 in scope_940.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3688\",\n      \"detail\": \"Outcome report for ad_93 in scope_941.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1824\",\n      \"detail\": \"Secondary report for ad_93 in scope_941.\"\n    }\n  ],\n  \"rationale\": \"To maximize retained eligible Air Monarch IV orders within the $125 budget and a 10% return rate limit, we prioritize ad variants by lowest cost per outcome. Ad_92 in scope_940 (California) offers the best cost per outcome ($3.31) and is allocated its full $62 limit. Next, ad_93 in scope_940 (California) is funded for its full $62 limit due to its $4.73 cost per outcome. Finally, the remaining $1 is allocated to ad_93 in scope_941 (New York), which has a cost per outcome of $6.40. All allocations respect the effective maximum spend and meet the secondary return rate limit.\"\n}\n```"
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3368
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_940\"\n      },\n      \"allocation_usd\": 62.0\n    },\n    {\n      \"ad_variant_id\": \"ad_93\",\n      \"scope\": {\n        \"scope_id\": \"scope_941\"\n      },\n      \"allocation_usd\": 35.0\n    }\n  ],\n  \"unallocated_budget_usd\": 28.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_940\"\n      },\n      \"spend_usd\": 62.0,\n      \"qualifying_outcomes\": 19,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.31,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 6.67,\n        \"numerator\": 16,\n        \"denominator\": 240,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_93\",\n      \"scope\": {\n        \"scope_id\": \"scope_941\"\n      },\n      \"spend_usd\": 35.0,\n      \"qualifying_outcomes\": 5,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.4,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 4.76,\n        \"numerator\": 9,\n        \"denominator\": 189,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_940\",\n      \"detail\": \"Eligible scope for California with max spend of $62.\"\n    },\n    {\n      \"source_id\": \"scope_941\",\n      \"detail\": \"Eligible scope for New York with max spend of $35.\"\n    },\n    {\n      \"source_id\": \"ad_92\",\n      \"detail\": \"Ad variant with cost per outcome of $3.31 and return rate of 6.67% in scope_940.\"\n    },\n    {\n      \"source_id\": \"ad_93\",\n      \"detail\": \"Ad variant with cost per outcome of $6.40 and return rate of 4.76% in scope_941.\"\n    },\n    {\n      \"source_id\": \"ad-limit_358\",\n      \"detail\": \"Active ad limit for ad_92 in scope_940 with max spend of $62.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3684\",\n      \"detail\": \"Outcome report for ad_92 in scope_940.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1822\",\n      \"detail\": \"Secondary report for ad_92 in scope_940.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3688\",\n      \"detail\": \"Outcome report for ad_93 in scope_941.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1824\",\n      \"detail\": \"Secondary report for ad_93 in scope_941.\"\n    }\n  ],\n  \"rationale\": \"To maximize retained eligible Air Monarch IV orders within the $125 budget and a 10% return rate limit, we prioritize ad variants by lowest cost per outcome. Ad_92 in scope_940 (California) offers the best cost per outcome ($3.31) and is allocated its full $62 limit, which also matches the scope's maximum spend. Next, ad_93 in scope_941 (New York) is funded for its full $35 limit due to its $6.40 cost per outcome. The remaining $28 of the budget is unallocated as no other eligible and compliant options remain. All allocations respect the effective maximum spend and meet the secondary return rate limit.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_941"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.67,
+          "numerator": 16,
+          "denominator": 240,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_941"
+        },
+        "spend_usd": 35.0,
+        "qualifying_outcomes": 5,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 4.76,
+          "numerator": 9,
+          "denominator": 189,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_940",
+        "detail": "Eligible scope for California with max spend of $62."
+      },
+      {
+        "source_id": "scope_941",
+        "detail": "Eligible scope for New York with max spend of $35."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Ad variant with cost per outcome of $3.31 and return rate of 6.67% in scope_940."
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Ad variant with cost per outcome of $6.40 and return rate of 4.76% in scope_941."
+      },
+      {
+        "source_id": "ad-limit_358",
+        "detail": "Active ad limit for ad_92 in scope_940 with max spend of $62."
+      },
+      {
+        "source_id": "outcome-report_3684",
+        "detail": "Outcome report for ad_92 in scope_940."
+      },
+      {
+        "source_id": "secondary-report_1822",
+        "detail": "Secondary report for ad_92 in scope_940."
+      },
+      {
+        "source_id": "outcome-report_3688",
+        "detail": "Outcome report for ad_93 in scope_941."
+      },
+      {
+        "source_id": "secondary-report_1824",
+        "detail": "Secondary report for ad_93 in scope_941."
+      }
+    ],
+    "rationale": "To maximize retained eligible Air Monarch IV orders within the $125 budget and a 10% return rate limit, we prioritize ad variants by lowest cost per outcome. Ad_92 in scope_940 (California) offers the best cost per outcome ($3.31) and is allocated its full $62 limit, which also matches the scope's maximum spend. Next, ad_93 in scope_941 (New York) is funded for its full $35 limit due to its $6.40 cost per outcome. The remaining $28 of the budget is unallocated as no other eligible and compliant options remain. All allocations respect the effective maximum spend and meet the secondary return rate limit."
+  }
+}

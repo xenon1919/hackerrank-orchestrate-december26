@@ -1,0 +1,514 @@
+{
+  "case_id": "case_291",
+  "campaign_id": "campaign_27",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-05-07",
+  "latency_sec": 20.91,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 24947,
+    "output_tokens": 4255,
+    "total_tokens": 29202,
+    "cost_usd": 0.0181216
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_27",
+            "filename": "hersheys.md",
+            "content": "# Hershey’s · Sell the new HERSHEY’S Creme Bars\n\n- **Campaign ID** `campaign_27`\n\n## What the campaign is about\n\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\n\n## Success criteria\n\n- **Primary metric** Cost per retained order containing a Creme Bar.\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_291",
+            "as_of": "2026-05-07",
+            "scopes": [
+              {
+                "scope_id": "scope_475",
+                "case_id": "case_291",
+                "country": "US",
+                "region": "Northeast",
+                "audience": "Shoppers browsing both featured Creme Bar flavors",
+                "platform": "YouTube",
+                "channel": "youtube_in_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18-24",
+                "eligible": 1,
+                "max_spend_usd": 160.0
+              },
+              {
+                "scope_id": "scope_476",
+                "case_id": "case_291",
+                "country": "CA",
+                "region": "Toronto",
+                "audience": "Shoppers browsing both featured Creme Bar flavors",
+                "platform": "YouTube",
+                "channel": "youtube_in_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "18-24",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_475",
+                "ad_variant_id": "ad_127",
+                "ad_source": "campaign",
+                "brand": "Hershey’s",
+                "eligible": true,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_761",
+                  "scope_id": "scope_475",
+                  "ad_id": "ad_127",
+                  "max_spend_usd": 160.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-05-06",
+                  "reported_on": "2026-05-06",
+                  "reason": "Signed account finance terms for this full $160 booking. Contribution is $5.20 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 160.0,
+                "delivery_ids": [
+                  "delivery_1037"
+                ],
+                "pooled_spend_usd": 1059.52,
+                "pooled_impressions": 92760,
+                "pooled_clicks": 2655,
+                "qualifying_outcomes": 308,
+                "outcomes_per_dollar": 0.290698,
+                "primary": {
+                  "name": "net_value",
+                  "value": null,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "featured_bar_substitution_rate",
+                  "value": 7.69,
+                  "numerator": 75,
+                  "denominator": 975,
+                  "max_tolerable_numerator_at_limit": 97,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1037",
+                    "delivery_date": "2026-04-23",
+                    "spend_usd": 1059.52,
+                    "impressions": 92760,
+                    "clicks": 2655,
+                    "interactions": 3936,
+                    "video_starts": 17028,
+                    "latest_outcomes": {
+                      "retained_order_with_featured_creme_bar": {
+                        "report_id": "outcome-report_2143",
+                        "delivery_id": "delivery_1037",
+                        "event": "retained_order_with_featured_creme_bar",
+                        "stage": "outcome",
+                        "count": 308,
+                        "reported_on": "2026-05-01",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_bar_order_placed": {
+                        "report_id": "outcome-report_2142",
+                        "delivery_id": "delivery_1037",
+                        "event": "featured_bar_order_placed",
+                        "stage": "funnel",
+                        "count": 975,
+                        "reported_on": "2026-04-27",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "featured_bar_substitution_rate": {
+                        "report_id": "secondary-report_1106",
+                        "delivery_id": "delivery_1037",
+                        "metric": "featured_bar_substitution_rate",
+                        "numerator": 75,
+                        "denominator": 975,
+                        "window_days": 3,
+                        "reported_on": "2026-04-29",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_475",
+                "ad_variant_id": "ad_128",
+                "ad_source": "campaign",
+                "brand": "Hershey’s",
+                "eligible": true,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_763",
+                  "scope_id": "scope_475",
+                  "ad_id": "ad_128",
+                  "max_spend_usd": 160.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-05-06",
+                  "reported_on": "2026-05-06",
+                  "reason": "Signed account finance terms for this full $160 booking. Contribution is $7.55 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 160.0,
+                "delivery_ids": [
+                  "delivery_1038"
+                ],
+                "pooled_spend_usd": 1059.52,
+                "pooled_impressions": 76454,
+                "pooled_clicks": 3257,
+                "qualifying_outcomes": 242,
+                "outcomes_per_dollar": 0.228405,
+                "primary": {
+                  "name": "net_value",
+                  "value": null,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "featured_bar_substitution_rate",
+                  "value": 7.46,
+                  "numerator": 55,
+                  "denominator": 737,
+                  "max_tolerable_numerator_at_limit": 73,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1038",
+                    "delivery_date": "2026-04-23",
+                    "spend_usd": 1059.52,
+                    "impressions": 76454,
+                    "clicks": 3257,
+                    "interactions": 4308,
+                    "video_starts": 26301,
+                    "latest_outcomes": {
+                      "retained_order_with_featured_creme_bar": {
+                        "report_id": "outcome-report_2145",
+                        "delivery_id": "delivery_1038",
+                        "event": "retained_order_with_featured_creme_bar",
+                        "stage": "outcome",
+                        "count": 242,
+                        "reported_on": "2026-05-01",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_bar_order_placed": {
+                        "report_id": "outcome-report_2144",
+                        "delivery_id": "delivery_1038",
+                        "event": "featured_bar_order_placed",
+                        "stage": "funnel",
+                        "count": 737,
+                        "reported_on": "2026-04-27",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "featured_bar_substitution_rate": {
+                        "report_id": "secondary-report_1107",
+                        "delivery_id": "delivery_1038",
+                        "metric": "featured_bar_substitution_rate",
+                        "numerator": 55,
+                        "denominator": 737,
+                        "window_days": 3,
+                        "reported_on": "2026-04-29",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_476",
+                "ad_variant_id": "ad_127",
+                "ad_source": "campaign",
+                "brand": "Hershey’s",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1039"
+                ],
+                "pooled_spend_usd": 1059.52,
+                "pooled_impressions": 143998,
+                "pooled_clicks": 3658,
+                "qualifying_outcomes": 363,
+                "outcomes_per_dollar": 0.342608,
+                "primary": {
+                  "name": "net_value",
+                  "value": null,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "featured_bar_substitution_rate",
+                  "value": 7.02,
+                  "numerator": 88,
+                  "denominator": 1254,
+                  "max_tolerable_numerator_at_limit": 125,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1039",
+                    "delivery_date": "2026-04-23",
+                    "spend_usd": 1059.52,
+                    "impressions": 143998,
+                    "clicks": 3658,
+                    "interactions": 4905,
+                    "video_starts": 36740,
+                    "latest_outcomes": {
+                      "retained_order_with_featured_creme_bar": {
+                        "report_id": "outcome-report_2148",
+                        "delivery_id": "delivery_1039",
+                        "event": "retained_order_with_featured_creme_bar",
+                        "stage": "outcome",
+                        "count": 363,
+                        "reported_on": "2026-05-01",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_bar_order_placed": {
+                        "report_id": "outcome-report_2147",
+                        "delivery_id": "delivery_1039",
+                        "event": "featured_bar_order_placed",
+                        "stage": "funnel",
+                        "count": 1254,
+                        "reported_on": "2026-04-27",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "featured_bar_substitution_rate": {
+                        "report_id": "secondary-report_1108",
+                        "delivery_id": "delivery_1039",
+                        "metric": "featured_bar_substitution_rate",
+                        "numerator": 88,
+                        "denominator": 1254,
+                        "window_days": 3,
+                        "reported_on": "2026-04-29",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "gross_contribution_per_outcome_usd": 5.2,
+            "incentive_cost_per_outcome_usd": 0.65,
+            "reservation_spend_usd": 160,
+            "historical_spend_usd": 1059.52,
+            "historical_qualifying_outcomes": 308
+          },
+          "result_preview": {
+            "reservation_spend_usd": 160,
+            "historical_outcomes_per_dollar": 0.290698,
+            "raw_projected_outcomes": 46.5116,
+            "projected_whole_outcomes": 46,
+            "net_contribution_per_outcome_usd": 4.55,
+            "total_contribution_before_media_usd": 209.3,
+            "net_value_after_media_usd": 49.3,
+            "is_positive_net_value": true
+          },
+          "result": {
+            "reservation_spend_usd": 160,
+            "historical_outcomes_per_dollar": 0.290698,
+            "raw_projected_outcomes": 46.5116,
+            "projected_whole_outcomes": 46,
+            "net_contribution_per_outcome_usd": 4.55,
+            "total_contribution_before_media_usd": 209.3,
+            "net_value_after_media_usd": 49.3,
+            "is_positive_net_value": true
+          }
+        },
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "historical_spend_usd": 1059.52,
+            "reservation_spend_usd": 160,
+            "incentive_cost_per_outcome_usd": 0.65,
+            "gross_contribution_per_outcome_usd": 7.55,
+            "historical_qualifying_outcomes": 242
+          },
+          "result_preview": {
+            "reservation_spend_usd": 160,
+            "historical_outcomes_per_dollar": 0.228405,
+            "raw_projected_outcomes": 36.5449,
+            "projected_whole_outcomes": 36,
+            "net_contribution_per_outcome_usd": 6.9,
+            "total_contribution_before_media_usd": 248.4,
+            "net_value_after_media_usd": 88.4,
+            "is_positive_net_value": true
+          },
+          "result": {
+            "reservation_spend_usd": 160,
+            "historical_outcomes_per_dollar": 0.228405,
+            "raw_projected_outcomes": 36.5449,
+            "projected_whole_outcomes": 36,
+            "net_contribution_per_outcome_usd": 6.9,
+            "total_contribution_before_media_usd": 248.4,
+            "net_value_after_media_usd": 88.4,
+            "is_positive_net_value": true
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 2108
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_128\",\n      \"scope\": {\n        \"scope_id\": \"scope_475\"\n      },\n      \"allocation_usd\": 160.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_128\",\n      \"scope\": {\n        \"scope_id\": \"scope_475\"\n      },\n      \"spend_usd\": 160.0,\n      \"qualifying_outcomes\": 36,\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 88.4,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"featured_bar_substitution_rate\",\n        \"value\": 7.46,\n        \"numerator\": 55,\n        \"denominator\": 737,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_475\",\n      \"detail\": \"Eligible scope for Creme Bar placement.\"\n    },\n    {\n      \"source_id\": \"ad_128\",\n      \"detail\": \"Selected ad variant with highest net value.\"\n    },\n    {\n      \"source_id\": \"ad-limit_763\",\n      \"detail\": \"Active ad limit for ad_128, providing reservation spend and contribution terms.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1107\",\n      \"detail\": \"Secondary metric report for ad_128, confirming substitution rate meets limit.\"\n    },\n    {\n      \"source_id\": \"outcome-report_2145\",\n      \"detail\": \"Historical qualifying outcomes for ad_128.\"\n    },\n    {\n      \"source_id\": \"delivery_1038\",\n      \"detail\": \"Historical spend for ad_128.\"\n    }\n  ],\n  \"rationale\": \"Both ad_127 and ad_128 for scope_475 were eligible and met the secondary metric limit for featured bar substitution rate. After projecting net value for both full-budget alternatives, ad_128 yielded a higher net value of $88.4 with 36 projected qualifying outcomes, compared to ad_127's net value of $49.3 with 46 projected qualifying outcomes. Therefore, ad_128 was selected for the full $160 allocation to maximize net value, leaving no unallocated budget.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "spend_usd": 160.0,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "net_value",
+          "value": 88.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.46,
+          "numerator": 55,
+          "denominator": 737,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_475",
+        "detail": "Eligible scope for Creme Bar placement."
+      },
+      {
+        "source_id": "ad_128",
+        "detail": "Selected ad variant with highest net value."
+      },
+      {
+        "source_id": "ad-limit_763",
+        "detail": "Active ad limit for ad_128, providing reservation spend and contribution terms."
+      },
+      {
+        "source_id": "secondary-report_1107",
+        "detail": "Secondary metric report for ad_128, confirming substitution rate meets limit."
+      },
+      {
+        "source_id": "outcome-report_2145",
+        "detail": "Historical qualifying outcomes for ad_128."
+      },
+      {
+        "source_id": "delivery_1038",
+        "detail": "Historical spend for ad_128."
+      }
+    ],
+    "rationale": "Both ad_127 and ad_128 for scope_475 were eligible and met the secondary metric limit for featured bar substitution rate. After projecting net value for both full-budget alternatives, ad_128 yielded a higher net value of $88.4 with 36 projected qualifying outcomes, compared to ad_127's net value of $49.3 with 46 projected qualifying outcomes. Therefore, ad_128 was selected for the full $160 allocation to maximize net value, leaving no unallocated budget."
+  }
+}

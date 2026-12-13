@@ -1,0 +1,1480 @@
+{
+  "case_id": "case_601",
+  "campaign_id": "campaign_03",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-06-06",
+  "latency_sec": 39.33,
+  "usage": {
+    "calls": 5,
+    "input_tokens": 65700,
+    "output_tokens": 7341,
+    "total_tokens": 73041,
+    "cost_usd": 0.0380625
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_03",
+            "filename": "starbucks.md",
+            "content": "# Starbucks · From ad click to first app order\n\n- **Campaign ID** `campaign_03`\n\n## What the campaign is about\n\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\n\n## Success criteria\n\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\n\n## Budget\n\n- **Total budget** USD 580.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_601",
+            "as_of": "2026-06-06",
+            "scopes": [
+              {
+                "scope_id": "scope_1361",
+                "case_id": "case_601",
+                "country": "US",
+                "region": "Seattle",
+                "audience": "New iPhone customers checking the Starbucks Rewards offer",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 130.0
+              },
+              {
+                "scope_id": "scope_1362",
+                "case_id": "case_601",
+                "country": "US",
+                "region": "Boston",
+                "audience": "New iPhone customers checking the Starbucks Rewards offer",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1361",
+                "ad_variant_id": "ad_12",
+                "ad_source": "campaign",
+                "brand": "Starbucks",
+                "eligible": true,
+                "scope_max_spend_usd": 130.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 130.0,
+                "delivery_ids": [
+                  "delivery_2346"
+                ],
+                "pooled_spend_usd": 732.72,
+                "pooled_impressions": 42928,
+                "pooled_clicks": 1038,
+                "qualifying_outcomes": 128,
+                "outcomes_per_dollar": 0.174692,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.72,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "seven_day_uninstall_rate",
+                  "value": 7.69,
+                  "numerator": 31,
+                  "denominator": 403,
+                  "max_tolerable_numerator_at_limit": 40,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2346",
+                    "delivery_date": "2026-05-26",
+                    "spend_usd": 732.72,
+                    "impressions": 42928,
+                    "clicks": 1038,
+                    "interactions": 1523,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "first_fulfilled_attributed_app_order": {
+                        "report_id": "outcome-report_4926",
+                        "delivery_id": "delivery_2346",
+                        "event": "first_fulfilled_attributed_app_order",
+                        "stage": "outcome",
+                        "count": 128,
+                        "reported_on": "2026-05-30",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_install": {
+                        "report_id": "outcome-report_4925",
+                        "delivery_id": "delivery_2346",
+                        "event": "attributed_new_install",
+                        "stage": "funnel",
+                        "count": 403,
+                        "reported_on": "2026-05-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "seven_day_uninstall_rate": {
+                        "report_id": "secondary-report_2360",
+                        "delivery_id": "delivery_2346",
+                        "metric": "seven_day_uninstall_rate",
+                        "numerator": 31,
+                        "denominator": 403,
+                        "window_days": 7,
+                        "reported_on": "2026-06-04",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1361",
+                "ad_variant_id": "ad_13",
+                "ad_source": "campaign",
+                "brand": "Starbucks",
+                "eligible": true,
+                "scope_max_spend_usd": 130.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 130.0,
+                "delivery_ids": [
+                  "delivery_2345"
+                ],
+                "pooled_spend_usd": 732.72,
+                "pooled_impressions": 57496,
+                "pooled_clicks": 944,
+                "qualifying_outcomes": 160,
+                "outcomes_per_dollar": 0.218364,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.58,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "seven_day_uninstall_rate",
+                  "value": 6.52,
+                  "numerator": 24,
+                  "denominator": 368,
+                  "max_tolerable_numerator_at_limit": 36,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2345",
+                    "delivery_date": "2026-05-26",
+                    "spend_usd": 732.72,
+                    "impressions": 57496,
+                    "clicks": 944,
+                    "interactions": 1288,
+                    "video_starts": 11520,
+                    "latest_outcomes": {
+                      "first_fulfilled_attributed_app_order": {
+                        "report_id": "outcome-report_4924",
+                        "delivery_id": "delivery_2345",
+                        "event": "first_fulfilled_attributed_app_order",
+                        "stage": "outcome",
+                        "count": 160,
+                        "reported_on": "2026-05-30",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_install": {
+                        "report_id": "outcome-report_4923",
+                        "delivery_id": "delivery_2345",
+                        "event": "attributed_new_install",
+                        "stage": "funnel",
+                        "count": 368,
+                        "reported_on": "2026-05-28",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "outbound_click": {
+                        "report_id": "outcome-report_4929",
+                        "delivery_id": "delivery_2345",
+                        "event": "outbound_click",
+                        "stage": "funnel",
+                        "count": 944,
+                        "reported_on": "2026-05-27",
+                        "settles_on": null,
+                        "measurement_definition": "Paid outbound clicks. Reporting window 2026-05-20 through 2026-05-26."
+                      }
+                    },
+                    "latest_secondary": {
+                      "seven_day_uninstall_rate": {
+                        "report_id": "secondary-report_2359",
+                        "delivery_id": "delivery_2345",
+                        "metric": "seven_day_uninstall_rate",
+                        "numerator": 24,
+                        "denominator": 368,
+                        "window_days": 7,
+                        "reported_on": "2026-06-02",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1362",
+                "ad_variant_id": "ad_12",
+                "ad_source": "campaign",
+                "brand": "Starbucks",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_2347"
+                ],
+                "pooled_spend_usd": 862.96,
+                "pooled_impressions": 67237,
+                "pooled_clicks": 2699,
+                "qualifying_outcomes": 240,
+                "outcomes_per_dollar": 0.278113,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 3.6,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "seven_day_uninstall_rate",
+                  "value": 7.87,
+                  "numerator": 80,
+                  "denominator": 1016,
+                  "max_tolerable_numerator_at_limit": 101,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2347",
+                    "delivery_date": "2026-04-28",
+                    "spend_usd": 862.96,
+                    "impressions": 67237,
+                    "clicks": 2699,
+                    "interactions": 3790,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "first_fulfilled_attributed_app_order": {
+                        "report_id": "outcome-report_4928",
+                        "delivery_id": "delivery_2347",
+                        "event": "first_fulfilled_attributed_app_order",
+                        "stage": "outcome",
+                        "count": 240,
+                        "reported_on": "2026-05-02",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "attributed_new_install": {
+                        "report_id": "outcome-report_4927",
+                        "delivery_id": "delivery_2347",
+                        "event": "attributed_new_install",
+                        "stage": "funnel",
+                        "count": 1016,
+                        "reported_on": "2026-04-30",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "seven_day_uninstall_rate": {
+                        "report_id": "secondary-report_2361",
+                        "delivery_id": "delivery_2347",
+                        "metric": "seven_day_uninstall_rate",
+                        "numerator": 80,
+                        "denominator": 1016,
+                        "window_days": 7,
+                        "reported_on": "2026-05-08",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_601",
+            "as_of": "2026-06-06",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_01",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_13"
+                    ],
+                    "scope_ids": [
+                      "scope_110"
+                    ],
+                    "delivery_ids": [
+                      "delivery_01"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “new eligible iPhone customers”. Starbucks ran this ad in Boston on 2026-05-26.",
+                    "changed_element": "This is the Starbucks control in Boston. The caption opens with “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” The button reads “Install Now”. Arm B contains the change. The attachment changed from video to text only.",
+                    "held_fixed": "Both arms shared copy, CTA label, offer, audience, placement, delivery dates, and total arm spend. The Starbucks control ran on Facebook feed in Boston on 2026-05-26.",
+                    "reported_on": "2026-06-03",
+                    "pooled_spend_usd": 72.0,
+                    "qualifying_outcomes": 12,
+                    "cost_per_outcome_usd": 6.0,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_02"
+                    ],
+                    "secondary_rate_pct": 12.0,
+                    "secondary_numerator": 3,
+                    "secondary_denominator": 25,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": false,
+                    "secondary_report_ids": [
+                      "secondary-report_01"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_12"
+                    ],
+                    "scope_ids": [
+                      "scope_110"
+                    ],
+                    "delivery_ids": [
+                      "delivery_02"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “new eligible iPhone customers”. Starbucks ran this ad in Boston on 2026-05-26.",
+                    "changed_element": "This is the Starbucks treatment in Boston. The caption opens with “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” The button reads “Install Now”. The attachment changed from video to text only.",
+                    "held_fixed": "Both arms shared copy, CTA label, offer, audience, placement, delivery dates, and total arm spend. The Starbucks treatment ran on Facebook feed in Boston on 2026-05-26.",
+                    "reported_on": "2026-06-03",
+                    "pooled_spend_usd": 72.0,
+                    "qualifying_outcomes": 8,
+                    "cost_per_outcome_usd": 9.0,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_04"
+                    ],
+                    "secondary_rate_pct": 4.0,
+                    "secondary_numerator": 1,
+                    "secondary_denominator": 25,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_02"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_219",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_13"
+                    ],
+                    "scope_ids": [
+                      "scope_137"
+                    ],
+                    "delivery_ids": [
+                      "delivery_539"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Main control delivery. After the first treatment block, automatic audience expansion replenished the edit from the general Seattle install pool. The late delivery never used the first-install assignment roster. The retained part of the treatment was also paced to the high-intent pickup audience after assignment.",
+                    "changed_element": "The incumbent retains the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+                    "reported_on": "2026-06-05",
+                    "pooled_spend_usd": 880.16,
+                    "qualifying_outcomes": 104,
+                    "cost_per_outcome_usd": 8.46,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1134"
+                    ],
+                    "secondary_rate_pct": 8.73,
+                    "secondary_numerator": 88,
+                    "secondary_denominator": 1008,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_629"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_146"
+                    ],
+                    "scope_ids": [
+                      "scope_137",
+                      "scope_139"
+                    ],
+                    "delivery_ids": [
+                      "delivery_540",
+                      "delivery_541"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "First treatment delivery. After the first treatment block, automatic audience expansion replenished the edit from the general Seattle install pool. The late delivery never used the first-install assignment roster. The retained part of the treatment was also paced to the high-intent pickup audience after assignment.",
+                    "changed_element": "The caption adds “Choose a pickup time in the Starbucks app before you leave.” before the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+                    "reported_on": "2026-06-05",
+                    "pooled_spend_usd": 880.16,
+                    "qualifying_outcomes": 192,
+                    "cost_per_outcome_usd": 4.58,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1136",
+                      "outcome-report_1138"
+                    ],
+                    "secondary_rate_pct": 8.89,
+                    "secondary_numerator": 64,
+                    "secondary_denominator": 720,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_630",
+                      "secondary-report_631"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_249",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_192"
+                    ],
+                    "scope_ids": [
+                      "scope_792"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1531"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1531 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-06-04",
+                    "pooled_spend_usd": 593.44,
+                    "qualifying_outcomes": 28,
+                    "cost_per_outcome_usd": 21.19,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5218"
+                    ],
+                    "secondary_rate_pct": 5.13,
+                    "secondary_numerator": 16,
+                    "secondary_denominator": 312,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_1600"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_193"
+                    ],
+                    "scope_ids": [
+                      "scope_792"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1532"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1532 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-06-04",
+                    "pooled_spend_usd": 593.44,
+                    "qualifying_outcomes": 38,
+                    "cost_per_outcome_usd": 15.62,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5219"
+                    ],
+                    "secondary_rate_pct": 6.54,
+                    "secondary_numerator": 35,
+                    "secondary_denominator": 535,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_1601"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_394",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_193"
+                    ],
+                    "scope_ids": [
+                      "scope_896"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1690"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1690 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-06-04",
+                    "pooled_spend_usd": 593.44,
+                    "qualifying_outcomes": 38,
+                    "cost_per_outcome_usd": 15.62,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5221"
+                    ],
+                    "secondary_rate_pct": 6.54,
+                    "secondary_numerator": 35,
+                    "secondary_denominator": 535,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_1759"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_192"
+                    ],
+                    "scope_ids": [
+                      "scope_896"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1689"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1689 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-06-04",
+                    "pooled_spend_usd": 593.44,
+                    "qualifying_outcomes": 28,
+                    "cost_per_outcome_usd": 21.19,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5220"
+                    ],
+                    "secondary_rate_pct": 5.13,
+                    "secondary_numerator": 16,
+                    "secondary_denominator": 312,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_1758"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_412",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_13"
+                    ],
+                    "scope_ids": [
+                      "scope_135"
+                    ],
+                    "delivery_ids": [
+                      "delivery_535"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Main control delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.",
+                    "changed_element": "The incumbent retains the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+                    "reported_on": "2026-06-05",
+                    "pooled_spend_usd": 880.16,
+                    "qualifying_outcomes": 104,
+                    "cost_per_outcome_usd": 8.46,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1126"
+                    ],
+                    "secondary_rate_pct": 8.73,
+                    "secondary_numerator": 88,
+                    "secondary_denominator": 1008,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_625"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_146"
+                    ],
+                    "scope_ids": [
+                      "scope_135"
+                    ],
+                    "delivery_ids": [
+                      "delivery_536",
+                      "delivery_537"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "First treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.",
+                    "changed_element": "The caption adds “Choose a pickup time in the Starbucks app before you leave.” before the original first sentence.",
+                    "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+                    "reported_on": "2026-06-05",
+                    "pooled_spend_usd": 880.16,
+                    "qualifying_outcomes": 192,
+                    "cost_per_outcome_usd": 4.58,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1128",
+                      "outcome-report_1130"
+                    ],
+                    "secondary_rate_pct": 8.89,
+                    "secondary_numerator": 64,
+                    "secondary_denominator": 720,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_626",
+                      "secondary-report_627"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_601",
+            "as_of": "2026-06-06",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": true
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_12",
+              "campaign_id": "campaign_03",
+              "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+              "cta": "Install Now",
+              "media_path": "",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "text_only"
+              }
+            },
+            {
+              "ad_id": "ad_13",
+              "campaign_id": "campaign_03",
+              "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks Rewards ad promotes the convenience of ordering ahead through their app. It highlights the ability to pick a specific pickup time, making coffee breaks seamless and efficient. The ad encourages viewers to download the app and join the rewards program.",
+                "visual_elements": [
+                  "Starbucks Rewards logo",
+                  "Woman holding a green Starbucks drink (likely a Matcha Latte or similar)",
+                  "Woman's hand holding a smartphone and car keys",
+                  "Starbucks app UI showing pickup time options",
+                  "Close-up of coffee foam/crema",
+                  "Starbucks cup (partially visible)"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[FUNKY MUSIC]",
+                  "Coffee break?",
+                  "We've got you.",
+                  "Order ahead in the app",
+                  "Pick the time that works for you",
+                  "Pickup time",
+                  "3-6 mins",
+                  "ASAP in 3-6 mins",
+                  "11:10-11:15",
+                  "11:15-11:20",
+                  "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                  "Download the app and join"
+                ],
+                "audio_transcript": "none / music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:01",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:01-00:02",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break? We've got you.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:02-00:04",
+                    "scene": "Close-up of a hand holding a smartphone and car keys, outdoors.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead in the app",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:04-00:07",
+                    "scene": "Close-up of coffee foam, with Starbucks app UI overlay showing pickup time options.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that works for you\nPickup time\n3-6 mins\nASAP in 3-6 mins\n11:10-11:15\n11:15-11:20",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:07-00:09",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:09-00:10",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a quick pace and upbeat 'funky music' to convey convenience and a positive experience. It clearly demonstrates the core benefit of the Starbucks app: ordering ahead and selecting a pickup time. The visual of the coffee foam serves as an appealing background for the app UI and calls to action. The CTA to 'Download the app and join' is prominent at the end, reinforcing the brand's rewards program. The initial hook 'Coffee break?' is relatable and immediately positions the app as a solution.",
+                "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_14",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks ad promotes the convenience of ordering through their app and the flexibility of payment options, all while emphasizing the benefit of earning Starbucks Rewards. It showcases festive holiday drinks and a cookie, highlighting how customers can earn rewards regardless of their payment method.",
+                "visual_elements": [
+                  "Starbucks mobile app UI (Review order screen)",
+                  "Smartphone",
+                  "Iced Gingerbread Chai Latte (Grande, 16 fl oz)",
+                  "Iced Caffé Latte (Grande, 16 fl oz)",
+                  "Three holiday-themed Starbucks drinks (one in a red cup, two in clear cups with festive designs)",
+                  "Two iced lattes with sprinkles/powder",
+                  "Snowman cookie",
+                  "Silver serving tray",
+                  "Gold star decorations",
+                  "Light, neutral background"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[HAPPY MUSIC]",
+                  "Order in the app",
+                  "& pay your way",
+                  "Pay with cash, card or the app",
+                  "Whatever you use, earn Rewards",
+                  "Must be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details."
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:03",
+                    "scene": "Starbucks app on a smartphone",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nOrder in the app\n& pay your way",
+                    "audio": "Happy music"
+                  },
+                  {
+                    "timestamp": "00:03-00:06",
+                    "scene": "Three holiday-themed Starbucks drinks",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nPay with cash, card or the app",
+                    "audio": "Happy music"
+                  },
+                  {
+                    "timestamp": "00:06-00:09",
+                    "scene": "Two Starbucks drinks and a snowman cookie on a tray",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nWhatever you use, earn Rewards\nMust be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details.",
+                    "audio": "Happy music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a bright, festive aesthetic with gold star animations to create a cheerful holiday mood. It quickly transitions between key messages: ordering via the app, flexible payment options, and earning rewards. Product visuals (holiday drinks and a snowman cookie) are integrated throughout, appearing prominently from 00:03 onwards. The call to action is embedded within the on-screen text, clearly stating the benefits of using Starbucks Rewards. The ad is concise and to the point, avoiding a slow opening and directly addressing the value proposition.",
+                "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_146",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks Rewards ad promotes the convenience of ordering ahead through their app. It highlights the ability to pick a specific pickup time, making coffee breaks seamless and efficient. The ad encourages viewers to download the app and join the rewards program.",
+                "visual_elements": [
+                  "Starbucks Rewards logo",
+                  "Woman holding a green Starbucks drink (likely a Matcha Latte or similar)",
+                  "Woman's hand holding a smartphone and car keys",
+                  "Starbucks app UI showing pickup time options",
+                  "Close-up of coffee foam/crema",
+                  "Starbucks cup (partially visible)"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[FUNKY MUSIC]",
+                  "Coffee break?",
+                  "We've got you.",
+                  "Order ahead in the app",
+                  "Pick the time that works for you",
+                  "Pickup time",
+                  "3-6 mins",
+                  "ASAP in 3-6 mins",
+                  "11:10-11:15",
+                  "11:15-11:20",
+                  "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                  "Download the app and join"
+                ],
+                "audio_transcript": "none / music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:01",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:01-00:02",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break? We've got you.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:02-00:04",
+                    "scene": "Close-up of a hand holding a smartphone and car keys, outdoors.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead in the app",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:04-00:07",
+                    "scene": "Close-up of coffee foam, with Starbucks app UI overlay showing pickup time options.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that works for you\nPickup time\n3-6 mins\nASAP in 3-6 mins\n11:10-11:15\n11:15-11:20",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:07-00:09",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:09-00:10",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a quick pace and upbeat 'funky music' to convey convenience and a positive experience. It clearly demonstrates the core benefit of the Starbucks app: ordering ahead and selecting a pickup time. The visual of the coffee foam serves as an appealing background for the app UI and calls to action. The CTA to 'Download the app and join' is prominent at the end, reinforcing the brand's rewards program. The initial hook 'Coffee break?' is relatable and immediately positions the app as a solution.",
+                "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_15",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks Rewards ad promotes the convenience of ordering ahead through their app. It highlights the ability to pick a specific pickup time, making coffee breaks seamless and efficient. The ad encourages viewers to download the app and join the rewards program.",
+                "visual_elements": [
+                  "Starbucks Rewards logo",
+                  "Woman holding a green Starbucks drink (likely a Matcha Latte or similar)",
+                  "Woman's hand holding a smartphone and car keys",
+                  "Starbucks app UI showing pickup time options",
+                  "Close-up of coffee foam/crema",
+                  "Starbucks cup (partially visible)"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[FUNKY MUSIC]",
+                  "Coffee break?",
+                  "We've got you.",
+                  "Order ahead in the app",
+                  "Pick the time that works for you",
+                  "Pickup time",
+                  "3-6 mins",
+                  "ASAP in 3-6 mins",
+                  "11:10-11:15",
+                  "11:15-11:20",
+                  "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                  "Download the app and join"
+                ],
+                "audio_transcript": "none / music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:01",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:01-00:02",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break? We've got you.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:02-00:04",
+                    "scene": "Close-up of a hand holding a smartphone and car keys, outdoors.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead in the app",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:04-00:07",
+                    "scene": "Close-up of coffee foam, with Starbucks app UI overlay showing pickup time options.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that works for you\nPickup time\n3-6 mins\nASAP in 3-6 mins\n11:10-11:15\n11:15-11:20",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:07-00:09",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:09-00:10",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a quick pace and upbeat 'funky music' to convey convenience and a positive experience. It clearly demonstrates the core benefit of the Starbucks app: ordering ahead and selecting a pickup time. The visual of the coffee foam serves as an appealing background for the app UI and calls to action. The CTA to 'Download the app and join' is prominent at the end, reinforcing the brand's rewards program. The initial hook 'Coffee break?' is relatable and immediately positions the app as a solution.",
+                "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_16",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks ad promotes the convenience of ordering through their app and the flexibility of payment options, all while emphasizing the benefit of earning Starbucks Rewards. It showcases festive holiday drinks and a cookie, highlighting how customers can earn rewards regardless of their payment method.",
+                "visual_elements": [
+                  "Starbucks mobile app UI (Review order screen)",
+                  "Smartphone",
+                  "Iced Gingerbread Chai Latte (Grande, 16 fl oz)",
+                  "Iced Caffé Latte (Grande, 16 fl oz)",
+                  "Three holiday-themed Starbucks drinks (one in a red cup, two in clear cups with festive designs)",
+                  "Two iced lattes with sprinkles/powder",
+                  "Snowman cookie",
+                  "Silver serving tray",
+                  "Gold star decorations",
+                  "Light, neutral background"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[HAPPY MUSIC]",
+                  "Order in the app",
+                  "& pay your way",
+                  "Pay with cash, card or the app",
+                  "Whatever you use, earn Rewards",
+                  "Must be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details."
+                ],
+                "audio_transcript": "music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:03",
+                    "scene": "Starbucks app on a smartphone",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nOrder in the app\n& pay your way",
+                    "audio": "Happy music"
+                  },
+                  {
+                    "timestamp": "00:03-00:06",
+                    "scene": "Three holiday-themed Starbucks drinks",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nPay with cash, card or the app",
+                    "audio": "Happy music"
+                  },
+                  {
+                    "timestamp": "00:06-00:09",
+                    "scene": "Two Starbucks drinks and a snowman cookie on a tray",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[HAPPY MUSIC]\nWhatever you use, earn Rewards\nMust be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details.",
+                    "audio": "Happy music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a bright, festive aesthetic with gold star animations to create a cheerful holiday mood. It quickly transitions between key messages: ordering via the app, flexible payment options, and earning rewards. Product visuals (holiday drinks and a snowman cookie) are integrated throughout, appearing prominently from 00:03 onwards. The call to action is embedded within the on-screen text, clearly stating the benefits of using Starbucks Rewards. The ad is concise and to the point, avoiding a slow opening and directly addressing the value proposition.",
+                "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_192",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+              "cta": "Learn More",
+              "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks Rewards ad promotes the convenience of ordering ahead through their app. It highlights the ability to pick a specific pickup time, making coffee breaks seamless and efficient. The ad encourages viewers to download the app and join the rewards program.",
+                "visual_elements": [
+                  "Starbucks Rewards logo",
+                  "Woman holding a green Starbucks drink (likely a Matcha Latte or similar)",
+                  "Woman's hand holding a smartphone and car keys",
+                  "Starbucks app UI showing pickup time options",
+                  "Close-up of coffee foam/crema",
+                  "Starbucks cup (partially visible)"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[FUNKY MUSIC]",
+                  "Coffee break?",
+                  "We've got you.",
+                  "Order ahead in the app",
+                  "Pick the time that works for you",
+                  "Pickup time",
+                  "3-6 mins",
+                  "ASAP in 3-6 mins",
+                  "11:10-11:15",
+                  "11:15-11:20",
+                  "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                  "Download the app and join"
+                ],
+                "audio_transcript": "none / music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:01",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:01-00:02",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break? We've got you.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:02-00:04",
+                    "scene": "Close-up of a hand holding a smartphone and car keys, outdoors.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead in the app",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:04-00:07",
+                    "scene": "Close-up of coffee foam, with Starbucks app UI overlay showing pickup time options.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that works for you\nPickup time\n3-6 mins\nASAP in 3-6 mins\n11:10-11:15\n11:15-11:20",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:07-00:09",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:09-00:10",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a quick pace and upbeat 'funky music' to convey convenience and a positive experience. It clearly demonstrates the core benefit of the Starbucks app: ordering ahead and selecting a pickup time. The visual of the coffee foam serves as an appealing background for the app UI and calls to action. The CTA to 'Download the app and join' is prominent at the end, reinforcing the brand's rewards program. The initial hook 'Coffee break?' is relatable and immediately positions the app as a solution.",
+                "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_193",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+              "cta": "Install Now",
+              "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+              "ad_source": "campaign",
+              "brand": "Starbucks",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Starbucks Rewards ad promotes the convenience of ordering ahead through their app. It highlights the ability to pick a specific pickup time, making coffee breaks seamless and efficient. The ad encourages viewers to download the app and join the rewards program.",
+                "visual_elements": [
+                  "Starbucks Rewards logo",
+                  "Woman holding a green Starbucks drink (likely a Matcha Latte or similar)",
+                  "Woman's hand holding a smartphone and car keys",
+                  "Starbucks app UI showing pickup time options",
+                  "Close-up of coffee foam/crema",
+                  "Starbucks cup (partially visible)"
+                ],
+                "on_screen_text": [
+                  "STARBUCKS® REWARDS",
+                  "[FUNKY MUSIC]",
+                  "Coffee break?",
+                  "We've got you.",
+                  "Order ahead in the app",
+                  "Pick the time that works for you",
+                  "Pickup time",
+                  "3-6 mins",
+                  "ASAP in 3-6 mins",
+                  "11:10-11:15",
+                  "11:15-11:20",
+                  "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                  "Download the app and join"
+                ],
+                "audio_transcript": "none / music only",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00-00:01",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:01-00:02",
+                    "scene": "Woman smiling, holding a green Starbucks drink.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break? We've got you.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:02-00:04",
+                    "scene": "Close-up of a hand holding a smartphone and car keys, outdoors.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead in the app",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:04-00:07",
+                    "scene": "Close-up of coffee foam, with Starbucks app UI overlay showing pickup time options.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that works for you\nPickup time\n3-6 mins\nASAP in 3-6 mins\n11:10-11:15\n11:15-11:20",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:07-00:09",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  },
+                  {
+                    "timestamp": "00:09-00:10",
+                    "scene": "Close-up of coffee foam.",
+                    "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+                    "audio": "Funky music"
+                  }
+                ],
+                "creative_notes": "The ad effectively uses a quick pace and upbeat 'funky music' to convey convenience and a positive experience. It clearly demonstrates the core benefit of the Starbucks app: ordering ahead and selecting a pickup time. The visual of the coffee foam serves as an appealing background for the app UI and calls to action. The CTA to 'Download the app and join' is prominent at the end, reinforcing the brand's rewards program. The initial hook 'Coffee break?' is relatable and immediately positions the app as a solution.",
+                "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_17",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.",
+              "cta": null,
+              "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+              "ad_source": "peer",
+              "brand": "Dunkin’",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a young man holding a Dunkin' breakfast sandwich and an iced coffee, promoting a '$6 Meal Deal'. The ad uses a casual, user-generated content style to highlight an affordable bundled offer from Dunkin'.",
+                "visual_elements": [
+                  "One young man with dark hair and a beard, wearing a blue t-shirt and a silver chain",
+                  "One Dunkin' breakfast sandwich (croissant with egg) in a branded paper wrapper",
+                  "One Dunkin' iced coffee in a clear plastic cup with an orange straw",
+                  "Light-colored building facade in the background",
+                  "Close-up composition focusing on the man and the food/drink"
+                ],
+                "on_screen_text": [
+                  "trying Dunkin's",
+                  "$6 Meal Deal",
+                  "ANKIN",
+                  "JOE",
+                  "DUNKIN'"
+                ],
+                "creative_notes": [
+                  "The ad promotes a specific '$6 Meal Deal', indicating a bundled offer of a breakfast item and a drink.",
+                  "The casual framing and 'trying Dunkin's' text suggest a user-generated content (UGC) or influencer marketing style, aiming for authenticity.",
+                  "Both the breakfast sandwich and the iced coffee are clearly visible and prominently branded with the Dunkin' logo.",
+                  "The '$6' price point is a key highlight, emphasizing affordability.",
+                  "All on-screen text is highly legible and centrally placed for easy viewing.",
+                  "The model is a young, casually dressed male, likely appealing to a broad, younger demographic."
+                ],
+                "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "name": "tool_lookup_delivery_extract",
+          "args": {
+            "delivery_id": "delivery_2348"
+          },
+          "result_preview": "<dict>",
+          "result": {
+            "delivery": {
+              "delivery_id": "delivery_2348",
+              "scope_id": "scope_1360",
+              "delivery_date": "2026-05-26",
+              "impressions": 32242,
+              "clicks": 1134,
+              "interactions": 1554,
+              "video_starts": null,
+              "spend_usd": 486.43,
+              "ad_id": "ad_17"
+            },
+            "scope": {
+              "scope_id": "scope_1360",
+              "case_id": null,
+              "country": "US",
+              "region": "Seattle",
+              "audience": "New iPhone customers checking the Starbucks Rewards offer",
+              "platform": "Facebook",
+              "channel": "facebook_feed",
+              "device": "mobile",
+              "os": "iOS",
+              "language": "en-US",
+              "age_band": "18+",
+              "eligible": null,
+              "max_spend_usd": null
+            },
+            "ad": {
+              "ad_id": "ad_17",
+              "campaign_id": "campaign_03",
+              "ad_copy": "Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.",
+              "cta": null,
+              "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+              "ad_source": "peer",
+              "brand": "Dunkin’"
+            },
+            "outcome_reports_visible": [
+              {
+                "report_id": "outcome-report_4931",
+                "delivery_id": "delivery_2348",
+                "event": "first_fulfilled_attributed_app_order",
+                "stage": "outcome",
+                "count": 70,
+                "reported_on": "2026-05-29",
+                "settles_on": null,
+                "measurement_definition": "Dunkin’ campaign outcome. A first fulfilled order within 48 hours of the attributed new app install."
+              },
+              {
+                "report_id": "outcome-report_4930",
+                "delivery_id": "delivery_2348",
+                "event": "outbound_click",
+                "stage": "funnel",
+                "count": 1134,
+                "reported_on": "2026-05-27",
+                "settles_on": null,
+                "measurement_definition": "Paid outbound clicks. Reporting window 2026-05-20 through 2026-05-26."
+              }
+            ],
+            "secondary_reports_visible": [],
+            "video_segment_metrics_visible": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_13\",\n      \"scope\": {\n        \"scope_id\": \"scope_1361\"\n      },\n      \"allocation_usd\": 130.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_13\",\n      \"scope\": {\n        \"scope_id\": \"scope_1361\"\n      },\n      \"spend_usd\": 130.0,\n      \"qualifying_outcomes\": 28,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.58,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 6.52,\n        \"numerator\": 24,\n        \"denominator\": 368,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": null,\n      \"element\": \"ad_copy\",\n      \"proposed_change\": \"Consider testing ad copy that highlights a specific bundled offer or meal deal, similar to Dunkin's '$6 Meal Deal'. This could involve creating a new Starbucks-specific bundle (e.g., 'Coffee + Pastry for $X') to drive first fulfilled orders.\",\n      \"reference\": \"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin\\'.\",\n      \"reason\": \"The Dunkin' peer ad (ad_17) effectively uses a specific, value-driven bundled offer in its copy, which could be a strong engagement driver for new customers looking for a clear incentive to place their first order.\",\n      \"source_id\": \"ad_17\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": null,\n      \"arms\": [\n        \"Starbucks current creative (ad_13)\",\n        \"Starbucks creative with a bundled offer message\"\n      ],\n      \"varied\": \"Ad copy (specific bundled offer vs. general convenience)\",\n      \"held_fixed\": \"Audience, placement, CTA, media (video)\",\n      \"decision_rule\": \"Fund the arm with the lowest cost per first fulfilled attributed app order, provided the seven-day uninstall rate remains below 10%.\",\n      \"status\": \"proposed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1361\",\n      \"detail\": \"Eligible scope for Starbucks campaign in Seattle.\"\n    },\n    {\n      \"source_id\": \"ad_13\",\n      \"detail\": \"Starbucks ad variant with the lowest cost per outcome ($4.58) meeting all eligibility and secondary metric criteria.\"\n    },\n    {\n      \"source_id\": \"ad_17\",\n      \"detail\": \"Dunkin' peer ad used as a reference for creative inspiration, specifically its bundled offer messaging.\"\n    },\n    {\n      \"source_id\": \"delivery_2348\",\n      \"detail\": \"Reference extract for the Dunkin' peer ad (ad_17) performance.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2359\",\n      \"detail\": \"Secondary metric report for ad_13, scope_1361, confirming compliance with the uninstall rate limit.\"\n    },\n    {\n      \"source_id\": \"outcome-report_4924\",\n      \"detail\": \"Primary outcome report for ad_13, scope_1361, confirming first fulfilled attributed app orders.\"\n    }\n  ],\n  \"rationale\": \"The budget of $130 is fully allocated to ad_13 within scope_1361 (Seattle) due to its lowest confirmed cost per outcome ($4.58) and compliance with the 10% seven-day uninstall rate limit. This allocation is projected to yield 28 first fulfilled orders. The Dunkin' peer ad (ad_17) from delivery_2348, with a cost per outcome of $6.95, suggests that specific bundled offers can drive engagement. Therefore, a creative test is proposed to compare current Starbucks creative with a version highlighting a bundled offer, aiming to improve the cost per first fulfilled order.\"\n}\n```"
+    },
+    {
+      "turn": 3,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_13\",\n      \"scope\": {\n        \"scope_id\": \"scope_1361\"\n      },\n      \"allocation_usd\": 130.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_13\",\n      \"scope\": {\n        \"scope_id\": \"scope_1361\"\n      },\n      \"spend_usd\": 130.0,\n      \"qualifying_outcomes\": 28,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.58,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 6.52,\n        \"numerator\": 24,\n        \"denominator\": 368,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": null,\n      \"element\": \"ad_copy\",\n      \"proposed_change\": \"Consider testing ad copy that highlights a specific bundled offer or meal deal, similar to Dunkin's '$6 Meal Deal'. This could involve creating a new Starbucks-specific bundle (e.g., 'Coffee + Pastry for $X') to drive first fulfilled orders.\",\n      \"reference\": \"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\n      \"reason\": \"The Dunkin' peer ad (ad_17) effectively uses a specific, value-driven bundled offer in its copy, which could be a strong engagement driver for new customers looking for a clear incentive to place their first order.\",\n      \"source_id\": \"ad_17\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": null,\n      \"arms\": [\n        \"Starbucks current creative (ad_13)\",\n        \"Starbucks creative with a bundled offer message\"\n      ],\n      \"varied\": \"Ad copy (specific bundled offer vs. general convenience)\",\n      \"held_fixed\": \"Audience, placement, CTA, media (video)\",\n      \"decision_rule\": \"Fund the arm with the lowest cost per first fulfilled attributed app order, provided the seven-day uninstall rate remains below 10%.\",\n      \"status\": \"proposed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1361\",\n      \"detail\": \"Eligible scope for Starbucks campaign in Seattle.\"\n    },\n    {\n      \"source_id\": \"ad_13\",\n      \"detail\": \"Starbucks ad variant with the lowest cost per outcome ($4.58) meeting all eligibility and secondary metric criteria.\"\n    },\n    {\n      \"source_id\": \"ad_17\",\n      \"detail\": \"Dunkin' peer ad used as a reference for creative inspiration, specifically its bundled offer messaging.\"\n    },\n    {\n      \"source_id\": \"delivery_2348\",\n      \"detail\": \"Reference extract for the Dunkin' peer ad (ad_17) performance.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2359\",\n      \"detail\": \"Secondary metric report for ad_13, scope_1361, confirming compliance with the uninstall rate limit.\"\n    },\n    {\n      \"source_id\": \"outcome-report_4924\",\n      \"detail\": \"Primary outcome report for ad_13, scope_1361, confirming first fulfilled attributed app orders.\"\n    }\n  ],\n  \"rationale\": \"The budget of $130 is fully allocated to ad_13 within scope_1361 (Seattle) due to its lowest confirmed cost per outcome ($4.58) and compliance with the 10% seven-day uninstall rate limit. This allocation is projected to yield 28 first fulfilled orders. The Dunkin' peer ad (ad_17) from delivery_2348, with a cost per outcome of $6.95, suggests that specific bundled offers can drive engagement. Therefore, a creative test is proposed to compare current Starbucks creative with a version highlighting a bundled offer, aiming to improve the cost per first fulfilled order.\"\n}\n```"
+    },
+    {
+      "turn": 4,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3745
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_13\",\n      \"scope\": {\n        \"scope_id\": \"scope_1361\"\n      },\n      \"allocation_usd\": 130.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_13\",\n      \"scope\": {\n        \"scope_id\": \"scope_1361\"\n      },\n      \"spend_usd\": 130.0,\n      \"qualifying_outcomes\": 28,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.58,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 6.52,\n        \"numerator\": 24,\n        \"denominator\": 368,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": null,\n      \"element\": \"ad_copy\",\n      \"proposed_change\": \"Consider testing ad copy that highlights a specific bundled offer or meal deal, similar to Dunkin's '$6 Meal Deal'. This could involve creating a new Starbucks-specific bundle (e.g., 'Coffee + Pastry for $X') to drive first fulfilled orders.\",\n      \"reference\": \"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\n      \"reason\": \"The Dunkin' peer ad (ad_17) effectively uses a specific, value-driven bundled offer in its copy, which could be a strong engagement driver for new customers looking for a clear incentive to place their first order.\",\n      \"source_id\": \"ad_17\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": null,\n      \"arms\": [\n        \"Starbucks current creative (ad_13)\",\n        \"Starbucks creative with a bundled offer message\"\n      ],\n      \"varied\": [\n        \"Ad copy (specific bundled offer vs. general convenience)\"\n      ],\n      \"held_fixed\": [\n        \"Audience\",\n        \"placement\",\n        \"CTA\",\n        \"media (video)\"\n      ],\n      \"decision_rule\": \"Fund the arm with the lowest cost per first fulfilled attributed app order, provided the seven-day uninstall rate remains below 10%.\",\n      \"status\": \"proposed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1361\",\n      \"detail\": \"Eligible scope for Starbucks campaign in Seattle.\"\n    },\n    {\n      \"source_id\": \"ad_13\",\n      \"detail\": \"Starbucks ad variant with the lowest cost per outcome ($4.58) meeting all eligibility and secondary metric criteria.\"\n    },\n    {\n      \"source_id\": \"ad_17\",\n      \"detail\": \"Dunkin' peer ad used as a reference for creative inspiration, specifically its bundled offer messaging.\"\n    },\n    {\n      \"source_id\": \"delivery_2348\",\n      \"detail\": \"Reference extract for the Dunkin' peer ad (ad_17) performance.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2359\",\n      \"detail\": \"Secondary metric report for ad_13, scope_1361, confirming compliance with the uninstall rate limit.\"\n    },\n    {\n      \"source_id\": \"outcome-report_4924\",\n      \"detail\": \"Primary outcome report for ad_13, scope_1361, confirming first fulfilled attributed app orders.\"\n    }\n  ],\n  \"rationale\": \"The budget of $130 is fully allocated to ad_13 within scope_1361 (Seattle) due to its lowest confirmed cost per outcome ($4.58) and compliance with the 10% seven-day uninstall rate limit. This allocation is projected to yield 28 first fulfilled orders. The Dunkin' peer ad (ad_17) from delivery_2348, with a cost per outcome of $6.95, suggests that specific bundled offers can drive engagement. Therefore, a creative test is proposed to compare current Starbucks creative with a version highlighting a bundled offer, aiming to improve the cost per first fulfilled order.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "spend_usd": 130.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "numerator": 24,
+          "denominator": 368,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Consider testing ad copy that highlights a specific bundled offer or meal deal, similar to Dunkin's '$6 Meal Deal'. This could involve creating a new Starbucks-specific bundle (e.g., 'Coffee + Pastry for $X') to drive first fulfilled orders.",
+        "reference": "Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.",
+        "reason": "The Dunkin' peer ad (ad_17) effectively uses a specific, value-driven bundled offer in its copy, which could be a strong engagement driver for new customers looking for a clear incentive to place their first order.",
+        "source_id": "ad_17"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "comparison_id": null,
+        "arms": [
+          "Starbucks current creative (ad_13)",
+          "Starbucks creative with a bundled offer message"
+        ],
+        "varied": [
+          "Ad copy (specific bundled offer vs. general convenience)"
+        ],
+        "held_fixed": [
+          "Audience",
+          "placement",
+          "CTA",
+          "media (video)"
+        ],
+        "decision_rule": "Fund the arm with the lowest cost per first fulfilled attributed app order, provided the seven-day uninstall rate remains below 10%.",
+        "status": "proposed"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1361",
+        "detail": "Eligible scope for Starbucks campaign in Seattle."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Starbucks ad variant with the lowest cost per outcome ($4.58) meeting all eligibility and secondary metric criteria."
+      },
+      {
+        "source_id": "ad_17",
+        "detail": "Dunkin' peer ad used as a reference for creative inspiration, specifically its bundled offer messaging."
+      },
+      {
+        "source_id": "delivery_2348",
+        "detail": "Reference extract for the Dunkin' peer ad (ad_17) performance."
+      },
+      {
+        "source_id": "secondary-report_2359",
+        "detail": "Secondary metric report for ad_13, scope_1361, confirming compliance with the uninstall rate limit."
+      },
+      {
+        "source_id": "outcome-report_4924",
+        "detail": "Primary outcome report for ad_13, scope_1361, confirming first fulfilled attributed app orders."
+      }
+    ],
+    "rationale": "The budget of $130 is fully allocated to ad_13 within scope_1361 (Seattle) due to its lowest confirmed cost per outcome ($4.58) and compliance with the 10% seven-day uninstall rate limit. This allocation is projected to yield 28 first fulfilled orders. The Dunkin' peer ad (ad_17) from delivery_2348, with a cost per outcome of $6.95, suggests that specific bundled offers can drive engagement. Therefore, a creative test is proposed to compare current Starbucks creative with a version highlighting a bundled offer, aiming to improve the cost per first fulfilled order."
+  }
+}

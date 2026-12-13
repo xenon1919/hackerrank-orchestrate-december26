@@ -1,0 +1,1480 @@
+{
+  "case_id": "case_307",
+  "campaign_id": "campaign_09",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-03-26",
+  "latency_sec": 23.68,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 53023,
+    "output_tokens": 4291,
+    "total_tokens": 57314,
+    "cost_usd": 0.026634400000000003
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_09",
+            "filename": "samsung.md",
+            "content": "# Samsung · Make the Galaxy switch feel easier\n\n- **Campaign ID** `campaign_09`\n\n## What the campaign is about\n\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Fold8 switcher order.\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_307",
+            "as_of": "2026-03-26",
+            "scopes": [
+              {
+                "scope_id": "scope_480",
+                "case_id": "case_307",
+                "country": "US",
+                "region": "California",
+                "audience": "Phone switchers checking whether their chats and photos will transfer",
+                "platform": "YouTube",
+                "channel": "youtube_in_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "35-54",
+                "eligible": 1,
+                "max_spend_usd": 160.0
+              },
+              {
+                "scope_id": "scope_481",
+                "case_id": "case_307",
+                "country": "KR",
+                "region": "Seoul",
+                "audience": "Phone switchers checking whether their chats and photos will transfer",
+                "platform": "YouTube",
+                "channel": "youtube_in_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "35-54",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_480",
+                "ad_variant_id": "ad_41",
+                "ad_source": "campaign",
+                "brand": "Samsung",
+                "eligible": true,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_716",
+                  "scope_id": "scope_480",
+                  "ad_id": "ad_41",
+                  "max_spend_usd": 75.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-03-25",
+                  "reported_on": "2026-03-25",
+                  "reason": "Signed indivisible booking for the next flight: $75 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_717",
+                    "scope_id": "scope_480",
+                    "ad_id": "ad_41",
+                    "max_spend_usd": 81.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-03-23",
+                    "reported_on": "2026-03-23",
+                    "reason": "Earlier provisional booking quote. The signed quote supersedes it."
+                  }
+                ],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 75.0,
+                "delivery_ids": [
+                  "delivery_1045"
+                ],
+                "pooled_spend_usd": 1041.5,
+                "pooled_impressions": 98907,
+                "pooled_clicks": 2633,
+                "qualifying_outcomes": 190,
+                "outcomes_per_dollar": 0.182429,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 190,
+                  "unit": "count",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_fold8_return_rate",
+                  "value": 7.63,
+                  "numerator": 81,
+                  "denominator": 1062,
+                  "max_tolerable_numerator_at_limit": 106,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1045",
+                    "delivery_date": "2026-03-12",
+                    "spend_usd": 1041.5,
+                    "impressions": 98907,
+                    "clicks": 2633,
+                    "interactions": 3577,
+                    "video_starts": 13450,
+                    "latest_outcomes": {
+                      "retained_eligible_fold8_switcher_order": {
+                        "report_id": "outcome-report_2161",
+                        "delivery_id": "delivery_1045",
+                        "event": "retained_eligible_fold8_switcher_order",
+                        "stage": "outcome",
+                        "count": 190,
+                        "reported_on": "2026-03-23",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_fold8_order_placed": {
+                        "report_id": "outcome-report_2160",
+                        "delivery_id": "delivery_1045",
+                        "event": "featured_fold8_order_placed",
+                        "stage": "funnel",
+                        "count": 1062,
+                        "reported_on": "2026-03-16",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_fold8_return_rate": {
+                        "report_id": "secondary-report_1114",
+                        "delivery_id": "delivery_1045",
+                        "metric": "eligible_fold8_return_rate",
+                        "numerator": 81,
+                        "denominator": 1062,
+                        "window_days": 7,
+                        "reported_on": "2026-03-22",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_480",
+                "ad_variant_id": "ad_42",
+                "ad_source": "campaign",
+                "brand": "Samsung",
+                "eligible": true,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_718",
+                  "scope_id": "scope_480",
+                  "ad_id": "ad_42",
+                  "max_spend_usd": 151.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-03-25",
+                  "reported_on": "2026-03-25",
+                  "reason": "Signed indivisible booking for the next flight: $151 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 151.0,
+                "delivery_ids": [
+                  "delivery_1046"
+                ],
+                "pooled_spend_usd": 1041.5,
+                "pooled_impressions": 94006,
+                "pooled_clicks": 3290,
+                "qualifying_outcomes": 130,
+                "outcomes_per_dollar": 0.12482,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 130,
+                  "unit": "count",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_fold8_return_rate",
+                  "value": 7.41,
+                  "numerator": 60,
+                  "denominator": 810,
+                  "max_tolerable_numerator_at_limit": 81,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1046",
+                    "delivery_date": "2026-03-12",
+                    "spend_usd": 1041.5,
+                    "impressions": 94006,
+                    "clicks": 3290,
+                    "interactions": 4193,
+                    "video_starts": 35780,
+                    "latest_outcomes": {
+                      "retained_eligible_fold8_switcher_order": {
+                        "report_id": "outcome-report_2163",
+                        "delivery_id": "delivery_1046",
+                        "event": "retained_eligible_fold8_switcher_order",
+                        "stage": "outcome",
+                        "count": 130,
+                        "reported_on": "2026-03-23",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_fold8_order_placed": {
+                        "report_id": "outcome-report_2162",
+                        "delivery_id": "delivery_1046",
+                        "event": "featured_fold8_order_placed",
+                        "stage": "funnel",
+                        "count": 810,
+                        "reported_on": "2026-03-16",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_fold8_return_rate": {
+                        "report_id": "secondary-report_1115",
+                        "delivery_id": "delivery_1046",
+                        "metric": "eligible_fold8_return_rate",
+                        "numerator": 60,
+                        "denominator": 810,
+                        "window_days": 7,
+                        "reported_on": "2026-03-22",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_481",
+                "ad_variant_id": "ad_41",
+                "ad_source": "campaign",
+                "brand": "Samsung",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1047"
+                ],
+                "pooled_spend_usd": 1041.5,
+                "pooled_impressions": 104060,
+                "pooled_clicks": 1977,
+                "qualifying_outcomes": 240,
+                "outcomes_per_dollar": 0.230437,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 240,
+                  "unit": "count",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_fold8_return_rate",
+                  "value": 7.02,
+                  "numerator": 52,
+                  "denominator": 741,
+                  "max_tolerable_numerator_at_limit": 74,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1047",
+                    "delivery_date": "2026-03-12",
+                    "spend_usd": 1041.5,
+                    "impressions": 104060,
+                    "clicks": 1977,
+                    "interactions": 2436,
+                    "video_starts": 20430,
+                    "latest_outcomes": {
+                      "retained_eligible_fold8_switcher_order": {
+                        "report_id": "outcome-report_2166",
+                        "delivery_id": "delivery_1047",
+                        "event": "retained_eligible_fold8_switcher_order",
+                        "stage": "outcome",
+                        "count": 240,
+                        "reported_on": "2026-03-23",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_fold8_order_placed": {
+                        "report_id": "outcome-report_2165",
+                        "delivery_id": "delivery_1047",
+                        "event": "featured_fold8_order_placed",
+                        "stage": "funnel",
+                        "count": 741,
+                        "reported_on": "2026-03-16",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_fold8_return_rate": {
+                        "report_id": "secondary-report_1116",
+                        "delivery_id": "delivery_1047",
+                        "metric": "eligible_fold8_return_rate",
+                        "numerator": 52,
+                        "denominator": 741,
+                        "window_days": 7,
+                        "reported_on": "2026-03-22",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_307",
+            "as_of": "2026-03-26",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_216",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_194"
+                    ],
+                    "scope_ids": [
+                      "scope_1169"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2084"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2084 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-03-25",
+                    "pooled_spend_usd": 775.44,
+                    "qualifying_outcomes": 69,
+                    "cost_per_outcome_usd": 11.24,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5223"
+                    ],
+                    "secondary_rate_pct": 7.46,
+                    "secondary_numerator": 40,
+                    "secondary_denominator": 536,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2135"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_195"
+                    ],
+                    "scope_ids": [
+                      "scope_1169"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2083"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2083 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-03-25",
+                    "pooled_spend_usd": 775.44,
+                    "qualifying_outcomes": 93,
+                    "cost_per_outcome_usd": 8.34,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5222"
+                    ],
+                    "secondary_rate_pct": 6.56,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 427,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2134"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_456",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_194"
+                    ],
+                    "scope_ids": [
+                      "scope_1303"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2269"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2269 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-03-25",
+                    "pooled_spend_usd": 775.44,
+                    "qualifying_outcomes": 69,
+                    "cost_per_outcome_usd": 11.24,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5225"
+                    ],
+                    "secondary_rate_pct": 7.46,
+                    "secondary_numerator": 40,
+                    "secondary_denominator": 536,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2294"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_195"
+                    ],
+                    "scope_ids": [
+                      "scope_1303"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2268"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2268 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-03-25",
+                    "pooled_spend_usd": 775.44,
+                    "qualifying_outcomes": 93,
+                    "cost_per_outcome_usd": 8.34,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5224"
+                    ],
+                    "secondary_rate_pct": 6.56,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 427,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2293"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_307",
+            "as_of": "2026-03-26",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {},
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_156",
+              "campaign_id": "campaign_09",
+              "ad_copy": "See what happens to your group chats when you switch to the Fold8.\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+              "cta": "Learn More",
+              "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+              "ad_source": "campaign",
+              "brand": "Samsung",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Samsung ad humorously addresses the 'green bubble' stigma faced by Android users when communicating with iPhone users. Set in a therapy session, it highlights how the new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging resolves common messaging issues like blurry media, lack of emoji reactions, and read receipts, encouraging users to switch without fear of group chat alienation.",
+                "visual_elements": [
+                  "Woman (therapist-like figure) with long brown hair, wearing a dark patterned top",
+                  "Two men (one with blond hair, one with darker hair) on a blue couch",
+                  "Living room/office setting with bookshelves, framed art, and a gold globe",
+                  "Samsung Galaxy Z Fold phone (black and white versions)",
+                  "Man giving a thumbs up gesture"
+                ],
+                "on_screen_text": [
+                  "SAMSUNG presents",
+                  "switcher.",
+                  "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+                  "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or send as independent image. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images.",
+                  "SAMSUNG"
+                ],
+                "audio_transcript": "Woman: \"What's holding you back?\" Man 1: \"He's worried about being the green bubble guy.\" Woman: \"No need to shame the green bubbles anymore.\" Man 2: \"Photos and videos, they're clear.\" Man 1: \"Emoji reactions.\" Man 2: \"The three little dots at the bottom of my text.\" Man 1: \"Dot dot dot. Welcome to the team, buddy.\" Woman: \"Upgrade to a better phone, keep the group chats.\"",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Woman in a chair, gesturing, in a therapy-like setting.",
+                    "on_screen_text": "SAMSUNG presents",
+                    "audio": "What's holding you back?"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Two men on a blue couch, one comforting the other.",
+                    "on_screen_text": "switcher.",
+                    "audio": "He's worried about being the green bubble guy."
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "Woman looking sternly at the men.",
+                    "on_screen_text": null,
+                    "audio": "No need to shame the green bubbles anymore."
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "Man 2 on couch, holding a phone and gesturing.",
+                    "on_screen_text": null,
+                    "audio": "Photos and videos, they're clear."
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Man 1 on couch, gesturing.",
+                    "on_screen_text": null,
+                    "audio": "Emoji reactions."
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Man 2 on couch, giving a thumbs up.",
+                    "on_screen_text": null,
+                    "audio": "The three little dots at the bottom of my text."
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Man 1 on couch, looking at Man 2.",
+                    "on_screen_text": null,
+                    "audio": "Dot dot dot."
+                  },
+                  {
+                    "timestamp": "00:08–00:10",
+                    "scene": "Man 2 hands a phone to Man 1 and pats his shoulder.",
+                    "on_screen_text": null,
+                    "audio": "Welcome to the team, buddy."
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Man 1 receives the phone and smiles.",
+                    "on_screen_text": null,
+                    "audio": null
+                  },
+                  {
+                    "timestamp": "00:12–00:13",
+                    "scene": "Two Samsung Galaxy Z Fold phones displayed.",
+                    "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+                    "audio": "Upgrade to a better phone, keep the group chats."
+                  },
+                  {
+                    "timestamp": "00:13–00:15",
+                    "scene": "Legal disclaimer text on screen.",
+                    "on_screen_text": "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or send as independent image. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images.",
+                    "audio": null
+                  },
+                  {
+                    "timestamp": "00:15–00:15",
+                    "scene": "Black screen with Samsung logo.",
+                    "on_screen_text": "SAMSUNG",
+                    "audio": null
+                  }
+                ],
+                "creative_notes": "The ad uses a humorous 'therapy session' setup to address a common social pain point (green bubble shaming) for Android users. It effectively positions RCS Messaging as the solution, allowing users to switch to a Samsung phone without sacrificing group chat functionality or quality. The product (Galaxy Z Fold8 Ultra | Fold8) is introduced towards the end as the enabler of this improved messaging experience. The ad targets potential switchers from iOS by directly addressing their concerns. A detailed legal disclaimer appears at the end, indicating potential complexities or limitations of RCS functionality across different devices and carriers.",
+                "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_194",
+              "campaign_id": "campaign_09",
+              "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+              "cta": "Learn More",
+              "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+              "ad_source": "campaign",
+              "brand": "Samsung",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Samsung ad uses humor to address common concerns about switching phone brands, specifically highlighting the Quick Share feature on the new Galaxy Z Fold8 Ultra | Fold8. It showcases Quick Share's compatibility with Apple devices, allowing users to easily share photos and files across platforms, thereby removing a perceived barrier for 'switchers'.",
+                "visual_elements": [
+                  "Samsung Galaxy Z Fold phone (purple)",
+                  "Samsung Galaxy Z Fold phone (dark/black)",
+                  "Woman with curly dark hair (wearing yellow top, jeans)",
+                  "Man with dark hair (wearing green cardigan, white tank top, brown pants)",
+                  "Woman with brown hair (wearing dark turtleneck)",
+                  "Blue couch",
+                  "White armchair",
+                  "Living room setting",
+                  "Coffee table",
+                  "Artwork on wall",
+                  "Books"
+                ],
+                "on_screen_text": [
+                  "SAMSUNG",
+                  "presents",
+                  "switchers",
+                  "Quick Share available between select Galaxy devices and compatible Apple devices, subject to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc.",
+                  "Quick Share",
+                  "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                  "SAMSUNG"
+                ],
+                "audio_transcript": "You're afraid of switching your phone? It's hot in here. What's the deal? I mean, I just want to be free to AirDrop my friends. I want to be free to share my photos. But this has Quick Share, which is now compatible with AirDrop. Okay, I'm ready. Quick Share with anyone. I just needed my shirt off.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Woman on blue couch, man next to her. Text 'SAMSUNG presents' appears.",
+                    "on_screen_text": "SAMSUNG presents",
+                    "audio": "You're afraid of switching your phone?"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Text 'switchers' appears. Man in green shirt talks.",
+                    "on_screen_text": "switchers",
+                    "audio": "It's hot in here."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Woman with curly hair looks at the man.",
+                    "on_screen_text": "",
+                    "audio": "What's the deal?"
+                  },
+                  {
+                    "timestamp": "00:03–00:04",
+                    "scene": "Man in green shirt talks, gesturing.",
+                    "on_screen_text": "",
+                    "audio": "I mean, I just want to be free to AirDrop my friends. I want to be free to share my photos."
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "Woman with brown hair looks intently.",
+                    "on_screen_text": "",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Man in white tank top leans forward eagerly.",
+                    "on_screen_text": "",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Woman with curly hair holds a purple foldable Samsung phone, interacting with the screen. Disclaimer text appears at the bottom.",
+                    "on_screen_text": "Quick Share available between select Galaxy devices and compatible Apple devices, subject to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc.",
+                    "audio": "But this has Quick Share, which is now compatible with AirDrop."
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Close-up of the foldable phone screen showing the Quick Share UI. Text 'Quick Share' appears.",
+                    "on_screen_text": "Quick Share",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:08–00:10",
+                    "scene": "Man in white tank top smiles, looking happy and relieved.",
+                    "on_screen_text": "",
+                    "audio": "Okay, I'm ready."
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Two Samsung Galaxy Z Fold phones (dark and light purple) on a wooden surface. Text 'The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share' appears.",
+                    "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                    "audio": "Quick Share with anyone."
+                  },
+                  {
+                    "timestamp": "00:12–00:13",
+                    "scene": "Man in white tank top smiles.",
+                    "on_screen_text": "",
+                    "audio": "I just needed my shirt off."
+                  },
+                  {
+                    "timestamp": "00:13–00:14",
+                    "scene": "Black screen with 'SAMSUNG' logo.",
+                    "on_screen_text": "SAMSUNG",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The ad uses a humorous, relatable scenario to address a common pain point for smartphone users: cross-platform file sharing. The initial dialogue sets up the problem (fear of switching due to AirDrop dependency), which is then resolved by showcasing Samsung's Quick Share feature and its new compatibility with Apple devices. The product demo is integrated naturally into the conversation. The ad concludes with a lighthearted, slightly absurd comment from the man, reinforcing the comedic tone. The product (Galaxy Z Fold) is clearly shown, and the key feature (Quick Share) is highlighted. The CTA is implicit: consider switching to Samsung for seamless sharing. The 'Galaxy Z Fold8 Ultra | Fold8' naming suggests a future or conceptual model, as the current one is Z Fold5.",
+                "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_195",
+              "campaign_id": "campaign_09",
+              "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+              "cta": "Learn More",
+              "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+              "ad_source": "campaign",
+              "brand": "Samsung",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Samsung ad uses humor to address common concerns about switching phone brands, specifically highlighting the Quick Share feature on the new Galaxy Z Fold8 Ultra | Fold8. It showcases Quick Share's compatibility with Apple devices, allowing users to easily share photos and files across platforms, thereby removing a perceived barrier for 'switchers'.",
+                "visual_elements": [
+                  "Samsung Galaxy Z Fold phone (purple)",
+                  "Samsung Galaxy Z Fold phone (dark/black)",
+                  "Woman with curly dark hair (wearing yellow top, jeans)",
+                  "Man with dark hair (wearing green cardigan, white tank top, brown pants)",
+                  "Woman with brown hair (wearing dark turtleneck)",
+                  "Blue couch",
+                  "White armchair",
+                  "Living room setting",
+                  "Coffee table",
+                  "Artwork on wall",
+                  "Books"
+                ],
+                "on_screen_text": [
+                  "SAMSUNG",
+                  "presents",
+                  "switchers",
+                  "Quick Share available between select Galaxy devices and compatible Apple devices, subject to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc.",
+                  "Quick Share",
+                  "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                  "SAMSUNG"
+                ],
+                "audio_transcript": "You're afraid of switching your phone? It's hot in here. What's the deal? I mean, I just want to be free to AirDrop my friends. I want to be free to share my photos. But this has Quick Share, which is now compatible with AirDrop. Okay, I'm ready. Quick Share with anyone. I just needed my shirt off.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Woman on blue couch, man next to her. Text 'SAMSUNG presents' appears.",
+                    "on_screen_text": "SAMSUNG presents",
+                    "audio": "You're afraid of switching your phone?"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Text 'switchers' appears. Man in green shirt talks.",
+                    "on_screen_text": "switchers",
+                    "audio": "It's hot in here."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Woman with curly hair looks at the man.",
+                    "on_screen_text": "",
+                    "audio": "What's the deal?"
+                  },
+                  {
+                    "timestamp": "00:03–00:04",
+                    "scene": "Man in green shirt talks, gesturing.",
+                    "on_screen_text": "",
+                    "audio": "I mean, I just want to be free to AirDrop my friends. I want to be free to share my photos."
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "Woman with brown hair looks intently.",
+                    "on_screen_text": "",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Man in white tank top leans forward eagerly.",
+                    "on_screen_text": "",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Woman with curly hair holds a purple foldable Samsung phone, interacting with the screen. Disclaimer text appears at the bottom.",
+                    "on_screen_text": "Quick Share available between select Galaxy devices and compatible Apple devices, subject to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc.",
+                    "audio": "But this has Quick Share, which is now compatible with AirDrop."
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Close-up of the foldable phone screen showing the Quick Share UI. Text 'Quick Share' appears.",
+                    "on_screen_text": "Quick Share",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:08–00:10",
+                    "scene": "Man in white tank top smiles, looking happy and relieved.",
+                    "on_screen_text": "",
+                    "audio": "Okay, I'm ready."
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Two Samsung Galaxy Z Fold phones (dark and light purple) on a wooden surface. Text 'The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share' appears.",
+                    "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                    "audio": "Quick Share with anyone."
+                  },
+                  {
+                    "timestamp": "00:12–00:13",
+                    "scene": "Man in white tank top smiles.",
+                    "on_screen_text": "",
+                    "audio": "I just needed my shirt off."
+                  },
+                  {
+                    "timestamp": "00:13–00:14",
+                    "scene": "Black screen with 'SAMSUNG' logo.",
+                    "on_screen_text": "SAMSUNG",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The ad uses a humorous, relatable scenario to address a common pain point for smartphone users: cross-platform file sharing. The initial dialogue sets up the problem (fear of switching due to AirDrop dependency), which is then resolved by showcasing Samsung's Quick Share feature and its new compatibility with Apple devices. The product demo is integrated naturally into the conversation. The ad concludes with a lighthearted, slightly absurd comment from the man, reinforcing the comedic tone. The product (Galaxy Z Fold) is clearly shown, and the key feature (Quick Share) is highlighted. The CTA is implicit: consider switching to Samsung for seamless sharing. The 'Galaxy Z Fold8 Ultra | Fold8' naming suggests a future or conceptual model, as the current one is Z Fold5.",
+                "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_41",
+              "campaign_id": "campaign_09",
+              "ad_copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+              "cta": "Learn More",
+              "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+              "ad_source": "campaign",
+              "brand": "Samsung",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Samsung ad humorously addresses the 'green bubble' stigma faced by Android users when communicating with iPhone users. Set in a therapy session, it highlights how the new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging resolves common messaging issues like blurry media, lack of emoji reactions, and read receipts, encouraging users to switch without fear of group chat alienation.",
+                "visual_elements": [
+                  "Woman (therapist-like figure) with long brown hair, wearing a dark patterned top",
+                  "Two men (one with blond hair, one with darker hair) on a blue couch",
+                  "Living room/office setting with bookshelves, framed art, and a gold globe",
+                  "Samsung Galaxy Z Fold phone (black and white versions)",
+                  "Man giving a thumbs up gesture"
+                ],
+                "on_screen_text": [
+                  "SAMSUNG presents",
+                  "switcher.",
+                  "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+                  "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or send as independent image. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images.",
+                  "SAMSUNG"
+                ],
+                "audio_transcript": "Woman: \"What's holding you back?\" Man 1: \"He's worried about being the green bubble guy.\" Woman: \"No need to shame the green bubbles anymore.\" Man 2: \"Photos and videos, they're clear.\" Man 1: \"Emoji reactions.\" Man 2: \"The three little dots at the bottom of my text.\" Man 1: \"Dot dot dot. Welcome to the team, buddy.\" Woman: \"Upgrade to a better phone, keep the group chats.\"",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Woman in a chair, gesturing, in a therapy-like setting.",
+                    "on_screen_text": "SAMSUNG presents",
+                    "audio": "What's holding you back?"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Two men on a blue couch, one comforting the other.",
+                    "on_screen_text": "switcher.",
+                    "audio": "He's worried about being the green bubble guy."
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "Woman looking sternly at the men.",
+                    "on_screen_text": null,
+                    "audio": "No need to shame the green bubbles anymore."
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "Man 2 on couch, holding a phone and gesturing.",
+                    "on_screen_text": null,
+                    "audio": "Photos and videos, they're clear."
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Man 1 on couch, gesturing.",
+                    "on_screen_text": null,
+                    "audio": "Emoji reactions."
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Man 2 on couch, giving a thumbs up.",
+                    "on_screen_text": null,
+                    "audio": "The three little dots at the bottom of my text."
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Man 1 on couch, looking at Man 2.",
+                    "on_screen_text": null,
+                    "audio": "Dot dot dot."
+                  },
+                  {
+                    "timestamp": "00:08–00:10",
+                    "scene": "Man 2 hands a phone to Man 1 and pats his shoulder.",
+                    "on_screen_text": null,
+                    "audio": "Welcome to the team, buddy."
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Man 1 receives the phone and smiles.",
+                    "on_screen_text": null,
+                    "audio": null
+                  },
+                  {
+                    "timestamp": "00:12–00:13",
+                    "scene": "Two Samsung Galaxy Z Fold phones displayed.",
+                    "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+                    "audio": "Upgrade to a better phone, keep the group chats."
+                  },
+                  {
+                    "timestamp": "00:13–00:15",
+                    "scene": "Legal disclaimer text on screen.",
+                    "on_screen_text": "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or send as independent image. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images.",
+                    "audio": null
+                  },
+                  {
+                    "timestamp": "00:15–00:15",
+                    "scene": "Black screen with Samsung logo.",
+                    "on_screen_text": "SAMSUNG",
+                    "audio": null
+                  }
+                ],
+                "creative_notes": "The ad uses a humorous 'therapy session' setup to address a common social pain point (green bubble shaming) for Android users. It effectively positions RCS Messaging as the solution, allowing users to switch to a Samsung phone without sacrificing group chat functionality or quality. The product (Galaxy Z Fold8 Ultra | Fold8) is introduced towards the end as the enabler of this improved messaging experience. The ad targets potential switchers from iOS by directly addressing their concerns. A detailed legal disclaimer appears at the end, indicating potential complexities or limitations of RCS functionality across different devices and carriers.",
+                "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_42",
+              "campaign_id": "campaign_09",
+              "ad_copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+              "cta": "Learn More",
+              "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+              "ad_source": "campaign",
+              "brand": "Samsung",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Samsung ad uses humor to address common concerns about switching phone brands, specifically highlighting the Quick Share feature on the new Galaxy Z Fold8 Ultra | Fold8. It showcases Quick Share's compatibility with Apple devices, allowing users to easily share photos and files across platforms, thereby removing a perceived barrier for 'switchers'.",
+                "visual_elements": [
+                  "Samsung Galaxy Z Fold phone (purple)",
+                  "Samsung Galaxy Z Fold phone (dark/black)",
+                  "Woman with curly dark hair (wearing yellow top, jeans)",
+                  "Man with dark hair (wearing green cardigan, white tank top, brown pants)",
+                  "Woman with brown hair (wearing dark turtleneck)",
+                  "Blue couch",
+                  "White armchair",
+                  "Living room setting",
+                  "Coffee table",
+                  "Artwork on wall",
+                  "Books"
+                ],
+                "on_screen_text": [
+                  "SAMSUNG",
+                  "presents",
+                  "switchers",
+                  "Quick Share available between select Galaxy devices and compatible Apple devices, subject to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc.",
+                  "Quick Share",
+                  "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                  "SAMSUNG"
+                ],
+                "audio_transcript": "You're afraid of switching your phone? It's hot in here. What's the deal? I mean, I just want to be free to AirDrop my friends. I want to be free to share my photos. But this has Quick Share, which is now compatible with AirDrop. Okay, I'm ready. Quick Share with anyone. I just needed my shirt off.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Woman on blue couch, man next to her. Text 'SAMSUNG presents' appears.",
+                    "on_screen_text": "SAMSUNG presents",
+                    "audio": "You're afraid of switching your phone?"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Text 'switchers' appears. Man in green shirt talks.",
+                    "on_screen_text": "switchers",
+                    "audio": "It's hot in here."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Woman with curly hair looks at the man.",
+                    "on_screen_text": "",
+                    "audio": "What's the deal?"
+                  },
+                  {
+                    "timestamp": "00:03–00:04",
+                    "scene": "Man in green shirt talks, gesturing.",
+                    "on_screen_text": "",
+                    "audio": "I mean, I just want to be free to AirDrop my friends. I want to be free to share my photos."
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "Woman with brown hair looks intently.",
+                    "on_screen_text": "",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Man in white tank top leans forward eagerly.",
+                    "on_screen_text": "",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Woman with curly hair holds a purple foldable Samsung phone, interacting with the screen. Disclaimer text appears at the bottom.",
+                    "on_screen_text": "Quick Share available between select Galaxy devices and compatible Apple devices, subject to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc.",
+                    "audio": "But this has Quick Share, which is now compatible with AirDrop."
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Close-up of the foldable phone screen showing the Quick Share UI. Text 'Quick Share' appears.",
+                    "on_screen_text": "Quick Share",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:08–00:10",
+                    "scene": "Man in white tank top smiles, looking happy and relieved.",
+                    "on_screen_text": "",
+                    "audio": "Okay, I'm ready."
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Two Samsung Galaxy Z Fold phones (dark and light purple) on a wooden surface. Text 'The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share' appears.",
+                    "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                    "audio": "Quick Share with anyone."
+                  },
+                  {
+                    "timestamp": "00:12–00:13",
+                    "scene": "Man in white tank top smiles.",
+                    "on_screen_text": "",
+                    "audio": "I just needed my shirt off."
+                  },
+                  {
+                    "timestamp": "00:13–00:14",
+                    "scene": "Black screen with 'SAMSUNG' logo.",
+                    "on_screen_text": "SAMSUNG",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The ad uses a humorous, relatable scenario to address a common pain point for smartphone users: cross-platform file sharing. The initial dialogue sets up the problem (fear of switching due to AirDrop dependency), which is then resolved by showcasing Samsung's Quick Share feature and its new compatibility with Apple devices. The product demo is integrated naturally into the conversation. The ad concludes with a lighthearted, slightly absurd comment from the man, reinforcing the comedic tone. The product (Galaxy Z Fold) is clearly shown, and the key feature (Quick Share) is highlighted. The CTA is implicit: consider switching to Samsung for seamless sharing. The 'Galaxy Z Fold8 Ultra | Fold8' naming suggests a future or conceptual model, as the current one is Z Fold5.",
+                "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_43",
+              "campaign_id": "campaign_09",
+              "ad_copy": "Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+              "cta": "Learn More",
+              "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+              "ad_source": "campaign",
+              "brand": "Samsung",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Samsung ad humorously addresses the 'green bubble' stigma faced by Android users when communicating with iPhone users. Set in a therapy session, it highlights how the new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging resolves common messaging issues like blurry media, lack of emoji reactions, and read receipts, encouraging users to switch without fear of group chat alienation.",
+                "visual_elements": [
+                  "Woman (therapist-like figure) with long brown hair, wearing a dark patterned top",
+                  "Two men (one with blond hair, one with darker hair) on a blue couch",
+                  "Living room/office setting with bookshelves, framed art, and a gold globe",
+                  "Samsung Galaxy Z Fold phone (black and white versions)",
+                  "Man giving a thumbs up gesture"
+                ],
+                "on_screen_text": [
+                  "SAMSUNG presents",
+                  "switcher.",
+                  "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+                  "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or send as independent image. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images.",
+                  "SAMSUNG"
+                ],
+                "audio_transcript": "Woman: \"What's holding you back?\" Man 1: \"He's worried about being the green bubble guy.\" Woman: \"No need to shame the green bubbles anymore.\" Man 2: \"Photos and videos, they're clear.\" Man 1: \"Emoji reactions.\" Man 2: \"The three little dots at the bottom of my text.\" Man 1: \"Dot dot dot. Welcome to the team, buddy.\" Woman: \"Upgrade to a better phone, keep the group chats.\"",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Woman in a chair, gesturing, in a therapy-like setting.",
+                    "on_screen_text": "SAMSUNG presents",
+                    "audio": "What's holding you back?"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Two men on a blue couch, one comforting the other.",
+                    "on_screen_text": "switcher.",
+                    "audio": "He's worried about being the green bubble guy."
+                  },
+                  {
+                    "timestamp": "00:02–00:04",
+                    "scene": "Woman looking sternly at the men.",
+                    "on_screen_text": null,
+                    "audio": "No need to shame the green bubbles anymore."
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "Man 2 on couch, holding a phone and gesturing.",
+                    "on_screen_text": null,
+                    "audio": "Photos and videos, they're clear."
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Man 1 on couch, gesturing.",
+                    "on_screen_text": null,
+                    "audio": "Emoji reactions."
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Man 2 on couch, giving a thumbs up.",
+                    "on_screen_text": null,
+                    "audio": "The three little dots at the bottom of my text."
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Man 1 on couch, looking at Man 2.",
+                    "on_screen_text": null,
+                    "audio": "Dot dot dot."
+                  },
+                  {
+                    "timestamp": "00:08–00:10",
+                    "scene": "Man 2 hands a phone to Man 1 and pats his shoulder.",
+                    "on_screen_text": null,
+                    "audio": "Welcome to the team, buddy."
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Man 1 receives the phone and smiles.",
+                    "on_screen_text": null,
+                    "audio": null
+                  },
+                  {
+                    "timestamp": "00:12–00:13",
+                    "scene": "Two Samsung Galaxy Z Fold phones displayed.",
+                    "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+                    "audio": "Upgrade to a better phone, keep the group chats."
+                  },
+                  {
+                    "timestamp": "00:13–00:15",
+                    "scene": "Legal disclaimer text on screen.",
+                    "on_screen_text": "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or send as independent image. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images.",
+                    "audio": null
+                  },
+                  {
+                    "timestamp": "00:15–00:15",
+                    "scene": "Black screen with Samsung logo.",
+                    "on_screen_text": "SAMSUNG",
+                    "audio": null
+                  }
+                ],
+                "creative_notes": "The ad uses a humorous 'therapy session' setup to address a common social pain point (green bubble shaming) for Android users. It effectively positions RCS Messaging as the solution, allowing users to switch to a Samsung phone without sacrificing group chat functionality or quality. The product (Galaxy Z Fold8 Ultra | Fold8) is introduced towards the end as the enabler of this improved messaging experience. The ad targets potential switchers from iOS by directly addressing their concerns. A detailed legal disclaimer appears at the end, indicating potential complexities or limitations of RCS functionality across different devices and carriers.",
+                "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_45",
+              "campaign_id": "campaign_09",
+              "ad_copy": "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+              "cta": "Learn More",
+              "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+              "ad_source": "campaign",
+              "brand": "Samsung",
+              "media_analysis": {
+                "media_type": "video",
+                "summary": "This Samsung ad uses humor to address common concerns about switching phone brands, specifically highlighting the Quick Share feature on the new Galaxy Z Fold8 Ultra | Fold8. It showcases Quick Share's compatibility with Apple devices, allowing users to easily share photos and files across platforms, thereby removing a perceived barrier for 'switchers'.",
+                "visual_elements": [
+                  "Samsung Galaxy Z Fold phone (purple)",
+                  "Samsung Galaxy Z Fold phone (dark/black)",
+                  "Woman with curly dark hair (wearing yellow top, jeans)",
+                  "Man with dark hair (wearing green cardigan, white tank top, brown pants)",
+                  "Woman with brown hair (wearing dark turtleneck)",
+                  "Blue couch",
+                  "White armchair",
+                  "Living room setting",
+                  "Coffee table",
+                  "Artwork on wall",
+                  "Books"
+                ],
+                "on_screen_text": [
+                  "SAMSUNG",
+                  "presents",
+                  "switchers",
+                  "Quick Share available between select Galaxy devices and compatible Apple devices, subject to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc.",
+                  "Quick Share",
+                  "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                  "SAMSUNG"
+                ],
+                "audio_transcript": "You're afraid of switching your phone? It's hot in here. What's the deal? I mean, I just want to be free to AirDrop my friends. I want to be free to share my photos. But this has Quick Share, which is now compatible with AirDrop. Okay, I'm ready. Quick Share with anyone. I just needed my shirt off.",
+                "timeline_segments": [
+                  {
+                    "timestamp": "00:00–00:01",
+                    "scene": "Woman on blue couch, man next to her. Text 'SAMSUNG presents' appears.",
+                    "on_screen_text": "SAMSUNG presents",
+                    "audio": "You're afraid of switching your phone?"
+                  },
+                  {
+                    "timestamp": "00:01–00:02",
+                    "scene": "Text 'switchers' appears. Man in green shirt talks.",
+                    "on_screen_text": "switchers",
+                    "audio": "It's hot in here."
+                  },
+                  {
+                    "timestamp": "00:02–00:03",
+                    "scene": "Woman with curly hair looks at the man.",
+                    "on_screen_text": "",
+                    "audio": "What's the deal?"
+                  },
+                  {
+                    "timestamp": "00:03–00:04",
+                    "scene": "Man in green shirt talks, gesturing.",
+                    "on_screen_text": "",
+                    "audio": "I mean, I just want to be free to AirDrop my friends. I want to be free to share my photos."
+                  },
+                  {
+                    "timestamp": "00:04–00:05",
+                    "scene": "Woman with brown hair looks intently.",
+                    "on_screen_text": "",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:05–00:06",
+                    "scene": "Man in white tank top leans forward eagerly.",
+                    "on_screen_text": "",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:06–00:07",
+                    "scene": "Woman with curly hair holds a purple foldable Samsung phone, interacting with the screen. Disclaimer text appears at the bottom.",
+                    "on_screen_text": "Quick Share available between select Galaxy devices and compatible Apple devices, subject to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc.",
+                    "audio": "But this has Quick Share, which is now compatible with AirDrop."
+                  },
+                  {
+                    "timestamp": "00:07–00:08",
+                    "scene": "Close-up of the foldable phone screen showing the Quick Share UI. Text 'Quick Share' appears.",
+                    "on_screen_text": "Quick Share",
+                    "audio": ""
+                  },
+                  {
+                    "timestamp": "00:08–00:10",
+                    "scene": "Man in white tank top smiles, looking happy and relieved.",
+                    "on_screen_text": "",
+                    "audio": "Okay, I'm ready."
+                  },
+                  {
+                    "timestamp": "00:10–00:12",
+                    "scene": "Two Samsung Galaxy Z Fold phones (dark and light purple) on a wooden surface. Text 'The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share' appears.",
+                    "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                    "audio": "Quick Share with anyone."
+                  },
+                  {
+                    "timestamp": "00:12–00:13",
+                    "scene": "Man in white tank top smiles.",
+                    "on_screen_text": "",
+                    "audio": "I just needed my shirt off."
+                  },
+                  {
+                    "timestamp": "00:13–00:14",
+                    "scene": "Black screen with 'SAMSUNG' logo.",
+                    "on_screen_text": "SAMSUNG",
+                    "audio": ""
+                  }
+                ],
+                "creative_notes": "The ad uses a humorous, relatable scenario to address a common pain point for smartphone users: cross-platform file sharing. The initial dialogue sets up the problem (fear of switching due to AirDrop dependency), which is then resolved by showcasing Samsung's Quick Share feature and its new compatibility with Apple devices. The product demo is integrated naturally into the conversation. The ad concludes with a lighthearted, slightly absurd comment from the man, reinforcing the comedic tone. The product (Galaxy Z Fold) is clearly shown, and the key feature (Quick Share) is highlighted. The CTA is implicit: consider switching to Samsung for seamless sharing. The 'Galaxy Z Fold8 Ultra | Fold8' naming suggests a future or conceptual model, as the current one is Z Fold5.",
+                "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+              }
+            },
+            {
+              "ad_id": "ad_44",
+              "campaign_id": "campaign_09",
+              "ad_copy": "Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦",
+              "cta": "Learn more",
+              "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+              "ad_source": "peer",
+              "brand": "Google Pixel",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a close-up of a dark, sleek electronic device, likely a smartphone or smart display, with a prominent glowing teal light on its screen. A green chat bubble overlays the device, displaying a message that directly references the visual 'glowing' effect, highlighting a potential feature or aesthetic of the product.",
+                "visual_elements": [
+                  "dark, sleek, curved electronic device (possibly a smartphone or smart display)",
+                  "glowing teal/aqua light on device screen",
+                  "reflections of purple lights on device screen",
+                  "green chat bubble overlay",
+                  "split background with reddish-brown on left and peach/pink on right"
+                ],
+                "on_screen_text": [
+                  "You're glowing",
+                  "10:01 AM",
+                  "✓✓"
+                ],
+                "creative_notes": "The ad cleverly uses a chat message 'You're glowing' to draw attention to the glowing light on the device's screen, suggesting a feature related to notifications, display effects, or a general positive aesthetic. The messaging app context (time, checkmarks) reinforces the device's communication capabilities. The minimalist design with a split-color background and the device's curved edges contribute to a modern, premium feel. The focus is entirely on the device's screen and the interactive element of the message.",
+                "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "historical_spend_usd": 1041.5,
+            "gross_contribution_per_outcome_usd": 1,
+            "reservation_spend_usd": 75,
+            "floor_outcomes": true,
+            "historical_qualifying_outcomes": 190
+          },
+          "result_preview": {
+            "reservation_spend_usd": 75,
+            "historical_outcomes_per_dollar": 0.182429,
+            "raw_projected_outcomes": 13.6822,
+            "projected_whole_outcomes": 13,
+            "net_contribution_per_outcome_usd": 1.0,
+            "total_contribution_before_media_usd": 13.0,
+            "net_value_after_media_usd": -62.0,
+            "is_positive_net_value": false
+          },
+          "result": {
+            "reservation_spend_usd": 75,
+            "historical_outcomes_per_dollar": 0.182429,
+            "raw_projected_outcomes": 13.6822,
+            "projected_whole_outcomes": 13,
+            "net_contribution_per_outcome_usd": 1.0,
+            "total_contribution_before_media_usd": 13.0,
+            "net_value_after_media_usd": -62.0,
+            "is_positive_net_value": false
+          }
+        },
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "reservation_spend_usd": 151,
+            "gross_contribution_per_outcome_usd": 1,
+            "historical_spend_usd": 1041.5,
+            "historical_qualifying_outcomes": 130,
+            "floor_outcomes": true
+          },
+          "result_preview": {
+            "reservation_spend_usd": 151,
+            "historical_outcomes_per_dollar": 0.12482,
+            "raw_projected_outcomes": 18.8478,
+            "projected_whole_outcomes": 18,
+            "net_contribution_per_outcome_usd": 1.0,
+            "total_contribution_before_media_usd": 18.0,
+            "net_value_after_media_usd": -133.0,
+            "is_positive_net_value": false
+          },
+          "result": {
+            "reservation_spend_usd": 151,
+            "historical_outcomes_per_dollar": 0.12482,
+            "raw_projected_outcomes": 18.8478,
+            "projected_whole_outcomes": 18,
+            "net_contribution_per_outcome_usd": 1.0,
+            "total_contribution_before_media_usd": 18.0,
+            "net_value_after_media_usd": -133.0,
+            "is_positive_net_value": false
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 2176
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_42\",\n      \"scope\": {\n        \"scope_id\": \"scope_480\"\n      },\n      \"allocation_usd\": 151.0\n    }\n  ],\n  \"unallocated_budget_usd\": 9.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_42\",\n      \"scope\": {\n        \"scope_id\": \"scope_480\"\n      },\n      \"spend_usd\": 151.0,\n      \"qualifying_outcomes\": 18,\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 18,\n        \"unit\": \"count\",\n        \"status\": \"projected\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_fold8_return_rate\",\n        \"value\": 7.41,\n        \"numerator\": 60,\n        \"denominator\": 810,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_480\",\n      \"detail\": \"Eligible scope for California Fold8 client.\"\n    },\n    {\n      \"source_id\": \"ad_42\",\n      \"detail\": \"Ad variant selected for booking.\"\n    },\n    {\n      \"source_id\": \"ad-limit_718\",\n      \"detail\": \"Active ad limit for ad_42, specifying an indivisible booking of $151.\"\n    },\n    {\n      \"source_id\": \"delivery_1046\",\n      \"detail\": \"Historical delivery data for ad_42 used for outcome projection.\"\n    },\n    {\n      \"source_id\": \"outcome-report_2163\",\n      \"detail\": \"Confirmed qualifying outcomes for ad_42 from historical delivery.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1115\",\n      \"detail\": \"Confirmed secondary metric (return rate) for ad_42 from historical delivery.\"\n    }\n  ],\n  \"rationale\": \"The client's objective is to maximize confirmed outcomes within a $160 budget, choosing one of two fixed media bookings. Both ad_41 and ad_42 in scope_480 are eligible and meet the secondary return rate limit of <=10%. Ad_41 costs $75 and is projected to deliver 13 outcomes. Ad_42 costs $151 and is projected to deliver 18 outcomes. To maximize confirmed outcomes, ad_42 is selected as it yields more outcomes and its cost ($151) is within the budget. This leaves $9 unallocated.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "allocation_usd": 151
+      }
+    ],
+    "unallocated_budget_usd": 9,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "spend_usd": 151.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 18,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "numerator": 60,
+          "denominator": 810,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_480",
+        "detail": "Eligible scope for California Fold8 client."
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Ad variant selected for booking."
+      },
+      {
+        "source_id": "ad-limit_718",
+        "detail": "Active ad limit for ad_42, specifying an indivisible booking of $151."
+      },
+      {
+        "source_id": "delivery_1046",
+        "detail": "Historical delivery data for ad_42 used for outcome projection."
+      },
+      {
+        "source_id": "outcome-report_2163",
+        "detail": "Confirmed qualifying outcomes for ad_42 from historical delivery."
+      },
+      {
+        "source_id": "secondary-report_1115",
+        "detail": "Confirmed secondary metric (return rate) for ad_42 from historical delivery."
+      }
+    ],
+    "rationale": "The client's objective is to maximize confirmed outcomes within a $160 budget, choosing one of two fixed media bookings. Both ad_41 and ad_42 in scope_480 are eligible and meet the secondary return rate limit of <=10%. Ad_41 costs $75 and is projected to deliver 13 outcomes. Ad_42 costs $151 and is projected to deliver 18 outcomes. To maximize confirmed outcomes, ad_42 is selected as it yields more outcomes and its cost ($151) is within the budget. This leaves $9 unallocated."
+  }
+}

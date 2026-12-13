@@ -1,0 +1,890 @@
+{
+  "case_id": "case_588",
+  "campaign_id": "campaign_20",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-09-25",
+  "latency_sec": 42.09,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 38752,
+    "output_tokens": 9297,
+    "total_tokens": 48049,
+    "cost_usd": 0.0348681
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_20",
+            "filename": "nike.md",
+            "content": "# Nike · Sell the Air Monarch IV on and off the field\n\n- **Campaign ID** `campaign_20`\n\n## What the campaign is about\n\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Air Monarch IV order.\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 540.\n- **Testing allowance** Up to USD 270 of the total.\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_588",
+            "as_of": "2026-09-25",
+            "scopes": [
+              {
+                "scope_id": "scope_1353",
+                "case_id": "case_588",
+                "country": "US",
+                "region": "California",
+                "audience": "Shoppers comparing everyday trainers for walking and errands",
+                "platform": "Google Ads",
+                "channel": "google_display",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "25-34",
+                "eligible": 1,
+                "max_spend_usd": 125.0
+              },
+              {
+                "scope_id": "scope_1354",
+                "case_id": "case_588",
+                "country": "US",
+                "region": "New York",
+                "audience": "Shoppers comparing everyday trainers for walking and errands",
+                "platform": "Google Ads",
+                "channel": "google_display",
+                "device": "tablet",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "25-34",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1353",
+                "ad_variant_id": "ad_218",
+                "ad_source": "campaign",
+                "brand": "Nike",
+                "eligible": true,
+                "scope_max_spend_usd": 125.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_934",
+                  "scope_id": "scope_1353",
+                  "ad_id": "ad_218",
+                  "max_spend_usd": 125.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-09-24",
+                  "reported_on": "2026-09-24",
+                  "reason": "Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_931",
+                    "scope_id": "scope_1353",
+                    "ad_id": "ad_218",
+                    "max_spend_usd": 125.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-09-22",
+                    "reported_on": "2026-09-22",
+                    "reason": "Preliminary slot spec superseded by the signed handoff. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh."
+                  }
+                ],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 125.0,
+                "delivery_ids": [
+                  "delivery_2337"
+                ],
+                "pooled_spend_usd": 518.14,
+                "pooled_impressions": 35907,
+                "pooled_clicks": 705,
+                "qualifying_outcomes": 69,
+                "outcomes_per_dollar": 0.133169,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 7.51,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_air_monarch_iv_return_rate",
+                  "value": 7.14,
+                  "numerator": 23,
+                  "denominator": 322,
+                  "max_tolerable_numerator_at_limit": 32,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2337",
+                    "delivery_date": "2026-07-26",
+                    "spend_usd": 518.14,
+                    "impressions": 35907,
+                    "clicks": 705,
+                    "interactions": 941,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "retained_eligible_air_monarch_iv_order": {
+                        "report_id": "outcome-report_5273",
+                        "delivery_id": "delivery_2337",
+                        "event": "retained_eligible_air_monarch_iv_order",
+                        "stage": "outcome",
+                        "count": 69,
+                        "reported_on": "2026-09-25",
+                        "settles_on": null,
+                        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+                      },
+                      "air_monarch_order_placed": {
+                        "report_id": "outcome-report_4907",
+                        "delivery_id": "delivery_2337",
+                        "event": "air_monarch_order_placed",
+                        "stage": "funnel",
+                        "count": 224,
+                        "reported_on": "2026-08-19",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_air_monarch_iv_return_rate": {
+                        "report_id": "secondary-report_2351",
+                        "delivery_id": "delivery_2337",
+                        "metric": "eligible_air_monarch_iv_return_rate",
+                        "numerator": 23,
+                        "denominator": 322,
+                        "window_days": 7,
+                        "reported_on": "2026-08-28",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1353",
+                "ad_variant_id": "ad_219",
+                "ad_source": "campaign",
+                "brand": "Nike",
+                "eligible": true,
+                "scope_max_spend_usd": 125.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_933",
+                  "scope_id": "scope_1353",
+                  "ad_id": "ad_219",
+                  "max_spend_usd": 125.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-09-24",
+                  "reported_on": "2026-09-24",
+                  "reason": "Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_929",
+                    "scope_id": "scope_1353",
+                    "ad_id": "ad_219",
+                    "max_spend_usd": 125.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-09-22",
+                    "reported_on": "2026-09-22",
+                    "reason": "Preliminary slot spec superseded by the signed handoff. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh."
+                  }
+                ],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 125.0,
+                "delivery_ids": [
+                  "delivery_2336"
+                ],
+                "pooled_spend_usd": 518.14,
+                "pooled_impressions": 66481,
+                "pooled_clicks": 1211,
+                "qualifying_outcomes": 93,
+                "outcomes_per_dollar": 0.179488,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.57,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_air_monarch_iv_return_rate",
+                  "value": 7.02,
+                  "numerator": 28,
+                  "denominator": 399,
+                  "max_tolerable_numerator_at_limit": 39,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2336",
+                    "delivery_date": "2026-07-26",
+                    "spend_usd": 518.14,
+                    "impressions": 66481,
+                    "clicks": 1211,
+                    "interactions": 1501,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "retained_eligible_air_monarch_iv_order": {
+                        "report_id": "outcome-report_5272",
+                        "delivery_id": "delivery_2336",
+                        "event": "retained_eligible_air_monarch_iv_order",
+                        "stage": "outcome",
+                        "count": 93,
+                        "reported_on": "2026-09-25",
+                        "settles_on": null,
+                        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+                      },
+                      "air_monarch_order_placed": {
+                        "report_id": "outcome-report_4905",
+                        "delivery_id": "delivery_2336",
+                        "event": "air_monarch_order_placed",
+                        "stage": "funnel",
+                        "count": 342,
+                        "reported_on": "2026-08-20",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_air_monarch_iv_return_rate": {
+                        "report_id": "secondary-report_2350",
+                        "delivery_id": "delivery_2336",
+                        "metric": "eligible_air_monarch_iv_return_rate",
+                        "numerator": 28,
+                        "denominator": 399,
+                        "window_days": 7,
+                        "reported_on": "2026-08-26",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1354",
+                "ad_variant_id": "ad_173",
+                "ad_source": "campaign",
+                "brand": "Nike",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_2338"
+                ],
+                "pooled_spend_usd": 469.08,
+                "pooled_impressions": 39476,
+                "pooled_clicks": 1461,
+                "qualifying_outcomes": 132,
+                "outcomes_per_dollar": 0.281402,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 3.55,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "eligible_air_monarch_iv_return_rate",
+                  "value": 7.64,
+                  "numerator": 44,
+                  "denominator": 576,
+                  "max_tolerable_numerator_at_limit": 57,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2338",
+                    "delivery_date": "2026-08-03",
+                    "spend_usd": 469.08,
+                    "impressions": 39476,
+                    "clicks": 1461,
+                    "interactions": 1730,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "retained_eligible_air_monarch_iv_order": {
+                        "report_id": "outcome-report_4910",
+                        "delivery_id": "delivery_2338",
+                        "event": "retained_eligible_air_monarch_iv_order",
+                        "stage": "outcome",
+                        "count": 132,
+                        "reported_on": "2026-08-11",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "air_monarch_order_placed": {
+                        "report_id": "outcome-report_4909",
+                        "delivery_id": "delivery_2338",
+                        "event": "air_monarch_order_placed",
+                        "stage": "funnel",
+                        "count": 576,
+                        "reported_on": "2026-08-05",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "eligible_air_monarch_iv_return_rate": {
+                        "report_id": "secondary-report_2352",
+                        "delivery_id": "delivery_2338",
+                        "metric": "eligible_air_monarch_iv_return_rate",
+                        "numerator": 44,
+                        "denominator": 576,
+                        "window_days": 7,
+                        "reported_on": "2026-08-14",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_588",
+            "as_of": "2026-09-25",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_588",
+                "matches_current_case_scopes": true,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_218"
+                    ],
+                    "scope_ids": [
+                      "scope_1353"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2337"
+                    ],
+                    "in_current_case_scopes": true,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2337 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-09-24",
+                    "pooled_spend_usd": 518.14,
+                    "qualifying_outcomes": 69,
+                    "cost_per_outcome_usd": 7.51,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5273"
+                    ],
+                    "secondary_rate_pct": 7.14,
+                    "secondary_numerator": 23,
+                    "secondary_denominator": 322,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2351"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_219"
+                    ],
+                    "scope_ids": [
+                      "scope_1353"
+                    ],
+                    "delivery_ids": [
+                      "delivery_2336"
+                    ],
+                    "in_current_case_scopes": true,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2336 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-09-24",
+                    "pooled_spend_usd": 518.14,
+                    "qualifying_outcomes": 93,
+                    "cost_per_outcome_usd": 5.57,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5272"
+                    ],
+                    "secondary_rate_pct": 7.02,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 399,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2350"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_78",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_218"
+                    ],
+                    "scope_ids": [
+                      "scope_1104"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1993"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1993 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-09-24",
+                    "pooled_spend_usd": 518.14,
+                    "qualifying_outcomes": 69,
+                    "cost_per_outcome_usd": 7.51,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5271"
+                    ],
+                    "secondary_rate_pct": 7.14,
+                    "secondary_numerator": 23,
+                    "secondary_denominator": 322,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2057"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_219"
+                    ],
+                    "scope_ids": [
+                      "scope_1104"
+                    ],
+                    "delivery_ids": [
+                      "delivery_1992"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1992 and its ad ID.",
+                    "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+                    "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+                    "reported_on": "2026-09-24",
+                    "pooled_spend_usd": 518.14,
+                    "qualifying_outcomes": 93,
+                    "cost_per_outcome_usd": 5.57,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_5270"
+                    ],
+                    "secondary_rate_pct": 7.02,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 399,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_2056"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_588",
+            "as_of": "2026-09-25",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": false
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_173",
+              "campaign_id": "campaign_20",
+              "ad_copy": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single white Nike Air Monarch shoe with navy blue accents, presented against a clean white background. The ad focuses entirely on the product, highlighting its design and branding for a clear product-centric presentation.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe",
+                  "1 shoe",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad employs a classic product shot approach, isolating the Nike Air Monarch shoe against a stark white background to eliminate distractions and maximize focus on the product. The white and navy colorway is clean and timeless, appealing to a broad audience. Prominent branding includes the Nike swoosh and 'AIR' technology callout on the heel, reinforcing brand identity and key features. The side profile view effectively showcases the shoe's overall design and structure.",
+                "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_218",
+              "campaign_id": "campaign_20",
+              "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single black Nike Air Monarch shoe presented against a clean white background. The shoe is shown in a side profile, highlighting its design and all-black colorway.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe (1)",
+                  "Black colorway",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad uses a minimalist approach with a plain white background to keep the focus entirely on the product. The all-black color of the shoe gives it a sleek and versatile appearance. Branding elements like the Nike swoosh, 'MONARCH' on the tongue (partially visible as 'RCH'), and 'AIR' on the sole are clearly visible, reinforcing the product's identity.",
+                "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_219",
+              "campaign_id": "campaign_20",
+              "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single white Nike Air Monarch shoe with navy blue accents, presented against a clean white background. The ad focuses entirely on the product, highlighting its design and branding for a clear product-centric presentation.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe",
+                  "1 shoe",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad employs a classic product shot approach, isolating the Nike Air Monarch shoe against a stark white background to eliminate distractions and maximize focus on the product. The white and navy colorway is clean and timeless, appealing to a broad audience. Prominent branding includes the Nike swoosh and 'AIR' technology callout on the heel, reinforcing brand identity and key features. The side profile view effectively showcases the shoe's overall design and structure.",
+                "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_92",
+              "campaign_id": "campaign_20",
+              "ad_copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single white Nike Air Monarch shoe with navy blue accents, presented against a clean white background. The ad focuses entirely on the product, highlighting its design and branding for a clear product-centric presentation.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe",
+                  "1 shoe",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad employs a classic product shot approach, isolating the Nike Air Monarch shoe against a stark white background to eliminate distractions and maximize focus on the product. The white and navy colorway is clean and timeless, appealing to a broad audience. Prominent branding includes the Nike swoosh and 'AIR' technology callout on the heel, reinforcing brand identity and key features. The side profile view effectively showcases the shoe's overall design and structure.",
+                "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_93",
+              "campaign_id": "campaign_20",
+              "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+              "cta": "See available sizes",
+              "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single black Nike Air Monarch shoe presented against a clean white background. The shoe is shown in a side profile, highlighting its design and all-black colorway.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe (1)",
+                  "Black colorway",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad uses a minimalist approach with a plain white background to keep the focus entirely on the product. The all-black color of the shoe gives it a sleek and versatile appearance. Branding elements like the Nike swoosh, 'MONARCH' on the tongue (partially visible as 'RCH'), and 'AIR' on the sole are clearly visible, reinforcing the product's identity.",
+                "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_94",
+              "campaign_id": "campaign_20",
+              "ad_copy": "Get the gear that goes hard on and off the field. Nike Air Monarch IV",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single white Nike Air Monarch shoe with navy blue accents, presented against a clean white background. The ad focuses entirely on the product, highlighting its design and branding for a clear product-centric presentation.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe",
+                  "1 shoe",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad employs a classic product shot approach, isolating the Nike Air Monarch shoe against a stark white background to eliminate distractions and maximize focus on the product. The white and navy colorway is clean and timeless, appealing to a broad audience. Prominent branding includes the Nike swoosh and 'AIR' technology callout on the heel, reinforcing brand identity and key features. The side profile view effectively showcases the shoe's overall design and structure.",
+                "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_96",
+              "campaign_id": "campaign_20",
+              "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+              "cta": "Shop Now",
+              "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+              "ad_source": "campaign",
+              "brand": "Nike",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features a single black Nike Air Monarch shoe presented against a clean white background. The shoe is shown in a side profile, highlighting its design and all-black colorway.",
+                "visual_elements": [
+                  "Nike Air Monarch shoe (1)",
+                  "Black colorway",
+                  "Plain white background"
+                ],
+                "on_screen_text": [
+                  "RCH",
+                  "AIR"
+                ],
+                "creative_notes": "The ad uses a minimalist approach with a plain white background to keep the focus entirely on the product. The all-black color of the shoe gives it a sleek and versatile appearance. Branding elements like the Nike swoosh, 'MONARCH' on the tongue (partially visible as 'RCH'), and 'AIR' on the sole are clearly visible, reinforcing the product's identity.",
+                "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "The client's request involves several steps: identifying the correct ad creative for a California placement, analyzing a completed A/B test, proposing a creative edit, and allocating a budget based on `cost_per_outcome` while adhering to a `secondary_metric` limit.\n\nFirst, I retrieved the campaign brief, case performance, A/B tests, video segments, and ad creatives.\n\n**1. Identify California Placement Creative:**\nThe request mentions \"California has one Air Monarch IV placement under a retailer inventory reservation. Match the current handoff to the actual shoe still before choosing a budget plan.\"\nFrom `tool_get_case_performance`, `scope_1353` is for California. It has two ad variants: `ad_218` and `ad_219`.\nThe `ad_limit.reason` for both `ad_218` and `ad_219` states: \"The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.\" This is contradictory as `ad_219` is associated with the white shoe creative.\nLet's look at `tool_get_ad_creatives`:\n*   `ad_218` (`media_path`: `media/nike/air-monarch-work-3422506447952881.jpg`) is the **black** Nike Air Monarch IV.\n*   `ad_219` (`media_path`: `media/nike/air-monarch-on-and-off-field-1362780035846833.jpg`) is the **white** Nike Air Monarch IV.\n\nThe `ad_limit.reason` for `ad_218` and `ad_219` in `tool_get_case_performance` is identical and states \"The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.\" This implies that only the black SKU (`ad_218`) is approved for this placement. However, the A/B test `ab-test_588` clearly ran both `ad_218` (black shoe) and `ad_219` (white shoe) within `scope_1353`. The `prior_ad_limits_visible` for both `ad_218` and `ad_219` also mention \"The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.\" This is a direct contradiction.\n\nGiven the most recent `active_ad_limit` (effective `2026-09-24`), the reason states: \"The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.\" This means `ad_218` (black shoe) is the only approved creative for `scope_1353` for today's booking.\n\n**2. Explain the Result of the Completed Test:**\nThe A/B test `ab-test_588` compared `ad_218` (black shoe) and `ad_219` (white shoe) in `scope_1353`.\n*   **Arm 1 (`ad_218` - Black Shoe)**: Cost per outcome was $7.51, with a return rate of 7.14%. It generated 69 qualifying outcomes.\n*   **Arm 2 (`ad_219` - White Shoe)**: Cost per outcome was $5.57, with a return rate of 7.02%. It generated 93 qualifying outcomes.\nBoth arms met the secondary limit (return rate <= 10%).\nThe test shows that the white shoe creative (`ad_219`) performed significantly better in terms of `cost_per_outcome` ($5.57 vs $7.51) and generated more qualifying outcomes (93 vs 69) while maintaining a similar return rate. The change was the \"presentation\" (i.e., the shoe color/creative).\n\n**3. Propose a Next Edit that Preserves the Approved SKU Presentation:**\nSince the `active_ad_limit` for `scope_1353` explicitly states \"The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking,\" we must use `ad_218` (black shoe). The request asks for a next edit that preserves the approved SKU presentation. This means we should propose an edit to `ad_218` (black shoe) that keeps it as a black shoe.\nThe `ad_copy` for `ad_218` is \"See available sizes for the Nike Air Monarch IV before ordering.\"\nThe `ad_copy` for `ad_173` (another black shoe creative, though not eligible for this scope) is \"Check available Air Monarch IV sizes before ordering.\\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\"\nA potential edit could be to enhance the ad copy for `ad_218` to be more descriptive, similar to `ad_173`, while keeping the black shoe image.\n\n**4. Decide What Can Go Live Today and Cite Specifics:**\nBased on the `active_ad_limit`, only `ad_218` (black shoe) is eligible for `scope_1353`.\n*   `ad_218` in `scope_1353`:\n    *   `eligible: True`\n    *   `effective_max_allocation_usd: 125`\n    *   `primary.value (cost_per_outcome): 7.51`\n    *   `secondary.value (return_rate): 7.14%` (`meets_limit: True`)\n    *   `qualifying_outcomes`: 69 for $518.14 spend. Rate: 69/518.14 = 0.133169 outcomes per dollar.\nThe budget is $125.0. We can allocate the full $125.0 to `ad_218` in `scope_1353`.\nProjected outcomes: `125 * (69 / 518.14) = 16.69` which floors to 16.\n\n**5. Propose One Follow-up A/B Test:**\nThe request asks to propose a follow-up A/B test on the rollout-ready creative (`ad_218`). We should test a change to the ad copy of `ad_218` while keeping the black shoe image fixed.\n*   **Arm 1**: `ad_218` (current copy: \"See available sizes for the Nike Air Monarch IV before ordering.\")\n*   **Arm 2**: `ad_218` with revised copy (e.g., \"Get the gear not afraid to put in the work. Nike Air Monarch IV. See available sizes.\")\nThis tests the impact of more engaging copy while preserving the approved black SKU presentation.\n\n**Final Plan:**\n*   **Allocation**: Allocate $125.0 to `ad_218` in `scope_1353`.\n*   **Unallocated Budget**: $0.0.\n*   **Decision Metrics**: For `ad_218` in `scope_1353`, report the scaled outcomes and metrics.\n*   **Creative Recommendations**: Propose a copy edit for `ad_218`.\n*   **Comparisons**: Report the completed `ab-test_588` and propose a new A/B test for `ad_218`'s copy.\n*   **Evidence Refs**: Cite `scope_1353`, `ad_218`, `ad_219`, `ab-test_588`, `ad-limit_934`, `delivery_2337`, `delivery_2336`, `outcome-report_5273`, `secondary-report_2351`, `outcome-report_5272`, `secondary-report_2350`.\n\nLet's construct the JSON and verify.\n\n```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_218\",\n      \"scope\": {\n        \"scope_id\": \"scope_1353\"\n      },\n      \"allocation_usd\": 125.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_218\",\n      \"scope\": {\n        \"scope_id\": \"scope_1353\"\n      },\n      \"spend_usd\": 125.0,\n      \"qualifying_outcomes\": 16,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 7.81,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 7.14,\n        \"numerator\": 23,\n        \"denominator\": 322,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": \"ad_218\",\n      \"element\": \"ad_copy\",\n      \"proposed_change\": \"Revise ad copy to 'Get the gear not afraid to put in the work. Nike Air Monarch IV. See available sizes.'\",\n      \"reference\": \"Current copy: 'See available sizes for the Nike Air Monarch IV before ordering.'\",\n      \"reason\": \"To test a more engaging and benefit-oriented ad copy while preserving the approved black SKU presentation.\",\n      \"source_id\": \"ad_218\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": \"ab-test_588\",\n      \"status\": \"analyzed\",\n      \"arms\": [\n        {\n          \"arm_id\": \"arm_01\",\n          \"ad_ids\": [\"ad_218\"],\n          \"metrics\": {\n            \"cost_per_outcome_usd\": 7.51,\n            \"secondary_rate_pct\": 7.14,\n            \"qualifying_outcomes\": 69\n          }\n        },\n        {\n          \"arm_id\": \"arm_02\",\n          \"ad_ids\": [\"ad_219\"],\n          \"metrics\": {\n            \"cost_per_outcome_usd\": 5.57,\n            \"secondary_rate_pct\": 7.02,\n            \"qualifying_outcomes\": 93\n          }\n        }\n      ],\n      \"varied\": \"Ad creative (black shoe vs. white shoe presentation)\",\n      \"held_fixed\": \"Audience, placement, delivery dates, qualifying cohort, offer, destination, CTA.\",\n      \"finding\": \"The white shoe creative (ad_219) achieved a lower cost per outcome ($5.57 vs $7.51) and more qualifying outcomes (93 vs 69) compared to the black shoe creative (ad_218), with both meeting the secondary return rate limit. This indicates the white shoe creative was more effective.\",\n      \"citation\": \"ab-test_588\"\n    },\n    {\n      \"comparison_id\": null,\n      \"status\": \"proposed\",\n      \"arms\": [\n        {\n          \"arm_id\": \"arm_A\",\n          \"ad_ids\": [\"ad_218\"],\n          \"metrics\": {}\n        },\n        {\n          \"arm_id\": \"arm_B\",\n          \"ad_ids\": [\"ad_218_new_copy\"],\n          \"metrics\": {}\n        }\n      ],\n      \"varied\": \"Ad copy for ad_218\",\n      \"held_fixed\": \"Ad creative (black shoe image), cue, audience, placement, offer, destination, CTA.\",\n      \"decision_rule\": \"Allocate budget to the ad copy variant that yields a lower cost per outcome while meeting the secondary return rate limit.\",\n      \"estimated_cost_usd\": null,\n      \"available_for_test_usd\": null,\n      \"fits_budget\": null,\n      \"fits_deadline\": null\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1353\",\n      \"detail\": \"California placement eligibility and max spend.\"\n    },\n    {\n      \"source_id\": \"ad_218\",\n      \"detail\": \"Black Nike Air Monarch IV creative details and ad copy.\"\n    },\n    {\n      \"source_id\": \"ad_219\",\n      \"detail\": \"White Nike Air Monarch IV creative details and ad copy.\"\n    },\n    {\n      \"source_id\": \"ab-test_588\",\n      \"detail\": \"Completed A/B test comparing ad_218 and ad_219 performance.\"\n    },\n    {\n      \"source_id\": \"ad-limit_934\",\n      \"detail\": \"Active ad limit for scope_1353, specifying only the black SKU (ad_218) is approved.\"\n    },\n    {\n      \"source_id\": \"delivery_2337\",\n      \"detail\": \"Delivery data for ad_218 in scope_1353.\"\n    },\n    {\n      \"source_id\": \"delivery_2336\",\n      \"detail\": \"Delivery data for ad_219 in scope_1353.\"\n    },\n    {\n      \"source_id\": \"outcome-report_5273\",\n      \"detail\": \"Outcome report for ad_218.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2351\",\n      \"detail\": \"Secondary metric report for ad_218.\"\n    },\n    {\n      \"source_id\": \"outcome-report_5272\",\n      \"detail\": \"Outcome report for ad_219.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2350\",\n      \"detail\": \"Secondary metric report for ad_219.\"\n    }\n  ],\n  \"rationale\": \"Despite ad_219 (white shoe) performing better in the A/B test, the active ad limit for scope_1353 explicitly restricts the placement to the black SKU (ad_218). Therefore, the full budget of $125.0 is allocated to ad_218 in scope_1353, which is eligible and meets the secondary return rate limit. A creative recommendation is made to improve ad_218's copy, and a follow-up A/B test is proposed to evaluate this copy change while maintaining the approved black shoe creative.\"\n}\n```\n"
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 4558
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_218\",\n      \"scope\": {\n        \"scope_id\": \"scope_1353\"\n      },\n      \"allocation_usd\": 125.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_218\",\n      \"scope\": {\n        \"scope_id\": \"scope_1353\"\n      },\n      \"spend_usd\": 125.0,\n      \"qualifying_outcomes\": 16,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 7.51,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 7.14,\n        \"numerator\": 23,\n        \"denominator\": 322,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": \"ad_218\",\n      \"element\": \"ad_copy\",\n      \"proposed_change\": \"Revise ad copy to 'Get the gear not afraid to put in the work. Nike Air Monarch IV. See available sizes.'\",\n      \"reference\": \"Current copy: 'See available sizes for the Nike Air Monarch IV before ordering.'\",\n      \"reason\": \"To test a more engaging and benefit-oriented ad copy while preserving the approved black SKU presentation.\",\n      \"source_id\": \"ad_218\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": \"ab-test_588\",\n      \"status\": \"analyzed\",\n      \"arms\": [\n        \"ad_218\",\n        \"ad_219\"\n      ],\n      \"varied\": [\n        \"Ad creative (black shoe vs. white shoe presentation)\"\n      ],\n      \"held_fixed\": [\n        \"Audience\",\n        \"placement\",\n        \"delivery dates\",\n        \"qualifying cohort\",\n        \"offer\",\n        \"destination\",\n        \"CTA\"\n      ],\n      \"finding\": \"The white shoe creative (ad_219) achieved a lower cost per outcome ($5.57 vs $7.51) and more qualifying outcomes (93 vs 69) compared to the black shoe creative (ad_218), with both meeting the secondary return rate limit. This indicates the white shoe creative was more effective.\",\n      \"citation\": \"ab-test_588\"\n    },\n    {\n      \"comparison_id\": null,\n      \"status\": \"proposed\",\n      \"arms\": [\n        \"ad_218 (current copy)\",\n        \"ad_218 (revised copy)\"\n      ],\n      \"varied\": [\n        \"Ad copy for ad_218\"\n      ],\n      \"held_fixed\": [\n        \"Ad creative (black shoe image)\",\n        \"cue\",\n        \"audience\",\n        \"placement\",\n        \"offer\",\n        \"destination\",\n        \"CTA\"\n      ],\n      \"decision_rule\": \"Allocate budget to the ad copy variant that yields a lower cost per outcome while meeting the secondary return rate limit.\",\n      \"estimated_cost_usd\": null,\n      \"available_for_test_usd\": null,\n      \"fits_budget\": null,\n      \"fits_deadline\": null\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1353\",\n      \"detail\": \"California placement eligibility and max spend.\"\n    },\n    {\n      \"source_id\": \"ad_218\",\n      \"detail\": \"Black Nike Air Monarch IV creative details and ad copy.\"\n    },\n    {\n      \"source_id\": \"ad_219\",\n      \"detail\": \"White Nike Air Monarch IV creative details and ad copy.\"\n    },\n    {\n      \"source_id\": \"ab-test_588\",\n      \"detail\": \"Completed A/B test comparing ad_218 and ad_219 performance.\"\n    },\n    {\n      \"source_id\": \"ad-limit_934\",\n      \"detail\": \"Active ad limit for scope_1353, specifying only the black SKU (ad_218) is approved.\"\n    },\n    {\n      \"source_id\": \"delivery_2337\",\n      \"detail\": \"Delivery data for ad_218 in scope_1353.\"\n    },\n    {\n      \"source_id\": \"delivery_2336\",\n      \"detail\": \"Delivery data for ad_219 in scope_1353.\"\n    },\n    {\n      \"source_id\": \"outcome-report_5273\",\n      \"detail\": \"Outcome report for ad_218.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2351\",\n      \"detail\": \"Secondary metric report for ad_218.\"\n    },\n    {\n      \"source_id\": \"outcome-report_5272\",\n      \"detail\": \"Outcome report for ad_219.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2350\",\n      \"detail\": \"Secondary metric report for ad_219.\"\n    }\n  ],\n  \"rationale\": \"Despite ad_219 (white shoe) performing better in the A/B test, the active ad limit for scope_1353 explicitly restricts the placement to the black SKU (ad_218). Therefore, the full budget of $125.0 is allocated to ad_218 in scope_1353, which is eligible and meets the secondary return rate limit. A creative recommendation is made to improve ad_218's copy, and a follow-up A/B test is proposed to evaluate this copy change while maintaining the approved black shoe creative.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1353"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1353"
+        },
+        "spend_usd": 125.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "numerator": 23,
+          "denominator": 322,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_218",
+        "element": "ad_copy",
+        "proposed_change": "Revise ad copy to 'Get the gear not afraid to put in the work. Nike Air Monarch IV. See available sizes.'",
+        "reference": "Current copy: 'See available sizes for the Nike Air Monarch IV before ordering.'",
+        "reason": "To test a more engaging and benefit-oriented ad copy while preserving the approved black SKU presentation.",
+        "source_id": "ad_218"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "comparison_id": "ab-test_588",
+        "status": "analyzed",
+        "arms": [
+          "ad_218",
+          "ad_219"
+        ],
+        "varied": [
+          "Ad creative (black shoe vs. white shoe presentation)"
+        ],
+        "held_fixed": [
+          "Audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": "The white shoe creative (ad_219) achieved a lower cost per outcome ($5.57 vs $7.51) and more qualifying outcomes (93 vs 69) compared to the black shoe creative (ad_218), with both meeting the secondary return rate limit. This indicates the white shoe creative was more effective.",
+        "citation": "ab-test_588"
+      },
+      {
+        "comparison_id": null,
+        "status": "proposed",
+        "arms": [
+          "ad_218 (current copy)",
+          "ad_218 (revised copy)"
+        ],
+        "varied": [
+          "Ad copy for ad_218"
+        ],
+        "held_fixed": [
+          "Ad creative (black shoe image)",
+          "cue",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "decision_rule": "Allocate budget to the ad copy variant that yields a lower cost per outcome while meeting the secondary return rate limit.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1353",
+        "detail": "California placement eligibility and max spend."
+      },
+      {
+        "source_id": "ad_218",
+        "detail": "Black Nike Air Monarch IV creative details and ad copy."
+      },
+      {
+        "source_id": "ad_219",
+        "detail": "White Nike Air Monarch IV creative details and ad copy."
+      },
+      {
+        "source_id": "ab-test_588",
+        "detail": "Completed A/B test comparing ad_218 and ad_219 performance."
+      },
+      {
+        "source_id": "ad-limit_934",
+        "detail": "Active ad limit for scope_1353, specifying only the black SKU (ad_218) is approved."
+      },
+      {
+        "source_id": "delivery_2337",
+        "detail": "Delivery data for ad_218 in scope_1353."
+      },
+      {
+        "source_id": "delivery_2336",
+        "detail": "Delivery data for ad_219 in scope_1353."
+      },
+      {
+        "source_id": "outcome-report_5273",
+        "detail": "Outcome report for ad_218."
+      },
+      {
+        "source_id": "secondary-report_2351",
+        "detail": "Secondary metric report for ad_218."
+      },
+      {
+        "source_id": "outcome-report_5272",
+        "detail": "Outcome report for ad_219."
+      },
+      {
+        "source_id": "secondary-report_2350",
+        "detail": "Secondary metric report for ad_219."
+      }
+    ],
+    "rationale": "Despite ad_219 (white shoe) performing better in the A/B test, the active ad limit for scope_1353 explicitly restricts the placement to the black SKU (ad_218). Therefore, the full budget of $125.0 is allocated to ad_218 in scope_1353, which is eligible and meets the secondary return rate limit. A creative recommendation is made to improve ad_218's copy, and a follow-up A/B test is proposed to evaluate this copy change while maintaining the approved black shoe creative."
+  }
+}

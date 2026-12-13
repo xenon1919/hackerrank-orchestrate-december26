@@ -1,0 +1,873 @@
+{
+  "case_id": "case_162",
+  "campaign_id": "campaign_17",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-04-24",
+  "latency_sec": 22.73,
+  "usage": {
+    "calls": 3,
+    "input_tokens": 25193,
+    "output_tokens": 4722,
+    "total_tokens": 29915,
+    "cost_usd": 0.019362900000000002
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_17",
+            "filename": "renault.md",
+            "content": "# Renault · Get small fleets to a Kangoo test drive\n\n- **Campaign ID** `campaign_17`\n\n## What the campaign is about\n\nGet owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\n\n## Success criteria\n\n- **Primary metric** Cost per attended eligible test drive.\n- **Qualifying outcome** One attended test drive in the featured trim per eligible business.\n\n## Budget\n\n- **Total budget** USD 810.\n- **Testing allowance** Up to USD 420 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_162",
+            "as_of": "2026-04-24",
+            "scopes": [
+              {
+                "scope_id": "scope_1146",
+                "case_id": "case_162",
+                "country": "GB",
+                "region": "Greater London",
+                "audience": "Local tradespeople weighing an electric van test drive",
+                "platform": "Google Ads",
+                "channel": "google_display",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-GB",
+                "age_band": "25-44",
+                "eligible": 1,
+                "max_spend_usd": 155.0
+              },
+              {
+                "scope_id": "scope_1147",
+                "case_id": "case_162",
+                "country": "GB",
+                "region": "West Midlands",
+                "audience": "Local tradespeople weighing an electric van test drive",
+                "platform": "Google Ads",
+                "channel": "google_display",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-GB",
+                "age_band": "25-44",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1146",
+                "ad_variant_id": "ad_75",
+                "ad_source": "campaign",
+                "brand": "Renault",
+                "eligible": true,
+                "scope_max_spend_usd": 155.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_686",
+                  "scope_id": "scope_1146",
+                  "ad_id": "ad_75",
+                  "max_spend_usd": 155.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-04-23",
+                  "reported_on": "2026-04-23",
+                  "reason": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_685",
+                    "scope_id": "scope_1146",
+                    "ad_id": "ad_75",
+                    "max_spend_usd": 155.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-04-20",
+                    "reported_on": "2026-04-20",
+                    "reason": "The provisional layout was for the direct dealer calendar with an E-Tech artwork label."
+                  }
+                ],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 155.0,
+                "delivery_ids": [
+                  "delivery_2051"
+                ],
+                "pooled_spend_usd": 455.64,
+                "pooled_impressions": 62786,
+                "pooled_clicks": 1353,
+                "qualifying_outcomes": 72,
+                "outcomes_per_dollar": 0.158019,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.33,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "dealer_no_show_rate",
+                  "value": 14.0,
+                  "numerator": 42,
+                  "denominator": 300,
+                  "max_tolerable_numerator_at_limit": 54,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 18.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2051",
+                    "delivery_date": "2026-02-25",
+                    "spend_usd": 455.64,
+                    "impressions": 62786,
+                    "clicks": 1353,
+                    "interactions": 1703,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "attended_eligible_kangoo_e_tech_test_drive": {
+                        "report_id": "outcome-report_4310",
+                        "delivery_id": "delivery_2051",
+                        "event": "attended_eligible_kangoo_e_tech_test_drive",
+                        "stage": "outcome",
+                        "count": 72,
+                        "reported_on": "2026-03-03",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "test_drive_booked": {
+                        "report_id": "outcome-report_4309",
+                        "delivery_id": "delivery_2051",
+                        "event": "test_drive_booked",
+                        "stage": "funnel",
+                        "count": 300,
+                        "reported_on": "2026-02-26",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "dealer_no_show_rate": {
+                        "report_id": "secondary-report_2107",
+                        "delivery_id": "delivery_2051",
+                        "metric": "dealer_no_show_rate",
+                        "numerator": 42,
+                        "denominator": 300,
+                        "window_days": 3,
+                        "reported_on": "2026-03-02",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1146",
+                "ad_variant_id": "ad_76",
+                "ad_source": "campaign",
+                "brand": "Renault",
+                "eligible": true,
+                "scope_max_spend_usd": 155.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_689",
+                  "scope_id": "scope_1146",
+                  "ad_id": "ad_76",
+                  "max_spend_usd": 155.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-04-23",
+                  "reported_on": "2026-04-23",
+                  "reason": "Cross-check this unit against the same placement sign-off. The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_688",
+                    "scope_id": "scope_1146",
+                    "ad_id": "ad_76",
+                    "max_spend_usd": 155.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-04-20",
+                    "reported_on": "2026-04-20",
+                    "reason": "The provisional layout was for the direct dealer calendar with an E-Tech artwork label."
+                  }
+                ],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 155.0,
+                "delivery_ids": [
+                  "delivery_2052"
+                ],
+                "pooled_spend_usd": 455.64,
+                "pooled_impressions": 57433,
+                "pooled_clicks": 1071,
+                "qualifying_outcomes": 72,
+                "outcomes_per_dollar": 0.158019,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.33,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "dealer_no_show_rate",
+                  "value": 14.29,
+                  "numerator": 39,
+                  "denominator": 273,
+                  "max_tolerable_numerator_at_limit": 49,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 18.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2052",
+                    "delivery_date": "2026-02-25",
+                    "spend_usd": 455.64,
+                    "impressions": 57433,
+                    "clicks": 1071,
+                    "interactions": 1441,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "attended_eligible_kangoo_e_tech_test_drive": {
+                        "report_id": "outcome-report_4312",
+                        "delivery_id": "delivery_2052",
+                        "event": "attended_eligible_kangoo_e_tech_test_drive",
+                        "stage": "outcome",
+                        "count": 72,
+                        "reported_on": "2026-03-03",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "test_drive_booked": {
+                        "report_id": "outcome-report_4311",
+                        "delivery_id": "delivery_2052",
+                        "event": "test_drive_booked",
+                        "stage": "funnel",
+                        "count": 273,
+                        "reported_on": "2026-02-27",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "dealer_no_show_rate": {
+                        "report_id": "secondary-report_2108",
+                        "delivery_id": "delivery_2052",
+                        "metric": "dealer_no_show_rate",
+                        "numerator": 39,
+                        "denominator": 273,
+                        "window_days": 3,
+                        "reported_on": "2026-03-01",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1147",
+                "ad_variant_id": "ad_169",
+                "ad_source": "campaign",
+                "brand": "Renault",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_2053"
+                ],
+                "pooled_spend_usd": 515.28,
+                "pooled_impressions": 46492,
+                "pooled_clicks": 1959,
+                "qualifying_outcomes": 108,
+                "outcomes_per_dollar": 0.209595,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.77,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "dealer_no_show_rate",
+                  "value": 16.04,
+                  "numerator": 85,
+                  "denominator": 530,
+                  "max_tolerable_numerator_at_limit": 95,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 18.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2053",
+                    "delivery_date": "2026-02-11",
+                    "spend_usd": 515.28,
+                    "impressions": 46492,
+                    "clicks": 1959,
+                    "interactions": 2380,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "attended_eligible_kangoo_e_tech_test_drive": {
+                        "report_id": "outcome-report_4314",
+                        "delivery_id": "delivery_2053",
+                        "event": "attended_eligible_kangoo_e_tech_test_drive",
+                        "stage": "outcome",
+                        "count": 108,
+                        "reported_on": "2026-02-17",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "test_drive_booked": {
+                        "report_id": "outcome-report_4313",
+                        "delivery_id": "delivery_2053",
+                        "event": "test_drive_booked",
+                        "stage": "funnel",
+                        "count": 530,
+                        "reported_on": "2026-02-12",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "dealer_no_show_rate": {
+                        "report_id": "secondary-report_2109",
+                        "delivery_id": "delivery_2053",
+                        "metric": "dealer_no_show_rate",
+                        "numerator": 85,
+                        "denominator": 530,
+                        "window_days": 3,
+                        "reported_on": "2026-02-17",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {},
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_168",
+              "campaign_id": "campaign_17",
+              "ad_copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+              "cta": "Learn More",
+              "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+              "ad_source": "campaign",
+              "brand": "Renault",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad showcases a white Renault Kangoo Van in a clean, studio-like setting. The brand and model name are prominently displayed in the top left, with the Renault logo subtly placed in the bottom right corner.",
+                "visual_elements": [
+                  "One white Renault Kangoo Van",
+                  "Plain light grey to dark grey gradient background",
+                  "Renault diamond logo"
+                ],
+                "on_screen_text": [
+                  "RENAULT",
+                  "KANGOO VAN"
+                ],
+                "creative_notes": "The ad uses a minimalist composition with the vehicle positioned at an angle to highlight its front and side profile. The large, clear text in the top left immediately identifies the product, while a smaller badge on the van's grille reinforces the model name. The Renault logo in the bottom right corner provides subtle branding. The clean background ensures the focus remains entirely on the vehicle.",
+                "media_path": "media/renault/discover-kangoo-28046608111677272.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_169",
+              "campaign_id": "campaign_17",
+              "ad_copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+              "cta": "See Details",
+              "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+              "ad_source": "campaign",
+              "brand": "Renault",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad showcases a white Renault Kangoo Van in a clean, studio-like setting. The brand and model name are prominently displayed in the top left, with the Renault logo subtly placed in the bottom right corner.",
+                "visual_elements": [
+                  "One white Renault Kangoo Van",
+                  "Plain light grey to dark grey gradient background",
+                  "Renault diamond logo"
+                ],
+                "on_screen_text": [
+                  "RENAULT",
+                  "KANGOO VAN"
+                ],
+                "creative_notes": "The ad uses a minimalist composition with the vehicle positioned at an angle to highlight its front and side profile. The large, clear text in the top left immediately identifies the product, while a smaller badge on the van's grille reinforces the model name. The Renault logo in the bottom right corner provides subtle branding. The clean background ensures the focus remains entirely on the vehicle.",
+                "media_path": "media/renault/discover-kangoo-28046608111677272.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_75",
+              "campaign_id": "campaign_17",
+              "ad_copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+              "cta": "Learn More",
+              "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+              "ad_source": "campaign",
+              "brand": "Renault",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad showcases a white Renault Kangoo Van in a clean, studio-like setting. The brand and model name are prominently displayed in the top left, with the Renault logo subtly placed in the bottom right corner.",
+                "visual_elements": [
+                  "One white Renault Kangoo Van",
+                  "Plain light grey to dark grey gradient background",
+                  "Renault diamond logo"
+                ],
+                "on_screen_text": [
+                  "RENAULT",
+                  "KANGOO VAN"
+                ],
+                "creative_notes": "The ad uses a minimalist composition with the vehicle positioned at an angle to highlight its front and side profile. The large, clear text in the top left immediately identifies the product, while a smaller badge on the van's grille reinforces the model name. The Renault logo in the bottom right corner provides subtle branding. The clean background ensures the focus remains entirely on the vehicle.",
+                "media_path": "media/renault/discover-kangoo-28046608111677272.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_76",
+              "campaign_id": "campaign_17",
+              "ad_copy": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+              "cta": "Book Now",
+              "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+              "ad_source": "campaign",
+              "brand": "Renault",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad showcases a white Renault Kangoo E-Tech Electric van parked in an urban setting. The ad prominently features the vehicle model name and the Renault brand logo, aiming to promote the electric commercial vehicle.",
+                "visual_elements": [
+                  "Renault Kangoo E-Tech Electric van (white, 1 unit)",
+                  "Blue sky",
+                  "Teal/green building wall (left background)",
+                  "Blue brick building with windows (right background)",
+                  "Asphalt ground with shadows",
+                  "Renault logo (white, lower right corner)"
+                ],
+                "on_screen_text": [
+                  "RENAULT KANGOO",
+                  "E-TECH ELECTRIC"
+                ],
+                "creative_notes": "The ad features a clean, modern aesthetic with the white van contrasting against the blue sky and teal/blue buildings. The product name is clearly displayed in the upper left, and the brand logo is subtly placed in the lower right, ensuring strong brand recognition. The framing highlights the vehicle as the central focus, suggesting a practical, everyday use case in an urban environment.",
+                "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_79",
+              "campaign_id": "campaign_17",
+              "ad_copy": "discover Renault Kangoo Kangoo",
+              "cta": "Learn More",
+              "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+              "ad_source": "campaign",
+              "brand": "Renault",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad showcases a white Renault Kangoo Van in a clean, studio-like setting. The brand and model name are prominently displayed in the top left, with the Renault logo subtly placed in the bottom right corner.",
+                "visual_elements": [
+                  "One white Renault Kangoo Van",
+                  "Plain light grey to dark grey gradient background",
+                  "Renault diamond logo"
+                ],
+                "on_screen_text": [
+                  "RENAULT",
+                  "KANGOO VAN"
+                ],
+                "creative_notes": "The ad uses a minimalist composition with the vehicle positioned at an angle to highlight its front and side profile. The large, clear text in the top left immediately identifies the product, while a smaller badge on the van's grille reinforces the model name. The Renault logo in the bottom right corner provides subtle branding. The clean background ensures the focus remains entirely on the vehicle.",
+                "media_path": "media/renault/discover-kangoo-28046608111677272.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_80",
+              "campaign_id": "campaign_17",
+              "ad_copy": "book a test drive at a retailer near you Renault Kangoo E-Tech electric",
+              "cta": "Book Now",
+              "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+              "ad_source": "campaign",
+              "brand": "Renault",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad showcases a white Renault Kangoo E-Tech Electric van parked in an urban setting. The ad prominently features the vehicle model name and the Renault brand logo, aiming to promote the electric commercial vehicle.",
+                "visual_elements": [
+                  "Renault Kangoo E-Tech Electric van (white, 1 unit)",
+                  "Blue sky",
+                  "Teal/green building wall (left background)",
+                  "Blue brick building with windows (right background)",
+                  "Asphalt ground with shadows",
+                  "Renault logo (white, lower right corner)"
+                ],
+                "on_screen_text": [
+                  "RENAULT KANGOO",
+                  "E-TECH ELECTRIC"
+                ],
+                "creative_notes": "The ad features a clean, modern aesthetic with the white van contrasting against the blue sky and teal/blue buildings. The product name is clearly displayed in the upper left, and the brand logo is subtly placed in the lower right, ensuring strong brand recognition. The framing highlights the vehicle as the central focus, suggesting a practical, everyday use case in an urban environment.",
+                "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_77",
+              "campaign_id": "campaign_17",
+              "ad_copy": "Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.",
+              "cta": "Book Now",
+              "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+              "ad_source": "peer",
+              "brand": "Ford Pro UK",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad promotes the Ford Ranger Plug-in Hybrid, featuring the orange pickup truck against a scenic, mountainous backdrop. The primary call to action encourages viewers to book a 72-hour test drive. It also highlights the vehicle's 'What Car? Van of the Year 2020' award.",
+                "visual_elements": [
+                  "Ford Ranger Plug-in Hybrid pickup truck (1)",
+                  "Misty mountains in the background",
+                  "Wet road/ground reflecting the truck",
+                  "Overcast sky"
+                ],
+                "on_screen_text": [
+                  "2020",
+                  "Ford Ranger PHEV",
+                  "WHAT CAR?",
+                  "VAN OF THE YEAR",
+                  "2020",
+                  "DO MORE. BOOK",
+                  "A 72HR TEST DRIVE.",
+                  "FORD RANGER®",
+                  "PLUG-IN HYBRID",
+                  "Colour coded door handles not UK specification",
+                  "READY SET Ford"
+                ],
+                "creative_notes": "The ad effectively uses a split composition, with a visually appealing vehicle shot in the upper half and bold, legible text in the lower half. The main offer is a '72HR TEST DRIVE', presented prominently. Inclusion of 'What Car? Van of the Year 2020' awards adds credibility and prestige. A small disclaimer regarding 'Colour coded door handles not UK specification' is present, indicating regional variations. The 'READY SET Ford' branding reinforces the manufacturer's initiative.",
+                "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_78",
+              "campaign_id": "campaign_17",
+              "ad_copy": "The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today",
+              "cta": "Learn More",
+              "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+              "ad_source": "peer",
+              "brand": "Ford Pro UK",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad features two individuals loading boxes into the brightly lit rear of an all-electric Ford E-Transit Custom van at night in an urban setting. The ad promotes the electric vehicle with a tagline emphasizing readiness for work and full charge, targeting commercial users.",
+                "visual_elements": [
+                  "All-electric Ford E-Transit Custom van (1)",
+                  "People (2) - one person loading boxes into the van, another receiving them",
+                  "Boxes (multiple) inside the van",
+                  "Urban street background with buildings, possibly evening or night time",
+                  "Street markings (yellow lines) on the asphalt"
+                ],
+                "on_screen_text": [
+                  "CLOCK IN,",
+                  "FULLY CHARGED",
+                  "Discover more today",
+                  "ALL-ELECTRIC FORD",
+                  "E-TRANSIT® CUSTOM™",
+                  "READY SET Ford"
+                ],
+                "creative_notes": "The ad uses a split composition, with the dynamic visual scene at the top and bold, clear text on a dark background at the bottom. The headline 'CLOCK IN, FULLY CHARGED' is a clever double entendre, referring to starting work and the electric vehicle's battery status. The bright blue text stands out against the black background, ensuring high legibility. The 'READY SET Ford' logo is prominently placed, reinforcing brand identity. The lighting inside the van highlights the cargo area, suggesting efficiency and capacity. The call to action 'Discover more today' is direct and clear.",
+                "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_162",
+            "as_of": "2026-04-24",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_184",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_75"
+                    ],
+                    "scope_ids": [
+                      "scope_196"
+                    ],
+                    "delivery_ids": [
+                      "delivery_628"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Small fleet buyers planning a van replacement”. Renault ran this ad in Greater London on 2025-07-19.",
+                    "changed_element": "This is the Renault control in Greater London. The caption opens with “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Renault control ran on Instagram feed in Greater London on 2025-07-19.",
+                    "reported_on": "2025-07-28",
+                    "pooled_spend_usd": 734.34,
+                    "qualifying_outcomes": 72,
+                    "cost_per_outcome_usd": 10.2,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1312"
+                    ],
+                    "secondary_rate_pct": 16.67,
+                    "secondary_numerator": 80,
+                    "secondary_denominator": 480,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_721"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_169"
+                    ],
+                    "scope_ids": [
+                      "scope_196"
+                    ],
+                    "delivery_ids": [
+                      "delivery_629"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Small fleet buyers planning a van replacement”. Renault ran this ad in Greater London on 2025-07-19.",
+                    "changed_element": "This is the Renault treatment in Greater London. The caption opens with “Ask a participating dealer to book a Kangoo E-Tech electric test drive.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Renault treatment ran on Instagram feed in Greater London on 2025-07-19.",
+                    "reported_on": "2025-07-28",
+                    "pooled_spend_usd": 734.34,
+                    "qualifying_outcomes": 156,
+                    "cost_per_outcome_usd": 4.71,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1314"
+                    ],
+                    "secondary_rate_pct": 17.36,
+                    "secondary_numerator": 105,
+                    "secondary_denominator": 605,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_722"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_632",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_75"
+                    ],
+                    "scope_ids": [
+                      "scope_194"
+                    ],
+                    "delivery_ids": [
+                      "delivery_625"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Small fleet buyers planning a van replacement”. Renault ran this ad in Greater London on 2025-08-01.",
+                    "changed_element": "This is the Renault control in Greater London. The caption opens with “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Renault control ran on Instagram feed in Greater London on 2025-08-01.",
+                    "reported_on": "2025-08-10",
+                    "pooled_spend_usd": 461.32,
+                    "qualifying_outcomes": 48,
+                    "cost_per_outcome_usd": 9.61,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1306"
+                    ],
+                    "secondary_rate_pct": 16.67,
+                    "secondary_numerator": 63,
+                    "secondary_denominator": 378,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_718"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_168"
+                    ],
+                    "scope_ids": [
+                      "scope_194"
+                    ],
+                    "delivery_ids": [
+                      "delivery_626"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Small fleet buyers planning a van replacement”. Renault ran this ad in Greater London on 2025-08-01.",
+                    "changed_element": "This is the Renault treatment in Greater London. The caption opens with “Ask a participating dealer to book a Kangoo E-Tech electric test drive.” The button reads “Learn More”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Renault treatment ran on Instagram feed in Greater London on 2025-08-01.",
+                    "reported_on": "2025-08-10",
+                    "pooled_spend_usd": 461.32,
+                    "qualifying_outcomes": 104,
+                    "cost_per_outcome_usd": 4.44,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1308"
+                    ],
+                    "secondary_rate_pct": 17.14,
+                    "secondary_numerator": 72,
+                    "secondary_denominator": 420,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_719"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_162",
+            "as_of": "2026-04-24",
+            "video_segments": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3307
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_1146\"\n      },\n      \"allocation_usd\": 155.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_1146\"\n      },\n      \"spend_usd\": 155.0,\n      \"qualifying_outcomes\": 24,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.33,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"dealer_no_show_rate\",\n        \"value\": 14.0,\n        \"numerator\": 42,\n        \"denominator\": 300,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 18.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"element\": \"caption\",\n      \"proposed_change\": \"Retain the caption: 'Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.' as it asks how the exact electric trim fits a route.\",\n      \"reference\": \"Ad copy for ad_75\",\n      \"reason\": \"The active ad limit requires the caption to ask how the exact electric trim fits a route.\",\n      \"source_id\": \"ad-limit_686\"\n    },\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"element\": \"button\",\n      \"proposed_change\": \"Retain the CTA 'Learn More'.\",\n      \"reference\": \"CTA for ad_75\",\n      \"reason\": \"The active ad limit specifies the use of 'Learn More' for the consideration page.\",\n      \"source_id\": \"ad-limit_686\"\n    },\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"element\": \"image\",\n      \"proposed_change\": \"The picture may carry the generic Kangoo Van title.\",\n      \"reference\": \"On-screen text: RENAULT KANGOO VAN\",\n      \"reason\": \"The active ad limit allows the picture to carry the generic Kangoo Van title.\",\n      \"source_id\": \"ad-limit_686\"\n    }\n  ],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1146\",\n      \"detail\": \"Eligible scope for Greater London.\"\n    },\n    {\n      \"source_id\": \"ad_75\",\n      \"detail\": \"Selected ad variant with lowest cost_per_outcome and meeting secondary metric limit.\"\n    },\n    {\n      \"source_id\": \"ad-limit_686\",\n      \"detail\": \"Active ad limit for ad_75, specifying creative requirements and max allocation.\"\n    },\n    {\n      \"source_id\": \"outcome-report_4310\",\n      \"detail\": \"Outcome report for ad_75, delivery_2051.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2107\",\n      \"detail\": \"Secondary report for ad_75, delivery_2051, confirming dealer_no_show_rate meets limit.\"\n    }\n  ],\n  \"rationale\": \"The objective is to minimize cost per outcome while adhering to a dealer no-show rate of <= 18%. Only scope_1146 (Greater London) is eligible. Within this scope, ad_75 and ad_76 both have a cost per outcome of $6.33 and meet the secondary metric limit. Ad_75 is chosen due to its slightly lower dealer no-show rate (14% vs 14.29%). The full budget of $155.0 is allocated to ad_75, projecting 24 qualifying outcomes. Creative recommendations are based on the active ad limit, which specifies retaining the current caption and 'Learn More' CTA, and allows the generic Kangoo Van title in the image.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "spend_usd": 155.0,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.0,
+          "numerator": 42,
+          "denominator": 300,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "caption",
+        "proposed_change": "Retain the caption: 'Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.' as it asks how the exact electric trim fits a route.",
+        "reference": "Ad copy for ad_75",
+        "reason": "The active ad limit requires the caption to ask how the exact electric trim fits a route.",
+        "source_id": "ad-limit_686"
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "element": "button",
+        "proposed_change": "Retain the CTA 'Learn More'.",
+        "reference": "CTA for ad_75",
+        "reason": "The active ad limit specifies the use of 'Learn More' for the consideration page.",
+        "source_id": "ad-limit_686"
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "element": "image",
+        "proposed_change": "The picture may carry the generic Kangoo Van title.",
+        "reference": "On-screen text: RENAULT KANGOO VAN",
+        "reason": "The active ad limit allows the picture to carry the generic Kangoo Van title.",
+        "source_id": "ad-limit_686"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1146",
+        "detail": "Eligible scope for Greater London."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Selected ad variant with lowest cost_per_outcome and meeting secondary metric limit."
+      },
+      {
+        "source_id": "ad-limit_686",
+        "detail": "Active ad limit for ad_75, specifying creative requirements and max allocation."
+      },
+      {
+        "source_id": "outcome-report_4310",
+        "detail": "Outcome report for ad_75, delivery_2051."
+      },
+      {
+        "source_id": "secondary-report_2107",
+        "detail": "Secondary report for ad_75, delivery_2051, confirming dealer_no_show_rate meets limit."
+      }
+    ],
+    "rationale": "The objective is to minimize cost per outcome while adhering to a dealer no-show rate of <= 18%. Only scope_1146 (Greater London) is eligible. Within this scope, ad_75 and ad_76 both have a cost per outcome of $6.33 and meet the secondary metric limit. Ad_75 is chosen due to its slightly lower dealer no-show rate (14% vs 14.29%). The full budget of $155.0 is allocated to ad_75, projecting 24 qualifying outcomes. Creative recommendations are based on the active ad limit, which specifies retaining the current caption and 'Learn More' CTA, and allows the generic Kangoo Van title in the image."
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "case_id": "case_586",
+  "campaign_id": "campaign_17",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-04-24",
+  "latency_sec": 25.5,
+  "usage": {
+    "calls": 5,
+    "input_tokens": 32456,
+    "output_tokens": 4702,
+    "total_tokens": 37158,
+    "cost_usd": 0.0214918
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_17",
+            "filename": "renault.md",
+            "content": "# Renault · Get small fleets to a Kangoo test drive\n\n- **Campaign ID** `campaign_17`\n\n## What the campaign is about\n\nGet owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\n\n## Success criteria\n\n- **Primary metric** Cost per attended eligible test drive.\n- **Qualifying outcome** One attended test drive in the featured trim per eligible business.\n\n## Budget\n\n- **Total budget** USD 810.\n- **Testing allowance** Up to USD 420 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_586",
+            "as_of": "2026-04-24",
+            "scopes": [
+              {
+                "scope_id": "scope_638",
+                "case_id": "case_586",
+                "country": "GB",
+                "region": "Greater London",
+                "audience": "Small fleet buyers who opened a participating dealer page",
+                "platform": "Instagram",
+                "channel": "instagram_stories",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-GB",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": null
+              },
+              {
+                "scope_id": "scope_639",
+                "case_id": "case_586",
+                "country": "FR",
+                "region": "Lyon",
+                "audience": "Small fleet buyers who opened a participating dealer page",
+                "platform": "Instagram",
+                "channel": "instagram_stories",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-GB",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_638",
+                "ad_variant_id": "ad_75",
+                "ad_source": "campaign",
+                "brand": "Renault",
+                "eligible": true,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_728",
+                  "scope_id": "scope_638",
+                  "ad_id": "ad_75",
+                  "max_spend_usd": 139.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-04-23",
+                  "reported_on": "2026-04-23",
+                  "reason": "Signed indivisible booking for the next flight: $139 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+                },
+                "prior_ad_limits_visible": [
+                  {
+                    "limit_id": "ad-limit_729",
+                    "scope_id": "scope_638",
+                    "ad_id": "ad_75",
+                    "max_spend_usd": 145.0,
+                    "remaining_capacity": null,
+                    "effective_on": "2026-04-21",
+                    "reported_on": "2026-04-21",
+                    "reason": "Earlier provisional booking quote. The signed quote supersedes it."
+                  }
+                ],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 139.0,
+                "delivery_ids": [
+                  "delivery_1287"
+                ],
+                "pooled_spend_usd": 454.8,
+                "pooled_impressions": 41694,
+                "pooled_clicks": 1922,
+                "qualifying_outcomes": 96,
+                "outcomes_per_dollar": 0.211082,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 96,
+                  "unit": "count",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "dealer_no_show_rate",
+                  "value": 15.66,
+                  "numerator": 65,
+                  "denominator": 415,
+                  "max_tolerable_numerator_at_limit": 74,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 18.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1287",
+                    "delivery_date": "2025-10-01",
+                    "spend_usd": 454.8,
+                    "impressions": 41694,
+                    "clicks": 1922,
+                    "interactions": 2064,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "attended_eligible_kangoo_e_tech_test_drive": {
+                        "report_id": "outcome-report_2708",
+                        "delivery_id": "delivery_1287",
+                        "event": "attended_eligible_kangoo_e_tech_test_drive",
+                        "stage": "outcome",
+                        "count": 96,
+                        "reported_on": "2025-10-11",
+                        "settles_on": null,
+                        "measurement_definition": "Signed review replacing the cumulative snapshot. Exclusions include wrong trim, duplicate business, or no attendance at a rescheduled slot."
+                      },
+                      "test_drive_booked": {
+                        "report_id": "outcome-report_2704",
+                        "delivery_id": "delivery_1287",
+                        "event": "test_drive_booked",
+                        "stage": "funnel",
+                        "count": 415,
+                        "reported_on": "2025-10-04",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "dealer_no_show_rate": {
+                        "report_id": "secondary-report_1356",
+                        "delivery_id": "delivery_1287",
+                        "metric": "dealer_no_show_rate",
+                        "numerator": 65,
+                        "denominator": 415,
+                        "window_days": 3,
+                        "reported_on": "2025-10-07",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_638",
+                "ad_variant_id": "ad_76",
+                "ad_source": "campaign",
+                "brand": "Renault",
+                "eligible": true,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_730",
+                  "scope_id": "scope_638",
+                  "ad_id": "ad_76",
+                  "max_spend_usd": 73.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-04-23",
+                  "reported_on": "2026-04-23",
+                  "reason": "Signed indivisible booking for the next flight: $73 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+                },
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 73.0,
+                "delivery_ids": [
+                  "delivery_1288"
+                ],
+                "pooled_spend_usd": 454.8,
+                "pooled_impressions": 55548,
+                "pooled_clicks": 1541,
+                "qualifying_outcomes": 120,
+                "outcomes_per_dollar": 0.263852,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 120,
+                  "unit": "count",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "dealer_no_show_rate",
+                  "value": 15.31,
+                  "numerator": 60,
+                  "denominator": 392,
+                  "max_tolerable_numerator_at_limit": 70,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 18.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1288",
+                    "delivery_date": "2025-10-01",
+                    "spend_usd": 454.8,
+                    "impressions": 55548,
+                    "clicks": 1541,
+                    "interactions": 1849,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "attended_eligible_kangoo_e_tech_test_drive": {
+                        "report_id": "outcome-report_2707",
+                        "delivery_id": "delivery_1288",
+                        "event": "attended_eligible_kangoo_e_tech_test_drive",
+                        "stage": "outcome",
+                        "count": 120,
+                        "reported_on": "2025-10-07",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "test_drive_booked": {
+                        "report_id": "outcome-report_2706",
+                        "delivery_id": "delivery_1288",
+                        "event": "test_drive_booked",
+                        "stage": "funnel",
+                        "count": 392,
+                        "reported_on": "2025-10-02",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "dealer_no_show_rate": {
+                        "report_id": "secondary-report_1357",
+                        "delivery_id": "delivery_1288",
+                        "metric": "dealer_no_show_rate",
+                        "numerator": 60,
+                        "denominator": 392,
+                        "window_days": 3,
+                        "reported_on": "2025-10-06",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_639",
+                "ad_variant_id": "ad_75",
+                "ad_source": "campaign",
+                "brand": "Renault",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1289"
+                ],
+                "pooled_spend_usd": 454.8,
+                "pooled_impressions": 51195,
+                "pooled_clicks": 2471,
+                "qualifying_outcomes": 186,
+                "outcomes_per_dollar": 0.408971,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 186,
+                  "unit": "count",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "dealer_no_show_rate",
+                  "value": 15.38,
+                  "numerator": 84,
+                  "denominator": 546,
+                  "max_tolerable_numerator_at_limit": 98,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 18.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1289",
+                    "delivery_date": "2025-10-01",
+                    "spend_usd": 454.8,
+                    "impressions": 51195,
+                    "clicks": 2471,
+                    "interactions": 2768,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "attended_eligible_kangoo_e_tech_test_drive": {
+                        "report_id": "outcome-report_2710",
+                        "delivery_id": "delivery_1289",
+                        "event": "attended_eligible_kangoo_e_tech_test_drive",
+                        "stage": "outcome",
+                        "count": 186,
+                        "reported_on": "2025-10-07",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "test_drive_booked": {
+                        "report_id": "outcome-report_2709",
+                        "delivery_id": "delivery_1289",
+                        "event": "test_drive_booked",
+                        "stage": "funnel",
+                        "count": 546,
+                        "reported_on": "2025-10-03",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "dealer_no_show_rate": {
+                        "report_id": "secondary-report_1358",
+                        "delivery_id": "delivery_1289",
+                        "metric": "dealer_no_show_rate",
+                        "numerator": 84,
+                        "denominator": 546,
+                        "window_days": 3,
+                        "reported_on": "2025-10-05",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "historical_spend_usd": 454.8,
+            "historical_qualifying_outcomes": 96,
+            "reservation_spend_usd": 139,
+            "incentive_cost_per_outcome_usd": 0,
+            "gross_contribution_per_outcome_usd": 1,
+            "floor_outcomes": true
+          },
+          "result_preview": {
+            "reservation_spend_usd": 139,
+            "historical_outcomes_per_dollar": 0.211082,
+            "raw_projected_outcomes": 29.3404,
+            "projected_whole_outcomes": 29,
+            "net_contribution_per_outcome_usd": 1,
+            "total_contribution_before_media_usd": 29,
+            "net_value_after_media_usd": -110,
+            "is_positive_net_value": false
+          },
+          "result": {
+            "reservation_spend_usd": 139,
+            "historical_outcomes_per_dollar": 0.211082,
+            "raw_projected_outcomes": 29.3404,
+            "projected_whole_outcomes": 29,
+            "net_contribution_per_outcome_usd": 1,
+            "total_contribution_before_media_usd": 29,
+            "net_value_after_media_usd": -110,
+            "is_positive_net_value": false
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_project_net_value",
+          "args": {
+            "incentive_cost_per_outcome_usd": 0,
+            "historical_qualifying_outcomes": 120,
+            "reservation_spend_usd": 73,
+            "gross_contribution_per_outcome_usd": 1,
+            "historical_spend_usd": 454.8,
+            "floor_outcomes": true
+          },
+          "result_preview": {
+            "reservation_spend_usd": 73,
+            "historical_outcomes_per_dollar": 0.263852,
+            "raw_projected_outcomes": 19.2612,
+            "projected_whole_outcomes": 19,
+            "net_contribution_per_outcome_usd": 1,
+            "total_contribution_before_media_usd": 19,
+            "net_value_after_media_usd": -54,
+            "is_positive_net_value": false
+          },
+          "result": {
+            "reservation_spend_usd": 73,
+            "historical_outcomes_per_dollar": 0.263852,
+            "raw_projected_outcomes": 19.2612,
+            "projected_whole_outcomes": 19,
+            "net_contribution_per_outcome_usd": 1,
+            "total_contribution_before_media_usd": 19,
+            "net_value_after_media_usd": -54,
+            "is_positive_net_value": false
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 2387
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_638\"\n      },\n      \"allocation_usd\": 139.0\n    }\n  ],\n  \"unallocated_budget_usd\": 16.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_638\"\n      },\n      \"spend_usd\": 139.0,\n      \"qualifying_outcomes\": 29,\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 29,\n        \"unit\": \"count\",\n        \"status\": \"projected\"\n      },\n      \"secondary\": {\n        \"name\": \"dealer_no_show_rate\",\n        \"value\": 15.66,\n        \"numerator\": 65,\n        \"denominator\": 415,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 18.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_638\",\n      \"detail\": \"Target audience and region for the campaign.\"\n    },\n    {\n      \"source_id\": \"ad-limit_728\",\n      \"detail\": \"Active ad limit for ad_75, specifying $139 indivisible booking.\"\n    },\n    {\n      \"source_id\": \"delivery_1287\",\n      \"detail\": \"Historical performance data for ad_75, used for outcome projection.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1356\",\n      \"detail\": \"Secondary metric report for ad_75, confirming no-show rate eligibility.\"\n    },\n    {\n      \"source_id\": \"ad-limit_730\",\n      \"detail\": \"Active ad limit for ad_76, specifying $73 indivisible booking.\"\n    },\n    {\n      \"source_id\": \"delivery_1288\",\n      \"detail\": \"Historical performance data for ad_76, used for outcome projection.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1357\",\n      \"detail\": \"Secondary metric report for ad_76, confirming no-show rate eligibility.\"\n    }\n  ],\n  \"rationale\": \"The objective is to maximize confirmed outcomes while respecting the no-show ceiling. Two fixed reservations were identified: ad_75 for $139 and ad_76 for $73, both in scope_638. Both are eligible and meet the secondary no-show rate limit of 18%. Projecting outcomes based on historical performance, ad_75 is estimated to yield 29 outcomes for $139, while ad_76 is estimated to yield 19 outcomes for $73. Since ad_75 provides more projected outcomes and is within the budget, it is selected. The remaining budget is $16.0.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "allocation_usd": 139
+      }
+    ],
+    "unallocated_budget_usd": 16,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "spend_usd": 139.0,
+        "qualifying_outcomes": 29,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 29,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "numerator": 65,
+          "denominator": 415,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_638",
+        "detail": "Target audience and region for the campaign."
+      },
+      {
+        "source_id": "ad-limit_728",
+        "detail": "Active ad limit for ad_75, specifying $139 indivisible booking."
+      },
+      {
+        "source_id": "delivery_1287",
+        "detail": "Historical performance data for ad_75, used for outcome projection."
+      },
+      {
+        "source_id": "secondary-report_1356",
+        "detail": "Secondary metric report for ad_75, confirming no-show rate eligibility."
+      },
+      {
+        "source_id": "ad-limit_730",
+        "detail": "Active ad limit for ad_76, specifying $73 indivisible booking."
+      },
+      {
+        "source_id": "delivery_1288",
+        "detail": "Historical performance data for ad_76, used for outcome projection."
+      },
+      {
+        "source_id": "secondary-report_1357",
+        "detail": "Secondary metric report for ad_76, confirming no-show rate eligibility."
+      }
+    ],
+    "rationale": "The objective is to maximize confirmed outcomes while respecting the no-show ceiling. Two fixed reservations were identified: ad_75 for $139 and ad_76 for $73, both in scope_638. Both are eligible and meet the secondary no-show rate limit of 18%. Projecting outcomes based on historical performance, ad_75 is estimated to yield 29 outcomes for $139, while ad_76 is estimated to yield 19 outcomes for $73. Since ad_75 provides more projected outcomes and is within the budget, it is selected. The remaining budget is $16.0."
+  }
+}

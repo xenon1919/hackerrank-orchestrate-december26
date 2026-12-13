@@ -1,0 +1,1219 @@
+{
+  "case_id": "case_270",
+  "campaign_id": "campaign_22",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-07-25",
+  "latency_sec": 14.29,
+  "usage": {
+    "calls": 2,
+    "input_tokens": 16104,
+    "output_tokens": 2184,
+    "total_tokens": 18288,
+    "cost_usd": 0.0102912
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_22",
+            "filename": "chagee.md",
+            "content": "# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_270",
+            "as_of": "2026-07-25",
+            "scopes": [
+              {
+                "scope_id": "scope_812",
+                "case_id": "case_270",
+                "country": "US",
+                "region": "Los Angeles",
+                "audience": "Nearby tea shoppers who checked the pickup menu",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18-24",
+                "eligible": 1,
+                "max_spend_usd": 135.0
+              },
+              {
+                "scope_id": "scope_813",
+                "case_id": "case_270",
+                "country": "US",
+                "region": "Los Angeles",
+                "audience": "Nearby tea shoppers who checked the pickup menu",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18-24",
+                "eligible": 1,
+                "max_spend_usd": 0.0
+              },
+              {
+                "scope_id": "scope_814",
+                "case_id": "case_270",
+                "country": "US",
+                "region": "Orange County",
+                "audience": "Nearby tea shoppers who checked the pickup menu",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "18-24",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_812",
+                "ad_variant_id": "ad_101",
+                "ad_source": "campaign",
+                "brand": "CHAGEE",
+                "eligible": true,
+                "scope_max_spend_usd": 135.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 135.0,
+                "delivery_ids": [
+                  "delivery_1564"
+                ],
+                "pooled_spend_usd": 936.88,
+                "pooled_impressions": 82941,
+                "pooled_clicks": 3441,
+                "qualifying_outcomes": 49,
+                "outcomes_per_dollar": 0.052301,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 19.12,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "paid_pickup_cancellation_rate",
+                  "value": 5.5,
+                  "numerator": 77,
+                  "denominator": 1400,
+                  "max_tolerable_numerator_at_limit": 112,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1564",
+                    "delivery_date": "2026-07-12",
+                    "spend_usd": 936.88,
+                    "impressions": 82941,
+                    "clicks": 3441,
+                    "interactions": 4342,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "fulfilled_paid_featured_tiramisu_drink_order": {
+                        "report_id": "outcome-report_3292",
+                        "delivery_id": "delivery_1564",
+                        "event": "fulfilled_paid_featured_tiramisu_drink_order",
+                        "stage": "outcome",
+                        "count": 49,
+                        "reported_on": "2026-07-15",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_drink_order_placed": {
+                        "report_id": "outcome-report_3291",
+                        "delivery_id": "delivery_1564",
+                        "event": "featured_drink_order_placed",
+                        "stage": "funnel",
+                        "count": 1400,
+                        "reported_on": "2026-07-13",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "paid_pickup_cancellation_rate": {
+                        "report_id": "secondary-report_1633",
+                        "delivery_id": "delivery_1564",
+                        "metric": "paid_pickup_cancellation_rate",
+                        "numerator": 77,
+                        "denominator": 1400,
+                        "window_days": 3,
+                        "reported_on": "2026-07-17",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_812",
+                "ad_variant_id": "ad_102",
+                "ad_source": "campaign",
+                "brand": "CHAGEE",
+                "eligible": true,
+                "scope_max_spend_usd": 135.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 135.0,
+                "delivery_ids": [
+                  "delivery_1563"
+                ],
+                "pooled_spend_usd": 936.88,
+                "pooled_impressions": 57283,
+                "pooled_clicks": 2286,
+                "qualifying_outcomes": 105,
+                "outcomes_per_dollar": 0.112074,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 8.92,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "paid_pickup_cancellation_rate",
+                  "value": 5.08,
+                  "numerator": 21,
+                  "denominator": 413,
+                  "max_tolerable_numerator_at_limit": 33,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1563",
+                    "delivery_date": "2026-07-12",
+                    "spend_usd": 936.88,
+                    "impressions": 57283,
+                    "clicks": 2286,
+                    "interactions": 3077,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "fulfilled_paid_featured_tiramisu_drink_order": {
+                        "report_id": "outcome-report_3290",
+                        "delivery_id": "delivery_1563",
+                        "event": "fulfilled_paid_featured_tiramisu_drink_order",
+                        "stage": "outcome",
+                        "count": 105,
+                        "reported_on": "2026-07-15",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_drink_order_placed": {
+                        "report_id": "outcome-report_3289",
+                        "delivery_id": "delivery_1563",
+                        "event": "featured_drink_order_placed",
+                        "stage": "funnel",
+                        "count": 413,
+                        "reported_on": "2026-07-13",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "paid_pickup_cancellation_rate": {
+                        "report_id": "secondary-report_1632",
+                        "delivery_id": "delivery_1563",
+                        "metric": "paid_pickup_cancellation_rate",
+                        "numerator": 21,
+                        "denominator": 413,
+                        "window_days": 3,
+                        "reported_on": "2026-07-16",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_813",
+                "ad_variant_id": "ad_101",
+                "ad_source": "campaign",
+                "brand": "CHAGEE",
+                "eligible": true,
+                "scope_max_spend_usd": 0.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1566"
+                ],
+                "pooled_spend_usd": 936.88,
+                "pooled_impressions": 84599,
+                "pooled_clicks": 3664,
+                "qualifying_outcomes": 133,
+                "outcomes_per_dollar": 0.141961,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 7.04,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "paid_pickup_cancellation_rate",
+                  "value": 5.58,
+                  "numerator": 91,
+                  "denominator": 1631,
+                  "max_tolerable_numerator_at_limit": 130,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1566",
+                    "delivery_date": "2026-07-12",
+                    "spend_usd": 936.88,
+                    "impressions": 84599,
+                    "clicks": 3664,
+                    "interactions": 4750,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "fulfilled_paid_featured_tiramisu_drink_order": {
+                        "report_id": "outcome-report_3296",
+                        "delivery_id": "delivery_1566",
+                        "event": "fulfilled_paid_featured_tiramisu_drink_order",
+                        "stage": "outcome",
+                        "count": 133,
+                        "reported_on": "2026-07-15",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_drink_order_placed": {
+                        "report_id": "outcome-report_3295",
+                        "delivery_id": "delivery_1566",
+                        "event": "featured_drink_order_placed",
+                        "stage": "funnel",
+                        "count": 1631,
+                        "reported_on": "2026-07-13",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "paid_pickup_cancellation_rate": {
+                        "report_id": "secondary-report_1635",
+                        "delivery_id": "delivery_1566",
+                        "metric": "paid_pickup_cancellation_rate",
+                        "numerator": 91,
+                        "denominator": 1631,
+                        "window_days": 3,
+                        "reported_on": "2026-07-15",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_813",
+                "ad_variant_id": "ad_102",
+                "ad_source": "campaign",
+                "brand": "CHAGEE",
+                "eligible": true,
+                "scope_max_spend_usd": 0.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1565"
+                ],
+                "pooled_spend_usd": 936.88,
+                "pooled_impressions": 50019,
+                "pooled_clicks": 2140,
+                "qualifying_outcomes": 42,
+                "outcomes_per_dollar": 0.04483,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 22.31,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "paid_pickup_cancellation_rate",
+                  "value": 5.17,
+                  "numerator": 21,
+                  "denominator": 406,
+                  "max_tolerable_numerator_at_limit": 32,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1565",
+                    "delivery_date": "2026-07-12",
+                    "spend_usd": 936.88,
+                    "impressions": 50019,
+                    "clicks": 2140,
+                    "interactions": 2827,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "fulfilled_paid_featured_tiramisu_drink_order": {
+                        "report_id": "outcome-report_3294",
+                        "delivery_id": "delivery_1565",
+                        "event": "fulfilled_paid_featured_tiramisu_drink_order",
+                        "stage": "outcome",
+                        "count": 42,
+                        "reported_on": "2026-07-15",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_drink_order_placed": {
+                        "report_id": "outcome-report_3293",
+                        "delivery_id": "delivery_1565",
+                        "event": "featured_drink_order_placed",
+                        "stage": "funnel",
+                        "count": 406,
+                        "reported_on": "2026-07-13",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "paid_pickup_cancellation_rate": {
+                        "report_id": "secondary-report_1634",
+                        "delivery_id": "delivery_1565",
+                        "metric": "paid_pickup_cancellation_rate",
+                        "numerator": 21,
+                        "denominator": 406,
+                        "window_days": 3,
+                        "reported_on": "2026-07-18",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_814",
+                "ad_variant_id": "ad_101",
+                "ad_source": "campaign",
+                "brand": "CHAGEE",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1568"
+                ],
+                "pooled_spend_usd": 1769.6,
+                "pooled_impressions": 63641,
+                "pooled_clicks": 1523,
+                "qualifying_outcomes": 189,
+                "outcomes_per_dollar": 0.106804,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 9.36,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "paid_pickup_cancellation_rate",
+                  "value": 3.92,
+                  "numerator": 14,
+                  "denominator": 357,
+                  "max_tolerable_numerator_at_limit": 28,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1568",
+                    "delivery_date": "2026-07-12",
+                    "spend_usd": 1769.6,
+                    "impressions": 63641,
+                    "clicks": 1523,
+                    "interactions": 2019,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "fulfilled_paid_featured_tiramisu_drink_order": {
+                        "report_id": "outcome-report_3300",
+                        "delivery_id": "delivery_1568",
+                        "event": "fulfilled_paid_featured_tiramisu_drink_order",
+                        "stage": "outcome",
+                        "count": 189,
+                        "reported_on": "2026-07-15",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_drink_order_placed": {
+                        "report_id": "outcome-report_3299",
+                        "delivery_id": "delivery_1568",
+                        "event": "featured_drink_order_placed",
+                        "stage": "funnel",
+                        "count": 357,
+                        "reported_on": "2026-07-13",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "paid_pickup_cancellation_rate": {
+                        "report_id": "secondary-report_1637",
+                        "delivery_id": "delivery_1568",
+                        "metric": "paid_pickup_cancellation_rate",
+                        "numerator": 14,
+                        "denominator": 357,
+                        "window_days": 3,
+                        "reported_on": "2026-07-16",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_814",
+                "ad_variant_id": "ad_102",
+                "ad_source": "campaign",
+                "brand": "CHAGEE",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_1567"
+                ],
+                "pooled_spend_usd": 2498.3,
+                "pooled_impressions": 102619,
+                "pooled_clicks": 3880,
+                "qualifying_outcomes": 126,
+                "outcomes_per_dollar": 0.050434,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 19.83,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "paid_pickup_cancellation_rate",
+                  "value": 4.76,
+                  "numerator": 21,
+                  "denominator": 441,
+                  "max_tolerable_numerator_at_limit": 35,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_1567",
+                    "delivery_date": "2026-07-12",
+                    "spend_usd": 2498.3,
+                    "impressions": 102619,
+                    "clicks": 3880,
+                    "interactions": 4524,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "fulfilled_paid_featured_tiramisu_drink_order": {
+                        "report_id": "outcome-report_3298",
+                        "delivery_id": "delivery_1567",
+                        "event": "fulfilled_paid_featured_tiramisu_drink_order",
+                        "stage": "outcome",
+                        "count": 126,
+                        "reported_on": "2026-07-15",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "featured_drink_order_placed": {
+                        "report_id": "outcome-report_3297",
+                        "delivery_id": "delivery_1567",
+                        "event": "featured_drink_order_placed",
+                        "stage": "funnel",
+                        "count": 441,
+                        "reported_on": "2026-07-14",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "paid_pickup_cancellation_rate": {
+                        "report_id": "secondary-report_1636",
+                        "delivery_id": "delivery_1567",
+                        "metric": "paid_pickup_cancellation_rate",
+                        "numerator": 21,
+                        "denominator": 441,
+                        "window_days": 3,
+                        "reported_on": "2026-07-16",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_270",
+            "as_of": "2026-07-25",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_123",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_102"
+                    ],
+                    "scope_ids": [
+                      "scope_217"
+                    ],
+                    "delivery_ids": [
+                      "delivery_660"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Customers near participating shops browsing tiramisu tea”. CHAGEE ran this ad in Los Angeles on 2026-07-12.",
+                    "changed_element": "This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The CHAGEE control ran on Instagram feed in Los Angeles on 2026-07-12.",
+                    "reported_on": "2026-07-21",
+                    "pooled_spend_usd": 606.06,
+                    "qualifying_outcomes": 78,
+                    "cost_per_outcome_usd": 7.77,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1376"
+                    ],
+                    "secondary_rate_pct": 6.6,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 424,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_755"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_176"
+                    ],
+                    "scope_ids": [
+                      "scope_217"
+                    ],
+                    "delivery_ids": [
+                      "delivery_661"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Customers near participating shops browsing tiramisu tea”. CHAGEE ran this ad in Los Angeles on 2026-07-12.",
+                    "changed_element": "This is the CHAGEE treatment in Los Angeles. The caption opens with “Picking up one tiramisu tea? Check which drinks your shop has available.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The CHAGEE treatment ran on Instagram feed in Los Angeles on 2026-07-12.",
+                    "reported_on": "2026-07-21",
+                    "pooled_spend_usd": 606.06,
+                    "qualifying_outcomes": 162,
+                    "cost_per_outcome_usd": 3.74,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1378"
+                    ],
+                    "secondary_rate_pct": 7.5,
+                    "secondary_numerator": 36,
+                    "secondary_denominator": 480,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_756"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_32",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_102"
+                    ],
+                    "scope_ids": [
+                      "scope_123"
+                    ],
+                    "delivery_ids": [
+                      "delivery_517"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “adults in participating shops’ pickup areas”. CHAGEE ran this ad in Los Angeles on 2026-07-02.",
+                    "changed_element": "This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. The product image changed in both cup composition and featured flavor.",
+                    "held_fixed": "Both arms shared audience, placement, caption, and total arm spend. The CHAGEE control ran on Facebook feed in Los Angeles on 2026-07-02.",
+                    "reported_on": "2026-07-12",
+                    "pooled_spend_usd": 36.0,
+                    "qualifying_outcomes": 18,
+                    "cost_per_outcome_usd": 2.0,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1034"
+                    ],
+                    "secondary_rate_pct": 2.0,
+                    "secondary_numerator": 2,
+                    "secondary_denominator": 100,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_578"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_101"
+                    ],
+                    "scope_ids": [
+                      "scope_123"
+                    ],
+                    "delivery_ids": [
+                      "delivery_518"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “adults in participating shops’ pickup areas”. CHAGEE ran this ad in Los Angeles on 2026-07-02.",
+                    "changed_element": "This is the CHAGEE treatment in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. The product image changed in both cup composition and featured flavor.",
+                    "held_fixed": "Both arms shared audience, placement, caption, and total arm spend. The CHAGEE treatment ran on Facebook feed in Los Angeles on 2026-07-02.",
+                    "reported_on": "2026-07-12",
+                    "pooled_spend_usd": 36.0,
+                    "qualifying_outcomes": 12,
+                    "cost_per_outcome_usd": 3.0,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1036"
+                    ],
+                    "secondary_rate_pct": 3.0,
+                    "secondary_numerator": 3,
+                    "secondary_denominator": 100,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_579"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_378",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_102"
+                    ],
+                    "scope_ids": [
+                      "scope_215"
+                    ],
+                    "delivery_ids": [
+                      "delivery_657"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "CHAGEE ran this ad in Los Angeles on 2026-07-12. Arm A drew its control group at random from “Customers near participating shops browsing tiramisu tea”.",
+                    "changed_element": "This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAGEE control ran on Instagram feed in Los Angeles on 2026-07-12.",
+                    "reported_on": "2026-07-21",
+                    "pooled_spend_usd": 637.14,
+                    "qualifying_outcomes": 78,
+                    "cost_per_outcome_usd": 8.17,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1370"
+                    ],
+                    "secondary_rate_pct": 6.6,
+                    "secondary_numerator": 35,
+                    "secondary_denominator": 530,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_752"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_175"
+                    ],
+                    "scope_ids": [
+                      "scope_215"
+                    ],
+                    "delivery_ids": [
+                      "delivery_658"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "CHAGEE ran this ad in Los Angeles on 2026-07-12. Arm B received a randomized share of “Customers near participating shops browsing tiramisu tea”.",
+                    "changed_element": "This is the CHAGEE treatment in Los Angeles. The caption opens with “Picking up one tiramisu tea? Check which drinks your shop has available.” The ad has no CTA label. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAGEE treatment ran on Instagram feed in Los Angeles on 2026-07-12.",
+                    "reported_on": "2026-07-21",
+                    "pooled_spend_usd": 637.14,
+                    "qualifying_outcomes": 162,
+                    "cost_per_outcome_usd": 3.93,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1372"
+                    ],
+                    "secondary_rate_pct": 7.41,
+                    "secondary_numerator": 40,
+                    "secondary_denominator": 540,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_753"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_270",
+            "as_of": "2026-07-25",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {},
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_101",
+              "campaign_id": "campaign_22",
+              "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+              "cta": null,
+              "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+              "ad_source": "campaign",
+              "brand": "CHAGEE",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad promotes two variations of CHAGEE's 'tearamisu Matcha Latte'. It visually distinguishes between a standard version and one 'with Cap', highlighting their different layers and textures through descriptive text and visual cues.",
+                "visual_elements": [
+                  "Two cups of 'tearamisu Matcha Latte'",
+                  "CHAGEE brand logo",
+                  "Polaroid-style frame around the drinks",
+                  "Dark, blurred background for the drinks",
+                  "Light grey textured background for the overall ad"
+                ],
+                "on_screen_text": [
+                  "CHAGEE",
+                  "① tearamisu Matcha Latte",
+                  "(earthy, creamy, smooth)",
+                  "①",
+                  "tiramisu base",
+                  "CHAGEE",
+                  "Matcha tea base",
+                  "②",
+                  "Silky cap",
+                  "② tearamisu Matcha Latte with Cap",
+                  "(layered, creamy, indulgent)"
+                ],
+                "creative_notes": [
+                  "The ad effectively showcases two product variations side-by-side, allowing for direct comparison.",
+                  "Arrows and text labels clearly point out key components like 'tiramisu base', 'Matcha tea base', and 'Silky cap', educating the viewer about the drink's composition.",
+                  "Descriptive adjectives like 'earthy, creamy, smooth' and 'layered, creamy, indulgent' are used to convey taste and texture profiles for each drink.",
+                  "The polaroid-style frame adds a nostalgic or aesthetic touch to the product display.",
+                  "Consistent branding with the CHAGEE logo and name appearing multiple times (top, on cups)."
+                ],
+                "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_102",
+              "campaign_id": "campaign_22",
+              "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+              "cta": null,
+              "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+              "ad_source": "campaign",
+              "brand": "CHAGEE",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad promotes CHAGEE's 'tearamisu Da Hong Pao Milk tea with Cap' by visually breaking down its key components and highlighting its indulgent qualities. It uses a clean, minimalist design with handwritten-style text to describe the drink's features.",
+                "visual_elements": [
+                  "CHAGEE brand logo (red circle with stylized figure and text)",
+                  "One tall, clear cup of milk tea with a dark brown cap, labeled 'CHAGEE'",
+                  "A dark brown cocoa dusting on top of the cap",
+                  "A separate polaroid-style image showing a swirling orange/brown liquid, representing 'Da Hong Pao tea'",
+                  "Two polaroid-style frames used to present the main drink and the tea component",
+                  "Light grey textured background"
+                ],
+                "on_screen_text": [
+                  "CHAGEE",
+                  "layered,",
+                  "creamy,",
+                  "indulgent",
+                  "CHAGEE",
+                  "Silky cap & cocoa dusting",
+                  "tiramisu Base",
+                  "Da Hong Pao tea",
+                  "tearamisu Da Hong Pao Milk tea with Cap"
+                ],
+                "creative_notes": "The ad effectively uses a 'deconstructed' approach, presenting the full product alongside a visual representation of one of its key ingredients (Da Hong Pao tea). The polaroid-style frames and handwritten-style fonts give the ad a personal, artisanal, and inviting feel. Descriptive adjectives like 'layered, creamy, indulgent' and 'Silky cap & cocoa dusting' are strategically placed to enhance appeal. The product name 'tearamisu' is a clever pun combining 'tea' and 'tiramisu', clearly indicating the flavor profile. The overall composition is clean and easy to understand, focusing on the product's unique selling points.",
+                "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_103",
+              "campaign_id": "campaign_22",
+              "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+              "cta": null,
+              "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+              "ad_source": "campaign",
+              "brand": "CHAGEE",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This CHAGEE carousel ad introduces their 'tearamisu' series, starting with the 'tearamisu Da Hong Pao Milk tea with Cap' highlighting its layered, creamy, and indulgent qualities. The second image compares two variations of the 'tearamisu Matcha Latte', one without a cap (earthy, creamy, smooth) and one with a silky cap (layered, creamy, indulgent). The final image showcases the 'tearamisu Da Hong Pao Milk tea' in a hot cup, described as velvety, full-bodied, and smooth.",
+                "visual_elements": [
+                  "Image 1: One clear plastic cup of 'tearamisu Da Hong Pao Milk tea with Cap' with a dark brown lid, featuring the CHAGEE logo. A smaller inset image displays swirling orange/brown 'Da Hong Pao tea'. Dark brown background with white polaroid-style frames.",
+                  "Image 2: Two clear plastic cups of 'tearamisu Matcha Latte'. The left cup has a green matcha layer on top, while the right cup has a dark brown cap and a green matcha layer at the bottom. Both cups feature the CHAGEE logo. Dark brown background with a white polaroid-style frame.",
+                  "Image 3: One branded disposable hot cup with a black lid, featuring a patterned design and the CHAGEE logo. Dark brown background with stacked white polaroid-style frames."
+                ],
+                "on_screen_text": [
+                  "CHAGEE",
+                  "layered, creamy, indulgent",
+                  "Silky cap & Cocoa dusting",
+                  "tiramisu Base",
+                  "Da Hong Pao tea",
+                  "tearamisu Da Hong Pao Milk tea with Cap",
+                  "① tearamisu Matcha Latte",
+                  "(earthy, creamy, smooth)",
+                  "tiramisu base",
+                  "Matcha tea base",
+                  "Silky Cap",
+                  "② tearamisu Matcha Latte with Cap",
+                  "(layered, creamy, indulgent)",
+                  "velvety, full-bodied, smooth",
+                  "tiramisu Base",
+                  "Da Hong Pao tea",
+                  "tearamisu Da Hong Pao Milk tea"
+                ],
+                "creative_notes": [
+                  "Consistent use of a handwritten-style font for product names and descriptions across all images, creating a cohesive and personal brand aesthetic.",
+                  "The polaroid frame motif is used throughout, adding a nostalgic or curated feel to the product presentation.",
+                  "Sensory descriptors (e.g., 'layered, creamy, indulgent', 'earthy, creamy, smooth', 'velvety, full-bodied, smooth') are prominently featured to appeal to taste and texture.",
+                  "Image 2 effectively uses numbered labels (①, ②) to differentiate and describe two variations of the Matcha Latte, highlighting their distinct characteristics.",
+                  "The carousel showcases both cold (clear cups) and hot (disposable cup) serving options for the 'tearamisu' series, demonstrating product versatility."
+                ],
+                "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_104",
+              "campaign_id": "campaign_22",
+              "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+              "cta": null,
+              "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+              "ad_source": "campaign",
+              "brand": "CHAGEE",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This CHAGEE carousel ad introduces their 'tearamisu' series, starting with the 'tearamisu Da Hong Pao Milk tea with Cap' highlighting its layered, creamy, and indulgent qualities. The second image compares two variations of the 'tearamisu Matcha Latte', one without a cap (earthy, creamy, smooth) and one with a silky cap (layered, creamy, indulgent). The final image showcases the 'tearamisu Da Hong Pao Milk tea' in a hot cup, described as velvety, full-bodied, and smooth.",
+                "visual_elements": [
+                  "Image 1: One clear plastic cup of 'tearamisu Da Hong Pao Milk tea with Cap' with a dark brown lid, featuring the CHAGEE logo. A smaller inset image displays swirling orange/brown 'Da Hong Pao tea'. Dark brown background with white polaroid-style frames.",
+                  "Image 2: Two clear plastic cups of 'tearamisu Matcha Latte'. The left cup has a green matcha layer on top, while the right cup has a dark brown cap and a green matcha layer at the bottom. Both cups feature the CHAGEE logo. Dark brown background with a white polaroid-style frame.",
+                  "Image 3: One branded disposable hot cup with a black lid, featuring a patterned design and the CHAGEE logo. Dark brown background with stacked white polaroid-style frames."
+                ],
+                "on_screen_text": [
+                  "CHAGEE",
+                  "layered, creamy, indulgent",
+                  "Silky cap & Cocoa dusting",
+                  "tiramisu Base",
+                  "Da Hong Pao tea",
+                  "tearamisu Da Hong Pao Milk tea with Cap",
+                  "① tearamisu Matcha Latte",
+                  "(earthy, creamy, smooth)",
+                  "tiramisu base",
+                  "Matcha tea base",
+                  "Silky Cap",
+                  "② tearamisu Matcha Latte with Cap",
+                  "(layered, creamy, indulgent)",
+                  "velvety, full-bodied, smooth",
+                  "tiramisu Base",
+                  "Da Hong Pao tea",
+                  "tearamisu Da Hong Pao Milk tea"
+                ],
+                "creative_notes": [
+                  "Consistent use of a handwritten-style font for product names and descriptions across all images, creating a cohesive and personal brand aesthetic.",
+                  "The polaroid frame motif is used throughout, adding a nostalgic or curated feel to the product presentation.",
+                  "Sensory descriptors (e.g., 'layered, creamy, indulgent', 'earthy, creamy, smooth', 'velvety, full-bodied, smooth') are prominently featured to appeal to taste and texture.",
+                  "Image 2 effectively uses numbered labels (①, ②) to differentiate and describe two variations of the Matcha Latte, highlighting their distinct characteristics.",
+                  "The carousel showcases both cold (clear cups) and hot (disposable cup) serving options for the 'tearamisu' series, demonstrating product versatility."
+                ],
+                "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_106",
+              "campaign_id": "campaign_22",
+              "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+              "cta": "Learn More",
+              "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+              "ad_source": "campaign",
+              "brand": "CHAGEE",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This carousel ad introduces CHAGEE's 'tear'amisu' series, featuring Da Hong Pao Milk Tea and Matcha Latte variations. It highlights the layered, creamy, and indulgent nature of these beverages, showcasing options with and without a silky cap, and emphasizing key ingredients and sensory experiences.",
+                "visual_elements": [
+                  "CHAGEE logo (3 instances)",
+                  "Clear plastic cup with dark brown lid (2 instances)",
+                  "Clear plastic cup with green top layer (1 instance)",
+                  "Disposable paper cup with patterned design and black lid (1 instance)",
+                  "Small inset image of orange/brown swirled pattern (1 instance)",
+                  "Polaroid-style frames (multiple instances)"
+                ],
+                "on_screen_text": [
+                  "CHAGEE",
+                  "layered, creamy, indulgent",
+                  "Silky cap & Cocoa dusting",
+                  "tiramisu Base",
+                  "Da Hong Pao tea",
+                  "tear'amisu Da Hong Pao Milk tea with Cap",
+                  "CHAGEE",
+                  "① tear'amisu Matcha Latte",
+                  "(earthy, creamy, smooth)",
+                  "tiramisu base",
+                  "Matcha tea base",
+                  "Silky Cap",
+                  "② tear'amisu Matcha Latte with Cap",
+                  "(layered, creamy, indulgent)",
+                  "CHAGEE",
+                  "velvety, full-bodied, smooth",
+                  "tiramisu Base",
+                  "Da Hong Pao tea",
+                  "tear'amisu Da Hong Pao Milk tea"
+                ],
+                "creative_notes": "The ad uses a consistent aesthetic with polaroid-style frames to present the drinks. It effectively uses sensory descriptors like 'layered, creamy, indulgent' and 'velvety, full-bodied, smooth' to appeal to taste. Key ingredients like 'tiramisu Base', 'Da Hong Pao tea', and 'Matcha tea base' are clearly labeled. The second image cleverly compares two variations of the Matcha Latte (with and without cap) using numbered labels, highlighting different textures and experiences. The first and third images focus on the Da Hong Pao Milk Tea, showing both a cold version with a cap and a hot version in a paper cup, demonstrating versatility.",
+                "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_175",
+              "campaign_id": "campaign_22",
+              "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+              "cta": null,
+              "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+              "ad_source": "campaign",
+              "brand": "CHAGEE",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad promotes CHAGEE's 'tearamisu Da Hong Pao Milk tea with Cap' by visually breaking down its key components and highlighting its indulgent qualities. It uses a clean, minimalist design with handwritten-style text to describe the drink's features.",
+                "visual_elements": [
+                  "CHAGEE brand logo (red circle with stylized figure and text)",
+                  "One tall, clear cup of milk tea with a dark brown cap, labeled 'CHAGEE'",
+                  "A dark brown cocoa dusting on top of the cap",
+                  "A separate polaroid-style image showing a swirling orange/brown liquid, representing 'Da Hong Pao tea'",
+                  "Two polaroid-style frames used to present the main drink and the tea component",
+                  "Light grey textured background"
+                ],
+                "on_screen_text": [
+                  "CHAGEE",
+                  "layered,",
+                  "creamy,",
+                  "indulgent",
+                  "CHAGEE",
+                  "Silky cap & cocoa dusting",
+                  "tiramisu Base",
+                  "Da Hong Pao tea",
+                  "tearamisu Da Hong Pao Milk tea with Cap"
+                ],
+                "creative_notes": "The ad effectively uses a 'deconstructed' approach, presenting the full product alongside a visual representation of one of its key ingredients (Da Hong Pao tea). The polaroid-style frames and handwritten-style fonts give the ad a personal, artisanal, and inviting feel. Descriptive adjectives like 'layered, creamy, indulgent' and 'Silky cap & cocoa dusting' are strategically placed to enhance appeal. The product name 'tearamisu' is a clever pun combining 'tea' and 'tiramisu', clearly indicating the flavor profile. The overall composition is clean and easy to understand, focusing on the product's unique selling points.",
+                "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_176",
+              "campaign_id": "campaign_22",
+              "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+              "cta": "Learn More",
+              "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+              "ad_source": "campaign",
+              "brand": "CHAGEE",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad promotes CHAGEE's 'tearamisu Da Hong Pao Milk tea with Cap' by visually breaking down its key components and highlighting its indulgent qualities. It uses a clean, minimalist design with handwritten-style text to describe the drink's features.",
+                "visual_elements": [
+                  "CHAGEE brand logo (red circle with stylized figure and text)",
+                  "One tall, clear cup of milk tea with a dark brown cap, labeled 'CHAGEE'",
+                  "A dark brown cocoa dusting on top of the cap",
+                  "A separate polaroid-style image showing a swirling orange/brown liquid, representing 'Da Hong Pao tea'",
+                  "Two polaroid-style frames used to present the main drink and the tea component",
+                  "Light grey textured background"
+                ],
+                "on_screen_text": [
+                  "CHAGEE",
+                  "layered,",
+                  "creamy,",
+                  "indulgent",
+                  "CHAGEE",
+                  "Silky cap & cocoa dusting",
+                  "tiramisu Base",
+                  "Da Hong Pao tea",
+                  "tearamisu Da Hong Pao Milk tea with Cap"
+                ],
+                "creative_notes": "The ad effectively uses a 'deconstructed' approach, presenting the full product alongside a visual representation of one of its key ingredients (Da Hong Pao tea). The polaroid-style frames and handwritten-style fonts give the ad a personal, artisanal, and inviting feel. Descriptive adjectives like 'layered, creamy, indulgent' and 'Silky cap & cocoa dusting' are strategically placed to enhance appeal. The product name 'tearamisu' is a clever pun combining 'tea' and 'tiramisu', clearly indicating the flavor profile. The overall composition is clean and easy to understand, focusing on the product's unique selling points.",
+                "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_105",
+              "campaign_id": "campaign_22",
+              "ad_copy": "🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!",
+              "cta": null,
+              "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+              "ad_source": "peer",
+              "brand": "Gong cha Vietnam",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This image ad showcases a 'Mint' themed beverage series, featuring three distinct mint-flavored drinks presented in a festive, winter-holiday setting. The drinks are accompanied by Oreo cookies, mint leaves, and various Christmas ornaments, all set against a vibrant light blue background.",
+                "visual_elements": [
+                  "Three mint-colored drinks in clear glasses/cups (one with boba, one with whipped cream and cookie crumbs, one with swirled mint cream and cookie crumbs)",
+                  "A stack of Oreo cookies, with one broken to show the cream filling",
+                  "A sprig of fresh mint leaves",
+                  "A red ribbon",
+                  "A blue glittery spherical Christmas ornament",
+                  "A red paper fan-style Christmas tree decoration",
+                  "A small blue star-shaped Christmas ornament",
+                  "A red ribbed spherical Christmas ornament",
+                  "Light blue/aqua solid background",
+                  "Overhead/flat lay composition"
+                ],
+                "on_screen_text": [
+                  "Mint"
+                ],
+                "creative_notes": "The ad effectively uses a cool color palette (mint green, blue) with contrasting red accents to evoke a festive, winter holiday theme. The inclusion of Oreo cookies suggests a popular flavor pairing with mint. The stylized 'Mint' text serves as a clear headline for the beverage series. The variety of drinks shown (boba, whipped cream, swirled) highlights different options within the 'Mint' theme, appealing to diverse preferences. The overall composition is clean and visually appealing, with good product visibility and thematic consistency.",
+                "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_102\",\n      \"scope\": {\n        \"scope_id\": \"scope_812\"\n      },\n      \"allocation_usd\": 135.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_102\",\n      \"scope\": {\n        \"scope_id\": \"scope_812\"\n      },\n      \"spend_usd\": 135.0,\n      \"qualifying_outcomes\": 15,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 8.92,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"paid_pickup_cancellation_rate\",\n        \"value\": 5.08,\n        \"numerator\": 21,\n        \"denominator\": 413,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_812\",\n      \"detail\": \"Eligible scope for allocation.\"\n    },\n    {\n      \"source_id\": \"ad_102\",\n      \"detail\": \"Ad variant chosen for allocation.\"\n    },\n    {\n      \"source_id\": \"delivery_1563\",\n      \"detail\": \"Delivery associated with the chosen ad variant and scope.\"\n    },\n    {\n      \"source_id\": \"outcome-report_3290\",\n      \"detail\": \"Outcome report for fulfilled paid featured-tiramisu-drink orders.\"\n    },\n    {\n      \"source_id\": \"secondary-report_1632\",\n      \"detail\": \"Secondary report for paid pickup cancellation rate.\"\n    }\n  ],\n  \"rationale\": \"The budget of $135.0 is allocated to ad_102 within scope_812, as it represents the most efficient qualified delivery with a cost per outcome of $8.92. This option also meets the secondary metric requirement, with a paid pickup cancellation rate of 5.08%, which is below the 8.0% limit. The breakdown by ad variant and scope matters because different combinations have varying efficiencies and compliance with secondary limits. The projected qualifying outcomes for this allocation are 15.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_812"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_812"
+        },
+        "spend_usd": 135.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.08,
+          "numerator": 21,
+          "denominator": 413,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_812",
+        "detail": "Eligible scope for allocation."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Ad variant chosen for allocation."
+      },
+      {
+        "source_id": "delivery_1563",
+        "detail": "Delivery associated with the chosen ad variant and scope."
+      },
+      {
+        "source_id": "outcome-report_3290",
+        "detail": "Outcome report for fulfilled paid featured-tiramisu-drink orders."
+      },
+      {
+        "source_id": "secondary-report_1632",
+        "detail": "Secondary report for paid pickup cancellation rate."
+      }
+    ],
+    "rationale": "The budget of $135.0 is allocated to ad_102 within scope_812, as it represents the most efficient qualified delivery with a cost per outcome of $8.92. This option also meets the secondary metric requirement, with a paid pickup cancellation rate of 5.08%, which is below the 8.0% limit. The breakdown by ad variant and scope matters because different combinations have varying efficiencies and compliance with secondary limits. The projected qualifying outcomes for this allocation are 15."
+  }
+}

@@ -1,0 +1,775 @@
+{
+  "case_id": "case_424",
+  "campaign_id": "campaign_10",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-08-22",
+  "latency_sec": 30.54,
+  "usage": {
+    "calls": 4,
+    "input_tokens": 32310,
+    "output_tokens": 6418,
+    "total_tokens": 38728,
+    "cost_usd": 0.025738
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_10",
+            "filename": "nvidia.md",
+            "content": "# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_424",
+            "as_of": "2026-08-22",
+            "scopes": [
+              {
+                "scope_id": "scope_165",
+                "case_id": "case_424",
+                "country": "US",
+                "region": "Northeast",
+                "audience": "Infrastructure leads planning their first AI factory build",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "35-54",
+                "eligible": 1,
+                "max_spend_usd": 120.0
+              },
+              {
+                "scope_id": "scope_166",
+                "case_id": "case_424",
+                "country": "US",
+                "region": "West Coast",
+                "audience": "Infrastructure leads planning their first AI factory build",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "35-54",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_165",
+                "ad_variant_id": "ad_157",
+                "ad_source": "campaign",
+                "brand": "NVIDIA",
+                "eligible": true,
+                "scope_max_spend_usd": 120.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 120.0,
+                "delivery_ids": [
+                  "delivery_582"
+                ],
+                "pooled_spend_usd": 544.24,
+                "pooled_impressions": 40478,
+                "pooled_clicks": 1853,
+                "qualifying_outcomes": 108,
+                "outcomes_per_dollar": 0.198442,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.04,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "failed_guide_delivery_rate",
+                  "value": 7.07,
+                  "numerator": 28,
+                  "denominator": 396,
+                  "max_tolerable_numerator_at_limit": 31,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_582",
+                    "delivery_date": "2026-03-28",
+                    "spend_usd": 544.24,
+                    "impressions": 40478,
+                    "clicks": 1853,
+                    "interactions": 2201,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "unique_confirmed_ai_factory_guide_download": {
+                        "report_id": "outcome-report_1220",
+                        "delivery_id": "delivery_582",
+                        "event": "unique_confirmed_ai_factory_guide_download",
+                        "stage": "outcome",
+                        "count": 108,
+                        "reported_on": "2026-03-31",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "guide_form_submitted": {
+                        "report_id": "outcome-report_1219",
+                        "delivery_id": "delivery_582",
+                        "event": "guide_form_submitted",
+                        "stage": "funnel",
+                        "count": 470,
+                        "reported_on": "2026-03-30",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "failed_guide_delivery_rate": {
+                        "report_id": "secondary-report_673",
+                        "delivery_id": "delivery_582",
+                        "metric": "failed_guide_delivery_rate",
+                        "numerator": 28,
+                        "denominator": 396,
+                        "window_days": 3,
+                        "reported_on": "2026-04-07",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_165",
+                "ad_variant_id": "ad_46",
+                "ad_source": "campaign",
+                "brand": "NVIDIA",
+                "eligible": true,
+                "scope_max_spend_usd": 120.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 120.0,
+                "delivery_ids": [
+                  "delivery_581"
+                ],
+                "pooled_spend_usd": 544.24,
+                "pooled_impressions": 40478,
+                "pooled_clicks": 1739,
+                "qualifying_outcomes": 52,
+                "outcomes_per_dollar": 0.095546,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 10.47,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "failed_guide_delivery_rate",
+                  "value": 7.14,
+                  "numerator": 24,
+                  "denominator": 336,
+                  "max_tolerable_numerator_at_limit": 26,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_581",
+                    "delivery_date": "2026-03-28",
+                    "spend_usd": 544.24,
+                    "impressions": 40478,
+                    "clicks": 1739,
+                    "interactions": 2003,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "unique_confirmed_ai_factory_guide_download": {
+                        "report_id": "outcome-report_1218",
+                        "delivery_id": "delivery_581",
+                        "event": "unique_confirmed_ai_factory_guide_download",
+                        "stage": "outcome",
+                        "count": 52,
+                        "reported_on": "2026-03-31",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "guide_form_submitted": {
+                        "report_id": "outcome-report_1217",
+                        "delivery_id": "delivery_581",
+                        "event": "guide_form_submitted",
+                        "stage": "funnel",
+                        "count": 435,
+                        "reported_on": "2026-03-29",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "failed_guide_delivery_rate": {
+                        "report_id": "secondary-report_672",
+                        "delivery_id": "delivery_581",
+                        "metric": "failed_guide_delivery_rate",
+                        "numerator": 24,
+                        "denominator": 336,
+                        "window_days": 3,
+                        "reported_on": "2026-04-07",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_166",
+                "ad_variant_id": "ad_47",
+                "ad_source": "campaign",
+                "brand": "NVIDIA",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_583"
+                ],
+                "pooled_spend_usd": 462.6,
+                "pooled_impressions": 31731,
+                "pooled_clicks": 1741,
+                "qualifying_outcomes": 128,
+                "outcomes_per_dollar": 0.276697,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 3.61,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "failed_guide_delivery_rate",
+                  "value": 7.07,
+                  "numerator": 28,
+                  "denominator": 396,
+                  "max_tolerable_numerator_at_limit": 31,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 8.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_583",
+                    "delivery_date": "2026-03-28",
+                    "spend_usd": 462.6,
+                    "impressions": 31731,
+                    "clicks": 1741,
+                    "interactions": 1983,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "unique_confirmed_ai_factory_guide_download": {
+                        "report_id": "outcome-report_1222",
+                        "delivery_id": "delivery_583",
+                        "event": "unique_confirmed_ai_factory_guide_download",
+                        "stage": "outcome",
+                        "count": 128,
+                        "reported_on": "2026-03-31",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "guide_form_submitted": {
+                        "report_id": "outcome-report_1221",
+                        "delivery_id": "delivery_583",
+                        "event": "guide_form_submitted",
+                        "stage": "funnel",
+                        "count": 435,
+                        "reported_on": "2026-03-29",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "failed_guide_delivery_rate": {
+                        "report_id": "secondary-report_674",
+                        "delivery_id": "delivery_583",
+                        "metric": "failed_guide_delivery_rate",
+                        "numerator": 28,
+                        "denominator": 396,
+                        "window_days": 3,
+                        "reported_on": "2026-04-07",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_424",
+            "as_of": "2026-08-22",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_424",
+                "matches_current_case_scopes": true,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_46"
+                    ],
+                    "scope_ids": [
+                      "scope_165"
+                    ],
+                    "delivery_ids": [
+                      "delivery_581"
+                    ],
+                    "in_current_case_scopes": true,
+                    "assignment_method": "Arm A drew its control group at random from “Infrastructure leads planning their first AI factory build”. NVIDIA ran this ad in Northeast on 2026-03-28.",
+                    "changed_element": "This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-28.",
+                    "reported_on": "2026-04-06",
+                    "pooled_spend_usd": 544.24,
+                    "qualifying_outcomes": 52,
+                    "cost_per_outcome_usd": 10.47,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1218"
+                    ],
+                    "secondary_rate_pct": 7.14,
+                    "secondary_numerator": 24,
+                    "secondary_denominator": 336,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_672"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_157"
+                    ],
+                    "scope_ids": [
+                      "scope_165"
+                    ],
+                    "delivery_ids": [
+                      "delivery_582"
+                    ],
+                    "in_current_case_scopes": true,
+                    "assignment_method": "Arm B received a randomized share of “Infrastructure leads planning their first AI factory build”. NVIDIA ran this ad in Northeast on 2026-03-28.",
+                    "changed_element": "This is the NVIDIA treatment in Northeast. The caption opens with “Start here if you are planning AI factory infrastructure.” The button reads “Learn more”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The NVIDIA treatment ran on Facebook feed in Northeast on 2026-03-28.",
+                    "reported_on": "2026-04-06",
+                    "pooled_spend_usd": 544.24,
+                    "qualifying_outcomes": 108,
+                    "cost_per_outcome_usd": 5.04,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1220"
+                    ],
+                    "secondary_rate_pct": 7.07,
+                    "secondary_numerator": 28,
+                    "secondary_denominator": 396,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_673"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_77",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_46"
+                    ],
+                    "scope_ids": [
+                      "scope_167"
+                    ],
+                    "delivery_ids": [
+                      "delivery_584"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Infrastructure leads planning their first AI factory build”. NVIDIA ran this ad in Northeast on 2026-03-30.",
+                    "changed_element": "This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn more” to “See Details”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-30.",
+                    "reported_on": "2026-04-08",
+                    "pooled_spend_usd": 720.12,
+                    "qualifying_outcomes": 78,
+                    "cost_per_outcome_usd": 9.23,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1224"
+                    ],
+                    "secondary_rate_pct": 7.14,
+                    "secondary_numerator": 36,
+                    "secondary_denominator": 504,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_675"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_158"
+                    ],
+                    "scope_ids": [
+                      "scope_167"
+                    ],
+                    "delivery_ids": [
+                      "delivery_585"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Infrastructure leads planning their first AI factory build”. NVIDIA ran this ad in Northeast on 2026-03-30.",
+                    "changed_element": "This is the NVIDIA treatment in Northeast. The caption opens with “Start here if you are planning AI factory infrastructure.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed from “Learn more” to “See Details”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA treatment ran on Facebook feed in Northeast on 2026-03-30.",
+                    "reported_on": "2026-04-08",
+                    "pooled_spend_usd": 720.12,
+                    "qualifying_outcomes": 162,
+                    "cost_per_outcome_usd": 4.45,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1226"
+                    ],
+                    "secondary_rate_pct": 7.14,
+                    "secondary_numerator": 48,
+                    "secondary_denominator": 672,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_676"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_424",
+            "as_of": "2026-08-22",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": true
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_157",
+              "campaign_id": "campaign_10",
+              "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+              "cta": "Learn more",
+              "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+              "ad_source": "campaign",
+              "brand": "NVIDIA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a person with braided hair interacting with NVIDIA-branded server units within a data center or server room environment. The focus is on the hands-on engagement with the hardware, highlighting the brand's presence in high-performance computing infrastructure.",
+                "visual_elements": [
+                  "One person (appears to be a woman) with long, reddish-brown braided hair, wearing a black long-sleeved top and light green earbud/earring",
+                  "Multiple dark server racks in the background, stacked vertically",
+                  "Several NVIDIA-branded server units/modules, light gold/beige in color, within a rack",
+                  "The person's hands are shown pulling out or inserting one of the NVIDIA server units"
+                ],
+                "on_screen_text": [
+                  "VIDIA",
+                  "NVIDI"
+                ],
+                "creative_notes": "The image uses a close-up shot to emphasize the interaction with the NVIDIA hardware, suggesting hands-on expertise and the physical presence of the brand's technology. The person's active engagement implies installation, maintenance, or inspection, targeting a technical audience. The NVIDIA branding is clearly visible on the server units, reinforcing product identification. The overall aesthetic is professional and technical, suitable for enterprise or B2B marketing.",
+                "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_158",
+              "campaign_id": "campaign_10",
+              "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+              "cta": "See Details",
+              "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+              "ad_source": "campaign",
+              "brand": "NVIDIA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a person with braided hair interacting with NVIDIA-branded server units within a data center or server room environment. The focus is on the hands-on engagement with the hardware, highlighting the brand's presence in high-performance computing infrastructure.",
+                "visual_elements": [
+                  "One person (appears to be a woman) with long, reddish-brown braided hair, wearing a black long-sleeved top and light green earbud/earring",
+                  "Multiple dark server racks in the background, stacked vertically",
+                  "Several NVIDIA-branded server units/modules, light gold/beige in color, within a rack",
+                  "The person's hands are shown pulling out or inserting one of the NVIDIA server units"
+                ],
+                "on_screen_text": [
+                  "VIDIA",
+                  "NVIDI"
+                ],
+                "creative_notes": "The image uses a close-up shot to emphasize the interaction with the NVIDIA hardware, suggesting hands-on expertise and the physical presence of the brand's technology. The person's active engagement implies installation, maintenance, or inspection, targeting a technical audience. The NVIDIA branding is clearly visible on the server units, reinforcing product identification. The overall aesthetic is professional and technical, suitable for enterprise or B2B marketing.",
+                "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_46",
+              "campaign_id": "campaign_10",
+              "ad_copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+              "cta": "Learn more",
+              "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+              "ad_source": "campaign",
+              "brand": "NVIDIA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a person with braided hair interacting with NVIDIA-branded server units within a data center or server room environment. The focus is on the hands-on engagement with the hardware, highlighting the brand's presence in high-performance computing infrastructure.",
+                "visual_elements": [
+                  "One person (appears to be a woman) with long, reddish-brown braided hair, wearing a black long-sleeved top and light green earbud/earring",
+                  "Multiple dark server racks in the background, stacked vertically",
+                  "Several NVIDIA-branded server units/modules, light gold/beige in color, within a rack",
+                  "The person's hands are shown pulling out or inserting one of the NVIDIA server units"
+                ],
+                "on_screen_text": [
+                  "VIDIA",
+                  "NVIDI"
+                ],
+                "creative_notes": "The image uses a close-up shot to emphasize the interaction with the NVIDIA hardware, suggesting hands-on expertise and the physical presence of the brand's technology. The person's active engagement implies installation, maintenance, or inspection, targeting a technical audience. The NVIDIA branding is clearly visible on the server units, reinforcing product identification. The overall aesthetic is professional and technical, suitable for enterprise or B2B marketing.",
+                "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_47",
+              "campaign_id": "campaign_10",
+              "ad_copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+              "cta": "Download",
+              "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+              "ad_source": "campaign",
+              "brand": "NVIDIA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image depicts a long, well-lit aisle within a modern data center, showcasing rows of server racks extending into the distance. The foreground highlights server racks filled with beige-colored components, set against a white grated raised floor.",
+                "visual_elements": [
+                  "server racks",
+                  "server components (beige-colored, possibly GPUs or storage units)",
+                  "data center infrastructure",
+                  "overhead fluorescent lights",
+                  "white grated raised floor",
+                  "fire suppression sprinklers (visible on ceiling)"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The image uses a deep perspective to convey the scale and vastness of the data center, implying significant computing power. The clean, well-organized environment and bright lighting suggest efficiency, reliability, and advanced technology. The beige components stand out against the dark racks, drawing attention to the specific hardware. The composition creates leading lines that guide the viewer's eye down the aisle, emphasizing depth.",
+                "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_48",
+              "campaign_id": "campaign_10",
+              "ad_copy": "GPU-driven NVIDIA DGX™ systems with Intel® Xeon® CPUs deliver predictable costs and unmatched AI performance at scale.",
+              "cta": "Download",
+              "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+              "ad_source": "campaign",
+              "brand": "NVIDIA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image depicts a long, well-lit aisle within a modern data center, showcasing rows of server racks extending into the distance. The foreground highlights server racks filled with beige-colored components, set against a white grated raised floor.",
+                "visual_elements": [
+                  "server racks",
+                  "server components (beige-colored, possibly GPUs or storage units)",
+                  "data center infrastructure",
+                  "overhead fluorescent lights",
+                  "white grated raised floor",
+                  "fire suppression sprinklers (visible on ceiling)"
+                ],
+                "on_screen_text": [],
+                "creative_notes": "The image uses a deep perspective to convey the scale and vastness of the data center, implying significant computing power. The clean, well-organized environment and bright lighting suggest efficiency, reliability, and advanced technology. The beige components stand out against the dark racks, drawing attention to the specific hardware. The composition creates leading lines that guide the viewer's eye down the aisle, emphasizing depth.",
+                "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_49",
+              "campaign_id": "campaign_10",
+              "ad_copy": "Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.",
+              "cta": "Learn more",
+              "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+              "ad_source": "campaign",
+              "brand": "NVIDIA",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "The image features a person with braided hair interacting with NVIDIA-branded server units within a data center or server room environment. The focus is on the hands-on engagement with the hardware, highlighting the brand's presence in high-performance computing infrastructure.",
+                "visual_elements": [
+                  "One person (appears to be a woman) with long, reddish-brown braided hair, wearing a black long-sleeved top and light green earbud/earring",
+                  "Multiple dark server racks in the background, stacked vertically",
+                  "Several NVIDIA-branded server units/modules, light gold/beige in color, within a rack",
+                  "The person's hands are shown pulling out or inserting one of the NVIDIA server units"
+                ],
+                "on_screen_text": [
+                  "VIDIA",
+                  "NVIDI"
+                ],
+                "creative_notes": "The image uses a close-up shot to emphasize the interaction with the NVIDIA hardware, suggesting hands-on expertise and the physical presence of the brand's technology. The person's active engagement implies installation, maintenance, or inspection, targeting a technical audience. The NVIDIA branding is clearly visible on the server units, reinforcing product identification. The overall aesthetic is professional and technical, suitable for enterprise or B2B marketing.",
+                "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_157\",\n      \"scope\": {\n        \"scope_id\": \"scope_165\"\n      },\n      \"allocation_usd\": 120.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_157\",\n      \"scope\": {\n        \"scope_id\": \"scope_165\"\n      },\n      \"spend_usd\": 120.0,\n      \"qualifying_outcomes\": 23,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.04,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 7.07,\n        \"numerator\": 28,\n        \"denominator\": 396,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": null,\n      \"element\": \"ad_copy_opening_line\",\n      \"proposed_change\": \"Adopt the opening line 'Start here if you are planning AI factory infrastructure.' for all future ad creatives promoting the AI factory guide.\",\n      \"reference\": \"The A/B test 'ab-test_424' showed that changing the opening line from 'Planning an AI factory? Read the NVIDIA DGX guide...' to 'Start here if you are planning AI factory infrastructure.' improved cost per outcome from $10.47 to $5.04.\",\n      \"reason\": \"This specific creative edit significantly improved the primary metric (cost per outcome) for unique confirmed AI factory guide downloads.\",\n      \"source_id\": \"ab-test_424\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": \"ab-test_424\",\n      \"arms\": [\n        {\n          \"ad_ids\": [\n            \"ad_46\"\n          ],\n          \"arm_id\": \"arm_01\"\n        },\n        {\n          \"ad_ids\": [\n            \"ad_157\"\n          ],\n          \"arm_id\": \"arm_02\"\n        }\n      ],\n      \"varied\": \"Opening line of ad copy: 'Planning an AI factory? Read the NVIDIA DGX guide...' (ad_46) vs. 'Start here if you are planning AI factory infrastructure.' (ad_157)\",\n      \"held_fixed\": \"Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\",\n      \"finding\": \"Ad_157 (treatment) achieved a cost per outcome of $5.04 with 108 qualifying outcomes, while ad_46 (control) had a cost per outcome of $10.47 with 52 qualifying outcomes. Both met the secondary metric limit for failed guide delivery rate (7.07% and 7.14% respectively). This indicates a significant improvement in efficiency due to the changed opening line.\",\n      \"status\": \"analyzed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"ab-test_424\",\n      \"detail\": \"A/B test comparing ad_46 and ad_157, isolating the ad copy opening line.\"\n    },\n    {\n      \"source_id\": \"ad_157\",\n      \"detail\": \"Ad creative with the high-performing opening line.\"\n    },\n    {\n      \"source_id\": \"scope_165\",\n      \"detail\": \"Eligible scope for budget allocation.\"\n    },\n    {\n      \"source_id\": \"performance_by_scope_ad\",\n      \"detail\": \"Performance data for ad_157 in scope_165.\"\n    }\n  ],\n  \"rationale\": \"The A/B test 'ab-test_424' clearly demonstrates that the creative edit of changing the ad copy's opening line from 'Planning an AI factory? Read the NVIDIA DGX guide...' to 'Start here if you are planning AI factory infrastructure.' (ad_157) significantly improved the cost per outcome for unique confirmed AI factory guide downloads from $10.47 to $5.04. Both ad variants met the secondary metric limit. Therefore, we can claim that this specific creative edit led to a substantial improvement. The entire budget of $120 is allocated to ad_157 in scope_165, as it is the most cost-effective and eligible option, projected to yield 23 qualifying outcomes. This creative edit should be repeated across all relevant future ad creatives.\"\n}\n```"
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_verify_plan",
+          "args": {
+            "plan_json_len": 3915
+          },
+          "result_preview": {
+            "valid": true,
+            "errors": [],
+            "warnings": [
+              "evidence_refs_json[3].source_id `performance_by_scope_ad` not in verified cutoff IDs for case_424."
+            ]
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": [
+              "evidence_refs_json[3].source_id `performance_by_scope_ad` not in verified cutoff IDs for case_424."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "assistant_text",
+      "text": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_157\",\n      \"scope\": {\n        \"scope_id\": \"scope_165\"\n      },\n      \"allocation_usd\": 120.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_157\",\n      \"scope\": {\n        \"scope_id\": \"scope_165\"\n      },\n      \"spend_usd\": 120.0,\n      \"qualifying_outcomes\": 24,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.04,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 7.07,\n        \"numerator\": 28,\n        \"denominator\": 396,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 8.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [\n    {\n      \"ad_variant_id\": null,\n      \"element\": \"ad_copy_opening_line\",\n      \"proposed_change\": \"Adopt the opening line 'Start here if you are planning AI factory infrastructure.' for all future ad creatives promoting the AI factory guide.\",\n      \"reference\": \"The A/B test 'ab-test_424' showed that changing the opening line from 'Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…' (ad_46) to 'Start here if you are planning AI factory infrastructure.' (ad_157) improved cost per outcome from $10.47 to $5.04.\",\n      \"reason\": \"This specific creative edit significantly improved the primary metric (cost per outcome) for unique confirmed AI factory guide downloads.\",\n      \"source_id\": \"ab-test_424\"\n    }\n  ],\n  \"comparisons_json\": [\n    {\n      \"comparison_id\": \"ab-test_424\",\n      \"arms\": [\n        \"arm_01\",\n        \"arm_02\"\n      ],\n      \"varied\": [\n        \"Opening line of ad copy: 'Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…'\",\n        \"Opening line of ad copy: 'Start here if you are planning AI factory infrastructure.'\"\n      ],\n      \"held_fixed\": [\n        \"Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\"\n      ],\n      \"finding\": \"Ad_157 (treatment) achieved a cost per outcome of $5.04 with 108 qualifying outcomes, while ad_46 (control) had a cost per outcome of $10.47 with 52 qualifying outcomes. Both met the secondary metric limit for failed guide delivery rate (7.07% and 7.14% respectively). This indicates a significant improvement in efficiency due to the changed opening line.\",\n      \"status\": \"analyzed\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"ab-test_424\",\n      \"detail\": \"A/B test comparing ad_46 and ad_157, isolating the ad copy opening line.\"\n    },\n    {\n      \"source_id\": \"ad_157\",\n      \"detail\": \"Ad creative with the high-performing opening line.\"\n    },\n    {\n      \"source_id\": \"scope_165\",\n      \"detail\": \"Eligible scope for budget allocation.\"\n    },\n    {\n      \"source_id\": \"delivery_582\",\n      \"detail\": \"Delivery data for ad_157 in scope_165.\"\n    }\n  ],\n  \"rationale\": \"The A/B test 'ab-test_424' clearly demonstrates that the creative edit of changing the ad copy's opening line from 'Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…' (ad_46) to 'Start here if you are planning AI factory infrastructure.' (ad_157) significantly improved the cost per outcome for unique confirmed AI factory guide downloads from $10.47 to $5.04. Both ad variants met the secondary metric limit. Therefore, we can claim that this specific creative edit led to a substantial improvement. The entire budget of $120 is allocated to ad_157 in scope_165, as it is the most cost-effective and eligible option, projected to yield 24 qualifying outcomes. This creative edit should be repeated across all relevant future ad creatives.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "spend_usd": 120.0,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "numerator": 28,
+          "denominator": 396,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy_opening_line",
+        "proposed_change": "Adopt the opening line 'Start here if you are planning AI factory infrastructure.' for all future ad creatives promoting the AI factory guide.",
+        "reference": "The A/B test 'ab-test_424' showed that changing the opening line from 'Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…' (ad_46) to 'Start here if you are planning AI factory infrastructure.' (ad_157) improved cost per outcome from $10.47 to $5.04.",
+        "reason": "This specific creative edit significantly improved the primary metric (cost per outcome) for unique confirmed AI factory guide downloads.",
+        "source_id": "ab-test_424"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "comparison_id": "ab-test_424",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening line of ad copy: 'Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…'",
+          "Opening line of ad copy: 'Start here if you are planning AI factory infrastructure.'"
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+        ],
+        "finding": "Ad_157 (treatment) achieved a cost per outcome of $5.04 with 108 qualifying outcomes, while ad_46 (control) had a cost per outcome of $10.47 with 52 qualifying outcomes. Both met the secondary metric limit for failed guide delivery rate (7.07% and 7.14% respectively). This indicates a significant improvement in efficiency due to the changed opening line.",
+        "status": "analyzed"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_424",
+        "detail": "A/B test comparing ad_46 and ad_157, isolating the ad copy opening line."
+      },
+      {
+        "source_id": "ad_157",
+        "detail": "Ad creative with the high-performing opening line."
+      },
+      {
+        "source_id": "scope_165",
+        "detail": "Eligible scope for budget allocation."
+      },
+      {
+        "source_id": "delivery_582",
+        "detail": "Delivery data for ad_157 in scope_165."
+      }
+    ],
+    "rationale": "The A/B test 'ab-test_424' clearly demonstrates that the creative edit of changing the ad copy's opening line from 'Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…' (ad_46) to 'Start here if you are planning AI factory infrastructure.' (ad_157) significantly improved the cost per outcome for unique confirmed AI factory guide downloads from $10.47 to $5.04. Both ad variants met the secondary metric limit. Therefore, we can claim that this specific creative edit led to a substantial improvement. The entire budget of $120 is allocated to ad_157 in scope_165, as it is the most cost-effective and eligible option, projected to yield 24 qualifying outcomes. This creative edit should be repeated across all relevant future ad creatives."
+  }
+}

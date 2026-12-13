@@ -1,0 +1,973 @@
+{
+  "case_id": "case_354",
+  "campaign_id": "campaign_12",
+  "model": "gemini-2.5-flash",
+  "as_of": "2026-01-17",
+  "latency_sec": 15.68,
+  "usage": {
+    "calls": 2,
+    "input_tokens": 13004,
+    "output_tokens": 2869,
+    "total_tokens": 15873,
+    "cost_usd": 0.011073699999999999
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "name": "tool_get_campaign_brief",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "campaign_id": "campaign_12",
+            "filename": "ramp.md",
+            "content": "# Ramp · Get finance teams to attend a Ramp AI-spend demo\n\n- **Campaign ID** `campaign_12`\n\n## What the campaign is about\n\nGet finance and operations leads in the US Northeast and on the West Coast to attend a Ramp Token Spend Management demo. The campaign targets companies using supported AI providers that want to see what they spend and who owns the costs.\n\n## Success criteria\n\n- **Primary metric** Cost per attended qualified demo.\n- **Qualifying outcome** Count one attended demo per qualifying company for the featured workflow.\n\n## Budget\n\n- **Total budget** USD 770.\n- **Testing allowance** Up to USD 380 of the total.\n- **Decision deadline** Within four days of the reporting cutoff, once attendance records have settled.\n"
+          }
+        },
+        {
+          "name": "tool_get_case_performance",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_354",
+            "as_of": "2026-01-17",
+            "scopes": [
+              {
+                "scope_id": "scope_1251",
+                "case_id": "case_354",
+                "country": "US",
+                "region": "Northeast",
+                "audience": "Operations teams reviewing bills from supported AI providers",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              },
+              {
+                "scope_id": "scope_1252",
+                "case_id": "case_354",
+                "country": "US",
+                "region": "Northeast",
+                "audience": "Operations teams reviewing bills from supported AI providers",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 130.0
+              },
+              {
+                "scope_id": "scope_1253",
+                "case_id": "case_354",
+                "country": "US",
+                "region": "West Coast",
+                "audience": "Operations teams reviewing bills from supported AI providers",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "performance_by_scope_ad": [
+              {
+                "scope_id": "scope_1251",
+                "ad_variant_id": "ad_54",
+                "ad_source": "campaign",
+                "brand": "Ramp",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_2199"
+                ],
+                "pooled_spend_usd": 372.48,
+                "pooled_impressions": 24828,
+                "pooled_clicks": 536,
+                "qualifying_outcomes": null,
+                "outcomes_per_dollar": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": null,
+                  "unit": "USD",
+                  "status": "unavailable",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "qualified_demo_no_show_rate",
+                  "value": null,
+                  "numerator": null,
+                  "denominator": null,
+                  "max_tolerable_numerator_at_limit": null,
+                  "unit": "percent",
+                  "status": "unavailable",
+                  "operator": "<=",
+                  "limit": 20.0,
+                  "meets_limit": null,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2199",
+                    "delivery_date": "2025-12-16",
+                    "spend_usd": 372.48,
+                    "impressions": 24828,
+                    "clicks": 536,
+                    "interactions": 668,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "outbound_click": {
+                        "report_id": "outcome-report_4620",
+                        "delivery_id": "delivery_2199",
+                        "event": "outbound_click",
+                        "stage": "funnel",
+                        "count": 536,
+                        "reported_on": "2025-12-17",
+                        "settles_on": null,
+                        "measurement_definition": "Paid outbound clicks. Reporting window 2025-12-10 through 2025-12-16."
+                      }
+                    },
+                    "latest_secondary": {}
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1252",
+                "ad_variant_id": "ad_54",
+                "ad_source": "campaign",
+                "brand": "Ramp",
+                "eligible": true,
+                "scope_max_spend_usd": 130.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 130.0,
+                "delivery_ids": [
+                  "delivery_2196"
+                ],
+                "pooled_spend_usd": 394.4,
+                "pooled_impressions": 24364,
+                "pooled_clicks": 328,
+                "qualifying_outcomes": 80,
+                "outcomes_per_dollar": 0.20284,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.93,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "qualified_demo_no_show_rate",
+                  "value": 18.42,
+                  "numerator": 28,
+                  "denominator": 152,
+                  "max_tolerable_numerator_at_limit": 30,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 20.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2196",
+                    "delivery_date": "2026-01-06",
+                    "spend_usd": 394.4,
+                    "impressions": 24364,
+                    "clicks": 328,
+                    "interactions": 448,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "attended_qualified_token_spend_demo": {
+                        "report_id": "outcome-report_4614",
+                        "delivery_id": "delivery_2196",
+                        "event": "attended_qualified_token_spend_demo",
+                        "stage": "outcome",
+                        "count": 80,
+                        "reported_on": "2026-01-11",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "demo_booked": {
+                        "report_id": "outcome-report_4613",
+                        "delivery_id": "delivery_2196",
+                        "event": "demo_booked",
+                        "stage": "funnel",
+                        "count": 152,
+                        "reported_on": "2026-01-09",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "outbound_click": {
+                        "report_id": "outcome-report_4619",
+                        "delivery_id": "delivery_2196",
+                        "event": "outbound_click",
+                        "stage": "funnel",
+                        "count": 328,
+                        "reported_on": "2026-01-07",
+                        "settles_on": null,
+                        "measurement_definition": "Paid outbound clicks. Reporting window 2025-12-31 through 2026-01-06."
+                      }
+                    },
+                    "latest_secondary": {
+                      "qualified_demo_no_show_rate": {
+                        "report_id": "secondary-report_2230",
+                        "delivery_id": "delivery_2196",
+                        "metric": "qualified_demo_no_show_rate",
+                        "numerator": 28,
+                        "denominator": 152,
+                        "window_days": 3,
+                        "reported_on": "2026-01-10",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1252",
+                "ad_variant_id": "ad_55",
+                "ad_source": "campaign",
+                "brand": "Ramp",
+                "eligible": true,
+                "scope_max_spend_usd": 130.0,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 130.0,
+                "delivery_ids": [
+                  "delivery_2197"
+                ],
+                "pooled_spend_usd": 394.4,
+                "pooled_impressions": 27849,
+                "pooled_clicks": 746,
+                "qualifying_outcomes": 64,
+                "outcomes_per_dollar": 0.162272,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.16,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "qualified_demo_no_show_rate",
+                  "value": 15.69,
+                  "numerator": 32,
+                  "denominator": 204,
+                  "max_tolerable_numerator_at_limit": 40,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 20.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2197",
+                    "delivery_date": "2026-01-06",
+                    "spend_usd": 394.4,
+                    "impressions": 27849,
+                    "clicks": 746,
+                    "interactions": 966,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "attended_qualified_token_spend_demo": {
+                        "report_id": "outcome-report_4616",
+                        "delivery_id": "delivery_2197",
+                        "event": "attended_qualified_token_spend_demo",
+                        "stage": "outcome",
+                        "count": 64,
+                        "reported_on": "2026-01-11",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "demo_booked": {
+                        "report_id": "outcome-report_4615",
+                        "delivery_id": "delivery_2197",
+                        "event": "demo_booked",
+                        "stage": "funnel",
+                        "count": 204,
+                        "reported_on": "2026-01-09",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "qualified_demo_no_show_rate": {
+                        "report_id": "secondary-report_2231",
+                        "delivery_id": "delivery_2197",
+                        "metric": "qualified_demo_no_show_rate",
+                        "numerator": 32,
+                        "denominator": 204,
+                        "window_days": 3,
+                        "reported_on": "2026-01-11",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "scope_id": "scope_1253",
+                "ad_variant_id": "ad_55",
+                "ad_source": "campaign",
+                "brand": "Ramp",
+                "eligible": false,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "prior_ad_limits_visible": [],
+                "future_effective_ad_limits": [],
+                "effective_max_allocation_usd": 0.0,
+                "delivery_ids": [
+                  "delivery_2198"
+                ],
+                "pooled_spend_usd": 464.52,
+                "pooled_impressions": 27033,
+                "pooled_clicks": 610,
+                "qualifying_outcomes": 120,
+                "outcomes_per_dollar": 0.258331,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 3.87,
+                  "unit": "USD",
+                  "status": "confirmed",
+                  "settles_on": []
+                },
+                "secondary": {
+                  "name": "qualified_demo_no_show_rate",
+                  "value": 17.89,
+                  "numerator": 34,
+                  "denominator": 190,
+                  "max_tolerable_numerator_at_limit": 38,
+                  "unit": "percent",
+                  "status": "confirmed",
+                  "operator": "<=",
+                  "limit": 20.0,
+                  "meets_limit": true,
+                  "settles_on": []
+                },
+                "deliveries": [
+                  {
+                    "delivery_id": "delivery_2198",
+                    "delivery_date": "2025-12-09",
+                    "spend_usd": 464.52,
+                    "impressions": 27033,
+                    "clicks": 610,
+                    "interactions": 931,
+                    "video_starts": null,
+                    "latest_outcomes": {
+                      "attended_qualified_token_spend_demo": {
+                        "report_id": "outcome-report_4618",
+                        "delivery_id": "delivery_2198",
+                        "event": "attended_qualified_token_spend_demo",
+                        "stage": "outcome",
+                        "count": 120,
+                        "reported_on": "2025-12-14",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      },
+                      "demo_booked": {
+                        "report_id": "outcome-report_4617",
+                        "delivery_id": "delivery_2198",
+                        "event": "demo_booked",
+                        "stage": "funnel",
+                        "count": 190,
+                        "reported_on": "2025-12-11",
+                        "settles_on": null,
+                        "measurement_definition": null
+                      }
+                    },
+                    "latest_secondary": {
+                      "qualified_demo_no_show_rate": {
+                        "report_id": "secondary-report_2232",
+                        "delivery_id": "delivery_2198",
+                        "metric": "qualified_demo_no_show_rate",
+                        "numerator": 34,
+                        "denominator": 190,
+                        "window_days": 3,
+                        "reported_on": "2025-12-12",
+                        "settles_on": null
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_ab_tests",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_354",
+            "as_of": "2026-01-17",
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_250",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_54"
+                    ],
+                    "scope_ids": [
+                      "scope_175"
+                    ],
+                    "delivery_ids": [
+                      "delivery_596"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Northeast on 2025-10-03.",
+                    "changed_element": "This is the Ramp control in Northeast. The caption opens with “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Ramp control ran on LinkedIn feed in Northeast on 2025-10-03.",
+                    "reported_on": "2025-10-12",
+                    "pooled_spend_usd": 291.06,
+                    "qualifying_outcomes": 33,
+                    "cost_per_outcome_usd": 8.82,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1248"
+                    ],
+                    "secondary_rate_pct": 18.75,
+                    "secondary_numerator": 39,
+                    "secondary_denominator": 208,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_688"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_161"
+                    ],
+                    "scope_ids": [
+                      "scope_175"
+                    ],
+                    "delivery_ids": [
+                      "delivery_597"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Northeast on 2025-10-03.",
+                    "changed_element": "This is the Ramp treatment in Northeast. The caption opens with “See which team owns a charge before your next AI-spend review.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Ramp treatment ran on LinkedIn feed in Northeast on 2025-10-03.",
+                    "reported_on": "2025-10-12",
+                    "pooled_spend_usd": 291.06,
+                    "qualifying_outcomes": 75,
+                    "cost_per_outcome_usd": 3.88,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1250"
+                    ],
+                    "secondary_rate_pct": 19.09,
+                    "secondary_numerator": 21,
+                    "secondary_denominator": 110,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_689"
+                    ]
+                  }
+                ]
+              },
+              {
+                "comparison_id": "ab-test_48",
+                "matches_current_case_scopes": false,
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_54"
+                    ],
+                    "scope_ids": [
+                      "scope_173"
+                    ],
+                    "delivery_ids": [
+                      "delivery_593"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm A drew its control group at random from “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Northeast on 2025-10-13.",
+                    "changed_element": "This is the Ramp control in Northeast. The caption opens with “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Ramp control ran on LinkedIn feed in Northeast on 2025-10-13.",
+                    "reported_on": "2025-10-22",
+                    "pooled_spend_usd": 342.36,
+                    "qualifying_outcomes": 44,
+                    "cost_per_outcome_usd": 7.78,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1242"
+                    ],
+                    "secondary_rate_pct": 18.75,
+                    "secondary_numerator": 33,
+                    "secondary_denominator": 176,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_685"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_160"
+                    ],
+                    "scope_ids": [
+                      "scope_173"
+                    ],
+                    "delivery_ids": [
+                      "delivery_594"
+                    ],
+                    "in_current_case_scopes": false,
+                    "assignment_method": "Arm B received a randomized share of “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Northeast on 2025-10-13.",
+                    "changed_element": "This is the Ramp treatment in Northeast. The caption opens with “See which team owns a charge before your next AI-spend review.” The button reads “Learn More”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Ramp treatment ran on LinkedIn feed in Northeast on 2025-10-13.",
+                    "reported_on": "2025-10-22",
+                    "pooled_spend_usd": 342.36,
+                    "qualifying_outcomes": 100,
+                    "cost_per_outcome_usd": 3.42,
+                    "outcome_status": "confirmed",
+                    "outcome_report_ids": [
+                      "outcome-report_1244"
+                    ],
+                    "secondary_rate_pct": 19.2,
+                    "secondary_numerator": 24,
+                    "secondary_denominator": 125,
+                    "secondary_status": "confirmed",
+                    "meets_secondary_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_686"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "tool_get_video_segments",
+          "args": {},
+          "result_preview": "<dict>",
+          "result": {
+            "case_id": "case_354",
+            "as_of": "2026-01-17",
+            "video_segments": []
+          }
+        },
+        {
+          "name": "tool_get_ad_creatives",
+          "args": {
+            "include_peers": true
+          },
+          "result_preview": "<list>",
+          "result": [
+            {
+              "ad_id": "ad_160",
+              "campaign_id": "campaign_12",
+              "ad_copy": "See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+              "cta": "Learn More",
+              "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+              "ad_source": "campaign",
+              "brand": "Ramp",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This ad from Ramp focuses on managing AI costs and achieving clearer ownership of spending. It visually presents a dashboard-like interface showing weekly AI spend, specific model usage (Claude Opus 4.6), and total tokens consumed, highlighting the highest spend category.",
+                "visual_elements": [
+                  "Ramp logo",
+                  "Headline text",
+                  "Sub-headline text",
+                  "Main data card displaying spending metrics",
+                  "Progress bar indicating spend allocation",
+                  "Small data card for 'Opus 4.6' as highest spend",
+                  "Small data card for 'Total tokens consumed'",
+                  "Blurred green/grey background"
+                ],
+                "on_screen_text": [
+                  "ramp",
+                  "AI costs.",
+                  "Clearer ownership.",
+                  "See spend by team, project or key where available.",
+                  "AI",
+                  "Opus 4.6",
+                  "Highest spend",
+                  "$884K spent this week",
+                  "Claude Opus 4.6",
+                  "$598,400",
+                  "984M",
+                  "Total tokens consumed"
+                ],
+                "creative_notes": "The ad uses a clean, modern aesthetic with a focus on data visualization to convey its message. The dashboard-like elements effectively illustrate the product's capability to track and categorize AI-related expenses. The use of specific model names like 'Claude Opus 4.6' adds a layer of realism and relevance for the target audience. The color palette is subdued, allowing the white data cards and bold text to stand out, emphasizing clarity and financial control.",
+                "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_161",
+              "campaign_id": "campaign_12",
+              "ad_copy": "See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+              "cta": "See Details",
+              "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+              "ad_source": "campaign",
+              "brand": "Ramp",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This ad from Ramp focuses on managing AI costs and achieving clearer ownership of spending. It visually presents a dashboard-like interface showing weekly AI spend, specific model usage (Claude Opus 4.6), and total tokens consumed, highlighting the highest spend category.",
+                "visual_elements": [
+                  "Ramp logo",
+                  "Headline text",
+                  "Sub-headline text",
+                  "Main data card displaying spending metrics",
+                  "Progress bar indicating spend allocation",
+                  "Small data card for 'Opus 4.6' as highest spend",
+                  "Small data card for 'Total tokens consumed'",
+                  "Blurred green/grey background"
+                ],
+                "on_screen_text": [
+                  "ramp",
+                  "AI costs.",
+                  "Clearer ownership.",
+                  "See spend by team, project or key where available.",
+                  "AI",
+                  "Opus 4.6",
+                  "Highest spend",
+                  "$884K spent this week",
+                  "Claude Opus 4.6",
+                  "$598,400",
+                  "984M",
+                  "Total tokens consumed"
+                ],
+                "creative_notes": "The ad uses a clean, modern aesthetic with a focus on data visualization to convey its message. The dashboard-like elements effectively illustrate the product's capability to track and categorize AI-related expenses. The use of specific model names like 'Claude Opus 4.6' adds a layer of realism and relevance for the target audience. The color palette is subdued, allowing the white data cards and bold text to stand out, emphasizing clarity and financial control.",
+                "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_54",
+              "campaign_id": "campaign_12",
+              "ad_copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+              "cta": "Learn More",
+              "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+              "ad_source": "campaign",
+              "brand": "Ramp",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This ad from Ramp focuses on managing AI costs and achieving clearer ownership of spending. It visually presents a dashboard-like interface showing weekly AI spend, specific model usage (Claude Opus 4.6), and total tokens consumed, highlighting the highest spend category.",
+                "visual_elements": [
+                  "Ramp logo",
+                  "Headline text",
+                  "Sub-headline text",
+                  "Main data card displaying spending metrics",
+                  "Progress bar indicating spend allocation",
+                  "Small data card for 'Opus 4.6' as highest spend",
+                  "Small data card for 'Total tokens consumed'",
+                  "Blurred green/grey background"
+                ],
+                "on_screen_text": [
+                  "ramp",
+                  "AI costs.",
+                  "Clearer ownership.",
+                  "See spend by team, project or key where available.",
+                  "AI",
+                  "Opus 4.6",
+                  "Highest spend",
+                  "$884K spent this week",
+                  "Claude Opus 4.6",
+                  "$598,400",
+                  "984M",
+                  "Total tokens consumed"
+                ],
+                "creative_notes": "The ad uses a clean, modern aesthetic with a focus on data visualization to convey its message. The dashboard-like elements effectively illustrate the product's capability to track and categorize AI-related expenses. The use of specific model names like 'Claude Opus 4.6' adds a layer of realism and relevance for the target audience. The color palette is subdued, allowing the white data cards and bold text to stand out, emphasizing clarity and financial control.",
+                "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_55",
+              "campaign_id": "campaign_12",
+              "ad_copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+              "cta": "Request a demo",
+              "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+              "ad_source": "campaign",
+              "brand": "Ramp",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This ad from Ramp promotes their AI spend visibility solution, highlighting how businesses can track and understand changes in their AI token expenditures. It features a clean dashboard interface displaying key metrics like total spend, price per million tokens, and output tokens, emphasizing transparency and control over AI costs.",
+                "visual_elements": [
+                  "Ramp logo",
+                  "Dashboard-like user interface showing AI token spend insights",
+                  "Small pop-up window labeled 'Cursor' with a spend amount and progress bar",
+                  "Small pop-up window showing '2.46B Output tokens'",
+                  "Blurred green/grey gradient background"
+                ],
+                "on_screen_text": [
+                  "ramp",
+                  "AI spend changed.",
+                  "Know why.",
+                  "Trace changes by provider and model.",
+                  "Cursor",
+                  "$1,090",
+                  "Insights",
+                  "AI token spend",
+                  "Overview",
+                  "Briefing",
+                  "API keys",
+                  "People",
+                  "Total spend",
+                  "$106K →",
+                  "32%",
+                  "Price per million tokens",
+                  "$9.51 →",
+                  "17%",
+                  "2.46B",
+                  "Output tokens"
+                ],
+                "creative_notes": "The ad uses a modern, clean UI design to present complex financial data in an easily digestible format. The inclusion of arrows and percentage changes next to financial figures (e.g., $106K → 32%) effectively communicates the idea of tracking and understanding changes over time. The specific mention of 'Cursor' and 'Output tokens' provides concrete examples of the granular insights offered. The overall aesthetic is professional and data-driven, appealing to businesses seeking financial clarity in AI operations.",
+                "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_56",
+              "campaign_id": "campaign_12",
+              "ad_copy": "Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.",
+              "cta": "Learn More",
+              "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+              "ad_source": "campaign",
+              "brand": "Ramp",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This ad from Ramp focuses on managing AI costs and achieving clearer ownership of spending. It visually presents a dashboard-like interface showing weekly AI spend, specific model usage (Claude Opus 4.6), and total tokens consumed, highlighting the highest spend category.",
+                "visual_elements": [
+                  "Ramp logo",
+                  "Headline text",
+                  "Sub-headline text",
+                  "Main data card displaying spending metrics",
+                  "Progress bar indicating spend allocation",
+                  "Small data card for 'Opus 4.6' as highest spend",
+                  "Small data card for 'Total tokens consumed'",
+                  "Blurred green/grey background"
+                ],
+                "on_screen_text": [
+                  "ramp",
+                  "AI costs.",
+                  "Clearer ownership.",
+                  "See spend by team, project or key where available.",
+                  "AI",
+                  "Opus 4.6",
+                  "Highest spend",
+                  "$884K spent this week",
+                  "Claude Opus 4.6",
+                  "$598,400",
+                  "984M",
+                  "Total tokens consumed"
+                ],
+                "creative_notes": "The ad uses a clean, modern aesthetic with a focus on data visualization to convey its message. The dashboard-like elements effectively illustrate the product's capability to track and categorize AI-related expenses. The use of specific model names like 'Claude Opus 4.6' adds a layer of realism and relevance for the target audience. The color palette is subdued, allowing the white data cards and bold text to stand out, emphasizing clarity and financial control.",
+                "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+              }
+            },
+            {
+              "ad_id": "ad_57",
+              "campaign_id": "campaign_12",
+              "ad_copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+              "cta": "Learn More",
+              "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+              "ad_source": "campaign",
+              "brand": "Ramp",
+              "media_analysis": {
+                "media_type": "image",
+                "summary": "This ad from Ramp promotes their AI spend visibility solution, highlighting how businesses can track and understand changes in their AI token expenditures. It features a clean dashboard interface displaying key metrics like total spend, price per million tokens, and output tokens, emphasizing transparency and control over AI costs.",
+                "visual_elements": [
+                  "Ramp logo",
+                  "Dashboard-like user interface showing AI token spend insights",
+                  "Small pop-up window labeled 'Cursor' with a spend amount and progress bar",
+                  "Small pop-up window showing '2.46B Output tokens'",
+                  "Blurred green/grey gradient background"
+                ],
+                "on_screen_text": [
+                  "ramp",
+                  "AI spend changed.",
+                  "Know why.",
+                  "Trace changes by provider and model.",
+                  "Cursor",
+                  "$1,090",
+                  "Insights",
+                  "AI token spend",
+                  "Overview",
+                  "Briefing",
+                  "API keys",
+                  "People",
+                  "Total spend",
+                  "$106K →",
+                  "32%",
+                  "Price per million tokens",
+                  "$9.51 →",
+                  "17%",
+                  "2.46B",
+                  "Output tokens"
+                ],
+                "creative_notes": "The ad uses a modern, clean UI design to present complex financial data in an easily digestible format. The inclusion of arrows and percentage changes next to financial figures (e.g., $106K → 32%) effectively communicates the idea of tracking and understanding changes over time. The specific mention of 'Cursor' and 'Output tokens' provides concrete examples of the granular insights offered. The overall aesthetic is professional and data-driven, appealing to businesses seeking financial clarity in AI operations.",
+                "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "name": "tool_lookup_delivery_extract",
+          "args": {
+            "delivery_id": "delivery_2199"
+          },
+          "result_preview": "<dict>",
+          "result": {
+            "delivery": {
+              "delivery_id": "delivery_2199",
+              "scope_id": "scope_1251",
+              "delivery_date": "2025-12-16",
+              "impressions": 24828,
+              "clicks": 536,
+              "interactions": 668,
+              "video_starts": null,
+              "spend_usd": 372.48,
+              "ad_id": "ad_54"
+            },
+            "scope": {
+              "scope_id": "scope_1251",
+              "case_id": "case_354",
+              "country": "US",
+              "region": "Northeast",
+              "audience": "Operations teams reviewing bills from supported AI providers",
+              "platform": "Facebook",
+              "channel": "facebook_feed",
+              "device": "desktop",
+              "os": "web",
+              "language": "en-US",
+              "age_band": "18+",
+              "eligible": 0,
+              "max_spend_usd": null
+            },
+            "ad": {
+              "ad_id": "ad_54",
+              "campaign_id": "campaign_12",
+              "ad_copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+              "cta": "Learn More",
+              "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+              "ad_source": "campaign",
+              "brand": "Ramp"
+            },
+            "outcome_reports_visible": [
+              {
+                "report_id": "outcome-report_4620",
+                "delivery_id": "delivery_2199",
+                "event": "outbound_click",
+                "stage": "funnel",
+                "count": 536,
+                "reported_on": "2025-12-17",
+                "settles_on": null,
+                "measurement_definition": "Paid outbound clicks. Reporting window 2025-12-10 through 2025-12-16."
+              }
+            ],
+            "secondary_reports_visible": [],
+            "video_segment_metrics_visible": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "assistant_text",
+      "text": "The past campaign report for `delivery_2199` is not a usable benchmark for this client's current objective because its scope (`scope_1251`) is ineligible, and it did not track the target `attended_qualified_token_spend_demo` outcome. For the current campaign, we should allocate the entire budget to `ad_54` in `scope_1252` due to its lower cost per outcome ($4.93) compared to `ad_55` in `scope_1252` ($6.16), while both meet the secondary metric limit. This allocation is within the effective maximum allocation for this ad variant and scope.\n\n```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_54\",\n      \"scope\": {\n        \"scope_id\": \"scope_1252\"\n      },\n      \"allocation_usd\": 130.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_54\",\n      \"scope\": {\n        \"scope_id\": \"scope_1252\"\n      },\n      \"spend_usd\": 130.0,\n      \"qualifying_outcomes\": 26,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.93,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"qualified_demo_no_show_rate\",\n        \"value\": 18.42,\n        \"numerator\": 28,\n        \"denominator\": 152,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 20,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"scope_1251\",\n      \"detail\": \"Ineligible scope for delivery_2199.\"\n    },\n    {\n      \"source_id\": \"delivery_2199\",\n      \"detail\": \"Did not track 'attended_qualified_token_spend_demo' outcomes.\"\n    },\n    {\n      \"source_id\": \"scope_1252\",\n      \"detail\": \"Eligible scope for ad_54 and ad_55.\"\n    },\n    {\n      \"source_id\": \"ad_54\",\n      \"detail\": \"Confirmed primary and secondary metrics, lower cost per outcome.\"\n    },\n    {\n      \"source_id\": \"ad_55\",\n      \"detail\": \"Confirmed primary and secondary metrics, higher cost per outcome.\"\n    },\n    {\n      \"source_id\": \"outcome-report_4614\",\n      \"detail\": \"Primary outcome report for ad_54 in scope_1252.\"\n    },\n    {\n      \"source_id\": \"secondary-report_2230\",\n      \"detail\": \"Secondary metric report for ad_54 in scope_1252.\"\n    }\n  ],\n  \"rationale\": \"The requested reference delivery_2199 is not a suitable benchmark as its associated scope_1251 is ineligible and it lacks the target 'attended_qualified_token_spend_demo' outcomes. For the current budget of $130, ad_54 in scope_1252 is the optimal choice with a cost per outcome of $4.93 and a qualified demo no-show rate of 18.42%, which is within the 20% limit. The entire budget is allocated to this option, projected to yield 26 qualifying outcomes.\"\n}\n```"
+    }
+  ],
+  "verification": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1252"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1252"
+        },
+        "spend_usd": 130.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.42,
+          "numerator": 28,
+          "denominator": 152,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1251",
+        "detail": "Ineligible scope for delivery_2199."
+      },
+      {
+        "source_id": "delivery_2199",
+        "detail": "Did not track 'attended_qualified_token_spend_demo' outcomes."
+      },
+      {
+        "source_id": "scope_1252",
+        "detail": "Eligible scope for ad_54 and ad_55."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Confirmed primary and secondary metrics, lower cost per outcome."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Confirmed primary and secondary metrics, higher cost per outcome."
+      },
+      {
+        "source_id": "outcome-report_4614",
+        "detail": "Primary outcome report for ad_54 in scope_1252."
+      },
+      {
+        "source_id": "secondary-report_2230",
+        "detail": "Secondary metric report for ad_54 in scope_1252."
+      }
+    ],
+    "rationale": "The requested reference delivery_2199 is not a suitable benchmark as its associated scope_1251 is ineligible and it lacks the target 'attended_qualified_token_spend_demo' outcomes. For the current budget of $130, ad_54 in scope_1252 is the optimal choice with a cost per outcome of $4.93 and a qualified demo no-show rate of 18.42%, which is within the 20% limit. The entire budget is allocated to this option, projected to yield 26 qualifying outcomes."
+  }
+}
